@@ -66,12 +66,12 @@ Word string literals
 Matchless, block string literals
 ```coffeescript
 foo = "" 
-  This is my string is continues to the end of its block.
+  This string continues to the end of its block.
   It works just like CoffeeScript's multi-line string, but 
   you don't need to worry about matching the end-block.
 
 # CoffeeScript
-foo = "This is my string is continues to the end of its block.
+foo = "This string continues to the end of its block.
   It works just like CoffeeScript's multi-line string, but 
   you don't need to worry about matching the end-block."
 ```
