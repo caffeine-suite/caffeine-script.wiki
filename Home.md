@@ -2,7 +2,7 @@ Welcome to the caffeine-script wiki!
 
 What's new?
 
-* [Coming from CoffeeScript]
+* [ComingFromCoffeeScript]
 * [Coming from JavaScript]
 
 And yeah, this is legal:
