@@ -1,5 +1,10 @@
 Welcome to the caffeine-script wiki!
 
+What's new?
+
+* [Coming from CoffeeScript]
+* [Coming from JavaScript]
+
 And yeah, this is legal:
 
 ```coffeescript
