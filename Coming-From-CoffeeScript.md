@@ -52,7 +52,29 @@ a =
 
 ### String Literals
 
+Word string literals
 ```coffeescript
 :foo         # "foo"
-:foo :bar    # ["foo", "bar"]
+
+# combined with implicit arrays makes word lists easy:
+:foo :bar :baz    
+# ["foo", "bar", "baz]
+```
+
+Matchless, one-liner string literals
+```coffeescript
+foo = "" This is my string that terminates at the end of the line.
+# "This is my string that terminates at the end of the line."
+```
+
+Matchless, block string literals
+```coffeescript
+foo = "" 
+  This is my string is continues to the end of its block.
+  It works just like CoffeeScript's multi-line string, but 
+  you don't need to worry about matching the end-block.
+
+# foo = "This is my string is continues to the end of its block.
+#   It works just like CoffeeScript's multi-line string, but 
+#   you don't need to worry about matching the end-block."
 ```
