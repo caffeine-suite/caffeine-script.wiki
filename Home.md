@@ -14,6 +14,7 @@ a:
 match:
   pattern: :blah action: -> :boring
   pattern: :zoom action: -> :fast
+
 # JavaScript:
 # {match: [
 #   {pattern: 'blah', action: (function() {return 'boring';})}, 
