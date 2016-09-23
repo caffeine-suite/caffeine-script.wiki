@@ -2,8 +2,8 @@ Welcome to the caffeine-script wiki!
 
 What's new?
 
-* [ComingFromCoffeeScript]()
-* [Coming from JavaScript]
+* [[Coming From CoffeeScript]]
+* [[Coming from JavaScript]]
 
 And yeah, this is legal:
 
