@@ -43,9 +43,16 @@ a = []
   foo: 1,  bar: 2
   foo: 10, bar: 20
 
-# OR
+# OR (commas optional after number and string literals)
 a = 
   foo: 1   bar: 2
   foo: 10  bar: 20
 
+```
+
+### String Literals
+
+```coffeescript
+:foo         # "foo"
+:foo :bar    # ["foo", "bar"]
 ```
