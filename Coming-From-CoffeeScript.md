@@ -63,14 +63,6 @@ Word string literals
 ["foo", "bar", "baz"]
 ```
 
-Matchless, one-liner string literals
-```coffeescript
-foo = "" This is my string that terminates at the end of the line.
-
-# CoffeeScript
-foo = "This is my string that terminates at the end of the line."
-```
-
 Matchless, block string literals
 ```coffeescript
 foo = "" 
