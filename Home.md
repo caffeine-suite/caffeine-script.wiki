@@ -4,6 +4,7 @@ What's new?
 
 * [[Coming From CoffeeScript]]
 * [[Coming from JavaScript]]
+* [[Should be Legal CoffeeScript]]
 
 And yeah, this is legal:
 
