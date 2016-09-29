@@ -1,6 +1,3 @@
-
-# Other Language Features Being Considered
-
 * smart function @ binding (select -> or => automatically)
 * enhanced blocks
   * array blocks
