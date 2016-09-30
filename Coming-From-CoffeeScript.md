@@ -1,3 +1,15 @@
+### Improving CoffeeScript
+
+CoffeeScript is my baseline. Given some of what I plan to do, I've decided it's better to start from scratch rather than fork CoffeeScript. I plan to make the base version of CaffeineScript close to CoffeeScript so it's easy to migrate. Broadly, here's what I hope to improve over CoffeeScript:
+
+  * new, updated, refined features for cleaner, more expressive code
+  * improved language consistency
+  * compile to ES6 and support ES6 features
+
+### CoffeeScript Compatibility Goals
+
+* Most existing CoffeeScript should *compile* with minor tweaks
+* Some semantics will change, so be sure to run your tests.
 
 ### Object and Array Literals
 
