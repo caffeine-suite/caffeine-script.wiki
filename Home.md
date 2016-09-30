@@ -5,7 +5,7 @@ What's new?
 * [[Coming From CoffeeScript]]
 * [[Coming from JavaScript]]
 * [[Should be Legal CoffeeScript]]
-* [[Why CaffeineScript over ES6]]]
+* [[Why-CaffeineScript-over-JavaScript-ES6]]
 * [[Core Improvements]]
 * [[CaffeineScript Design]]
 
