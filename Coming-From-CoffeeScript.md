@@ -8,7 +8,7 @@ CoffeeScript is my baseline. Given some of what I plan to do, I've decided it's 
 
 ### CoffeeScript Compatibility Goals
 
-* Most existing CoffeeScript should *compile* with minor tweaks
+* Most existing CoffeeScript should compile with minor tweaks
 * Some semantics will change, so be sure to run your tests.
 
 ### Object and Array Literals
