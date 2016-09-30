@@ -5,6 +5,9 @@ What's new?
 * [[Coming From CoffeeScript]]
 * [[Coming from JavaScript]]
 * [[Should be Legal CoffeeScript]]
+* [[Why CaffeineScript over ES6]]]
+* [[Core Improvements]]
+* [[CaffeineScript Design]]
 
 And yeah, this is legal:
 
