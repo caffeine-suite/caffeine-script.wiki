@@ -1,4 +1,14 @@
-What's new?
+## Programming with Caffeine
+
+CaffeineScript makes programming more wonderful, code more beautiful and programmers more productive.
+
+I'm making this language for me, much as Matz did with Ruby. If you agree with the philosophy behind the language, maybe it's for you too.
+
+### What is CaffeineScript?
+
+CaffeineScript is a lean, high-level programming language that compiles to JavaScript. It is inspired by CoffeeScript, Ruby and ES6. It is close to JavaScript in semantics and close to CoffeeScript in syntax.
+
+#### Wiki TOC
 
 * [[Coming From CoffeeScript]]
 * [[Coming from JavaScript]]
@@ -7,7 +17,9 @@ What's new?
 * [[Core Improvements]]
 * [[CaffeineScript Design]]
 
-And yeah, this is legal:
+#### Why CaffeineScript?
+
+It's lean, agile and fits like a glove. And because you can do things like this:
 
 ```coffeescript
 a:
