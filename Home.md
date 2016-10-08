@@ -1,5 +1,3 @@
-Welcome to the caffeine-script wiki!
-
 What's new?
 
 * [[Coming From CoffeeScript]]
