@@ -1,8 +1,8 @@
-I love CoffeeScript. I wanted CoffeeScript to be more.
+I love CoffeeScript. I wanted CoffeeScript to be more. There are three main classes of things that inspired me to write CaffeineScript while using CoffeeScript:
 
-* [[Full ES6 Support for CoffeeScript|Inspired by CoffeeScript#full-es6-support]]
-* [[Should-Be-Legal and Consistent|Inspired by CoffeeScript#should-be-legal-and-inconsistent-coffeescript]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
-* [[Bette Blocks|Inspired by CoffeeScript#better-blocks|]]
+* [[Full ES6 Support|Inspired by CoffeeScript#full-es6-support]]
+* [[Should Be Legal and Consistent|Inspired by CoffeeScript#should-be-legal-and-consistent]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
+* [[Better Blocks|Inspired by CoffeeScript#better-blocks|]]
 
 ### Full ES6 Support
 
@@ -73,11 +73,11 @@ MyComponent
     \\    # still needs an escape
 ```
 
-### Should-Be-Legal and Inconsistent CoffeeScript
+### Should-Be-Legal and Consistent
 
 I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising. I believe CaffeineScript can fix all of these. (NOTE: As of this writing, CafScript is still a work-in-progress.)
 
-#### Should-Be-Legal CoffeeScript
+#### Should-Be-Legal in CoffeeScript
 ```coffeescript
 # block method invocation should be legal
 myFunction
@@ -128,7 +128,7 @@ try foo catch @bar
 legal: / *\n[ \t]*\n/
 illegal: split / *\n[ \t]*\n/
 
-# super should be usuable in any object-literal
+# super should be useable in any object-literal
 class Foo extends CustomBaseClass
   @customDefine
     foo: -> super
