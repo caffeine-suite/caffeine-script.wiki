@@ -11,7 +11,7 @@ I love CoffeeScript. I wanted CoffeeScript to be more.
 
 I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprizing.
 
-Illegal CoffeeScript
+#### Illegal CoffeeScript
 ```coffeescript
 # block method invocation should be legal
 myFunction
@@ -76,18 +76,9 @@ if a then b else c
 .then ->
 ```
 
+#### Surprising CoffeeScript
 
-This is actually illegal in JavaScript, but CoffeeScript gives different and confusing errors. The actual error is "return not allowed in an expression."
-```
-# ERROR: unexpected newline or unexpected end of input
-foo: return null
-
-# ERROR: cannot use a pure statement in an expression
-foo: if test then return null
-```
-
-
-Legal but Surprising CoffeeScript. For fun, I've only shown the input without comment. These all compile, but not to what you'd expect. Test your CoffeeScript expertise! Can you guess what these compile to without actually compiling them?
+For fun, I've only shown the input without comment. These all compile, but not to what you'd expect. Test your CoffeeScript expertise! Can you guess what these compile to without actually compiling them?
 ```CoffeeScript
 # Example A
 foo = do
@@ -131,6 +122,14 @@ myFunction foo
 .then ->
 ```
 
+#### Confusing CoffeeScript Compiler Errors
+This is actually illegal in JavaScript, but CoffeeScript gives different and confusing errors. The actual error is "return not allowed in an expression."
+```
+# ERROR: unexpected newline or unexpected end of input
+foo: return null
+
+# ERROR: cannot use a pure statement in an expression
+foo: if test then return null
+```
 
 ### Better CoffeeScript Blocks
-### Better CoffeeScript Consistency
