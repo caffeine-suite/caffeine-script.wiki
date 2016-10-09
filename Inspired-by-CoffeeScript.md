@@ -125,6 +125,10 @@ myFunction bar: foo
 myFunction foo
 .then ->
 
+# EXAMPLE F
+switch a
+  when b then if c then d else e
+
 ```
 
 
