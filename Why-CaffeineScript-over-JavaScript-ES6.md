@@ -1,4 +1,6 @@
-ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's biggest shortcoming: syntax.
+ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two biggest shortcoming: syntax and not-everything-returns-a-value.
+
+#### Syntax
 
 ```coffeescript
 # CaffeineScript - 20 tokens and 1 matching: #{}
@@ -25,6 +27,16 @@ render(HelloMessage({
 }));
 ```
 
+#### Everything Should Return a Value
+
+It's hard to underestimate the impact of a language built on functions when much of the language is non-functional i.e. doesn't return a value:
+
+* functions don't return a value unless you manually add 'return'
+* Some of the many constructs that don't return values:
+  * if then
+  * try catch
+  * switch
+  
 #### CaffeineScript is a Human-Language
 
 * It dramatically reduces the number of tokens required to code.
