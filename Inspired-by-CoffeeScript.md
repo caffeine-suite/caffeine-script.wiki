@@ -66,6 +66,9 @@ class Foo extends CustomBaseClass
   @customDefine
     foo: -> super
 
+# starting a line with a binary operator should be legal
+a
+&& b
 ```
 
 
@@ -98,6 +101,26 @@ a
   href: uri
   span
     “content”
+
+# EXAMPLE E - lines starting with '.'
+new Class
+.foo
+
+new Class bar: 1
+.foo
+
+a for a in b
+.sort()
+
+user ? getUser()
+.username
+
+myFunction bar: foo
+.then ->
+
+myFunction foo
+.then ->
+
 ```
 
 
