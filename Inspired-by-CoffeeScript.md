@@ -106,7 +106,11 @@ a
   span
     “content”
 
-# EXAMPLE E - lines starting with '.'
+# EXAMPLE E
+switch a
+  when b then if c then d else e
+
+# EXAMPLE F - lines starting with '.'
 new Class
 .foo
 
@@ -124,11 +128,6 @@ myFunction bar: foo
 
 myFunction foo
 .then ->
-
-# EXAMPLE F
-switch a
-  when b then if c then d else e
-
 ```
 
 
