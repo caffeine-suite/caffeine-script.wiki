@@ -19,14 +19,14 @@ CoffeeScript is my baseline. Given some of what I plan to do, I've decided it's 
 
 ```coffeescript
 # ARRAYS
-# same as CoffeeScript
-[]     
+[] 
+
+# these are equivalent
 [1]    
+[] 1    
 
-# Explicit length-1 array
-[] 1    # [1]
-
-# below, all equivalent to: [1, 2]
+# these are equivalent
+[1, 2]
 [] 1 2  
 [] 1, 2 
 []
@@ -34,12 +34,12 @@ CoffeeScript is my baseline. Given some of what I plan to do, I've decided it's 
   2
 
 # OBJECTS
-# same as CoffeeScript
-{}      
+{}
+
+# these are equivalent
 a: 1
 {a: 1}
-
-{} a: 1   # same as {a: 1} 
+{} a: 1
 
 # ARRAYS AND OBJECTS
 a = []
