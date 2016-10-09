@@ -10,6 +10,7 @@ CaffeineScript is a lean, high-level programming language that compiles to JavaS
 
 #### Wiki TOC
 
+* [[Inspired by CoffeeScript]]
 * [[Coming From CoffeeScript]]
 * [[Coming from JavaScript]]
 * [[Should be Legal CoffeeScript]]
