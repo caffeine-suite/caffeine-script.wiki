@@ -117,30 +117,31 @@ b = """
 c = "" To end of line string.
 ```
 
-arrays 
+CaffeineScript Arrays Literals
 ```coffeescript
-# CaffeineScript
-a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+# JavaScript-style - 19 tokens
+a = [
+  ["Bob",   1976, "male"],
+  ["Alice", 1978, "female"]
+]
 
-# array-block
+# matchless: blocks and one-liners
 a = []
-  [1, 2, 3]
-  [4, 5, 6]
-  [7, 8, 9]
+  [] "Bob",   1976, :male
+  [] "Alice", 1978, :female
 
 # implicit arrays
 a = 
-  1, 2, 3
-  4, 5, 6
-  7, 8, 9
+  "Bob",   1976, :male
+  "Alice", 1978, :female
 
-# implicit commas
+# implicit commas - 8 tokens
 a = 
   "Bob"    1976  :male
   "Alice"  1978  :female
 ```
 
-Array forms
+All CaffeineScript Array Literal Forms for 1D Arrays
 ```coffeescript
 # array one-liners
 a = [  1, 2, 3]
