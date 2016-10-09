@@ -59,6 +59,19 @@ MyComponent
   And don't worry about your #'s or ##'s or ###'s... 
   It's all good :).
 
+# regex blocks - WIP! Still designing these
+# /(foo|bar)[-a-z0-9\[\]\/\\]/
+//
+  ()      # paren blocks in regex blocks
+    foo
+    | bar
+  []      # character-set blocks in regex
+    a-z  
+    0-9
+    -     # dash doesn't have to be the first thing!
+    []    # no need to escape these!
+    /
+    \\    # still needs an escape
 ```
 
 ### Should-Be-Legal and Inconsistent CoffeeScript
