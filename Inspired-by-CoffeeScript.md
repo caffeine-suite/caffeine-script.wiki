@@ -11,7 +11,7 @@ I love CoffeeScript. I wanted CoffeeScript to be more.
 I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprizing.
 
 Illegal CoffeeScript
-```
+```coffeescript
 # block method invocation should be legal
 myFunction
   arg1
@@ -20,12 +20,25 @@ myFunction
 myFunction for v in myArray
   v
 
-# should be able to use an implicit object after 'ov'
+# for/in should accept any expression after in
+for demo in demos.sort (a, b) -> a - b
+  demo
+
+# for/of should accept any expression after of
 for v, k of a: 1
   v
 
-# '...' should work for object as well as arrays for destructuring
-{baz, bar...} = foo
+# any order of class properties definitions should be legal
+class ColorProps
+  @a: d for e in f
+  @b: g
+
+# literal object property values should accept any legal expression
+a: b ||
+  c: d
+
+# empty class declarations should be legal expressions
+myFunction class Suite
 
 # if should take any legal expression as its test
 if myFunction a: b
@@ -57,16 +70,19 @@ foo: if test then return null
 ```
 
 
-Legal but Surprizing
+Legal but Surprising CoffeeScript. Can you guess what these compile to?
 ```CoffeeScript
-# isn't this a DO block?
+# Example A
 foo = do
  a
  b
 
-# the problem with 'typeof' and 'english' operators
+# Example B
 typeof obj is not "function"
 
+# Example C
+foo: 123
+foo-bar: 123
 ```
 
 
