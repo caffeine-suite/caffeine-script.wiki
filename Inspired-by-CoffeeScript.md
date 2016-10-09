@@ -12,29 +12,50 @@ I've built up a very long list of things that should be legal in CoffeeScript. I
 
 Illegal CoffeeScript
 ```
-# invoke a function on the returned array
+# block method invocation should be legal
+myFunction
+  arg1
+
+# should be able to invoke a function on the result of a comprehension
 myFunction for v in myArray
   v
 
-# Splats/Rest for destructuring objects
+# should be able to use an implicit object after 'ov'
+for v, k of a: 1
+  v
+
+# '...' should work for object as well as arrays for destructuring
 {baz, bar...} = foo
 
-# Take out the colon and everythings ok...
+# if should take any legal expression as its test
 if myFunction a: b
   c
 
-# Destructuring on catch
+# catch should support destructuring
 try
   foo
 catch {e}
   e
 
-# one-line-try
+# oneliner try... works, so should try... catch...
 try foo catch @bar
 
-
+# regex beginning with a space should be legal in more places
+legal: / *\n[ \t]*\n/
+illegal: split / *\n[ \t]*\n/
 
 ```
+
+
+This is actually illegal in JavaScript, but CoffeeScript gives different and confusing errors. The actual error is "return not allowed in an expression."
+```
+# ERROR: unexpected newline or unexpected end of input
+foo: return null
+
+# ERROR: cannot use a pure statement in an expression
+foo: if test then return null
+```
+
 
 Legal but Surprizing
 ```CoffeeScript
