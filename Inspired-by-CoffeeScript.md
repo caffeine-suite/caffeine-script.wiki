@@ -96,6 +96,7 @@ for v, k of a: 1
   v
 
 # any order of class properties definitions should be legal
+# in general, object literals with comprehension values are a problem for CoffeeScript
 class ColorProps
   @a: d for e in f
   @b: g
