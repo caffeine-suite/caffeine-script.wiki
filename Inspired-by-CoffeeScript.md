@@ -9,7 +9,7 @@ I love CoffeeScript. I wanted CoffeeScript to be more.
 
 ### Should-Be-Legal and Inconsistent CoffeeScript
 
-I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising.
+I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising. I believe CaffeineScript can fix all of these. (NOTE: As of this writing, CafScript is still a work-in-progress.)
 
 #### Should-Be-Legal CoffeeScript
 ```coffeescript
