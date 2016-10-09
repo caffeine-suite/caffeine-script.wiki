@@ -1,7 +1,7 @@
 I love CoffeeScript. I wanted CoffeeScript to be more.
 
 * [[Inspired by CoffeeScript|Full ES6 Support for CoffeeScript]]
-* [[Should be Legal and Consistent in CoffeeScript|Inspired by CoffeeScript#legalize-coffeescript]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
+* [[Should be Legal and Consistent in CoffeeScript|Inspired by CoffeeScript#should-be-legal-and-consistent-in-coffeescript]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
 * [[Better CoffeeScript Blocks|Inspired by CoffeeScript#better-blocks|]]
 * [[Inspired by CoffeeScript|Better CoffeeScript Consistency]]
 
