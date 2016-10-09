@@ -42,6 +42,12 @@ a: 1
 {} a: 1
 
 # ARRAYS AND OBJECTS
+# these are equivalent
+a = [
+  {foo: 1, bar: 2}
+  {foo: 10, bar: 20}
+]
+
 a = []
   {}
     foo: 1
@@ -50,15 +56,29 @@ a = []
     foo: 10
     bar: 20
 
-# OR
+# object literals are either two-or-more-props-on-one-line
+# OR multiple lines with one prop each
 a = []
   foo: 1,  bar: 2
   foo: 10, bar: 20
 
-# OR (commas optional after number and string literals)
+# duplicate key 'foo' indicates new object-start
+a = []
+  foo: 1
+  bar: 2
+  foo: 10
+  bar: 20
+
+# implicit arrays
 a = 
   foo: 1   bar: 2
   foo: 10  bar: 20
+
+a = 
+  foo: 1
+  bar: 2
+  foo: 10
+  bar: 20
 
 ```
 
