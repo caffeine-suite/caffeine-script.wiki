@@ -25,5 +25,5 @@ With CaffeineMC, I thankfully don't have to answer this question. Everyone can c
 
 #### Philosophy
 
-* CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. static typing or const). I'd rather empower the developer to create their own runtime validators and tests rather than add them as language features. That said, with the power of CaffeineMC, you can create your own language extensions to CaffeineScript to do whatever you want. At the end of the day, freedom and flexibility.
+* CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. static typing or const). I'd rather empower the developer to create their own runtime validators and tests.
 * CaffeineScript writes better JavaScript than you do.
