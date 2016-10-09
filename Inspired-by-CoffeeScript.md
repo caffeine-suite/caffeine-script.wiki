@@ -79,9 +79,14 @@ I've built up a very long list of things that should be legal in CoffeeScript. I
 
 #### Should-Be-Legal in CoffeeScript
 ```coffeescript
+###############################
+# Inconsistencies
+###############################
 # block method invocation should be legal
+# swap the order of the args and it works
 myFunction
   arg1
+  foo: bar
 
 # literal object property values should accept any legal expression
 a: b ||
@@ -97,6 +102,9 @@ class Foo extends CustomBaseClass
     foo: -> super
 
 # starting a line with a binary operator should be legal
+# just move the new-line after the && and it works:
+#   a &&
+#   b
 a
 && b
 
