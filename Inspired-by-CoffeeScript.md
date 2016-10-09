@@ -57,7 +57,7 @@ MyComponent
   and this is just commented
   right out!
   And no need to worry about your #'s or ##'s or ###'s... 
-  It's all good :).
+  It is all good :).
 
 # regex blocks - WIP! Still designing these
 # /(foo|bar)[-a-z0-9\[\]\/\\]/
