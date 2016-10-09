@@ -1,8 +1,8 @@
 I love CoffeeScript. I wanted CoffeeScript to be more. There are three main classes of things that inspired me to write CaffeineScript while using CoffeeScript:
 
-* [[Full ES6 Support|Inspired by CoffeeScript#full-es6-support]]
+* [[Full ES6 Support|Inspired by CoffeeScript#full-es6-support]] - You know you want it!
 * [[Should Be Legal and Consistent|Inspired by CoffeeScript#should-be-legal-and-consistent]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
-* [[Better Blocks|Inspired by CoffeeScript#better-blocks|]]
+* [[Better Blocks|Inspired by CoffeeScript#better-blocks|]] - Eliminate almost all token-pair-matching.
 
 ### Full ES6 Support
 
@@ -19,7 +19,7 @@ ES6 Features coming to CaffeineScript
 * language-level syntax for streamlined ES6 Promises
 * Generate cleaner ES6 code: Much of CoffeeScript is now native in JavaScript. CaffeineScript can generate much cleaner code since it targets ES6. Examples: string-interpolation, classes, default-arg-values, destructuring and more
 
-### Better CoffeeScript Blocks
+### Better Blocks
 
 I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I consider them a *major* problem that most people overlook:
 
