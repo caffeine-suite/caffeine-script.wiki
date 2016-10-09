@@ -79,9 +79,9 @@ I've built up a very long list of things that should be legal in CoffeeScript. I
 
 #### Should-Be-Legal in CoffeeScript
 ```coffeescript
-###############################
+#############################################
 # Inconsistencies
-###############################
+#############################################
 # block method invocation should be legal
 # swap the order of the args and it works
 myFunction
@@ -125,7 +125,7 @@ myFunction class Suite
 if myFunction a: b
   c
 
-# should be able to invoke a function on the result of a comprehension
+# should be able to use a comprehension anywhere an expression is allowed
 myFunction for v in myArray
   v
 
