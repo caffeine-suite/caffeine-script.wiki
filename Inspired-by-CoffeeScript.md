@@ -56,7 +56,7 @@ MyComponent
 ##
   and this is just commented
   right out!
-  And don't worry about your #'s or ##'s or ###'s... 
+  And no need to worry about your #'s or ##'s or ###'s... 
   It's all good :).
 
 # regex blocks - WIP! Still designing these
