@@ -117,29 +117,48 @@ b = """
 c = "" To end of line string.
 ```
 
-arrays
+arrays 
 ```coffeescript
-# CoffeeScript
-a = [
-  1
-  2
-  3
-]
-
 # CaffeineScript
+a = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+
+# array-block
+a = []
+  [1, 2, 3]
+  [4, 5, 6]
+  [7, 8, 9]
+
+# implicit arrays
+a = 
+  1, 2, 3
+  4, 5, 6
+  7, 8, 9
+
+# implicit commas
+a = 
+  "Bob"    1976  :male
+  "Alice"  1978  :female
+```
+
+Array forms
+```coffeescript
+# array one-liners
+a = [  1, 2, 3]
+a = [] 1, 2, 3  # no-match 
+a =    1, 2, 3  # array is implicit when there are 2 or more elements
+a =    1  2  3  # implicit commas after number and string literals
+
+# array block
 a = []
   1
   2
   3
-```
 
-array one-liners
-```coffeescript
-# CoffeeScript
-a = [1, 2, 3]
-
-# CaffeineScript
-a = [] 1, 2, 3
+# implicit array block
+a = 
+  1
+  2
+  3
 ```
 
 Object literals are still implicit, but inside other lists such as arrays, you may want to specify multiple objects on a row.
@@ -151,8 +170,8 @@ a = [
   {baz: 3}
 ]
 
-# CaffeineScript - 12 tokens
-a = []
+# CaffeineScript - 11 tokens
+a =
   {} foo: 1
   {} bar: 2
   {} baz: 3
@@ -167,7 +186,7 @@ a = [
   {baz: 3, bud: 4}
 ]
 
-# CaffeineScript - 18 tokens
+# CaffeineScript - 17 tokens
 a = []
   foo: 1, fod: 4
   bar: 2, bad: 4
@@ -188,7 +207,7 @@ a =
   bar: 2 bad: 4
   baz: 3 bud: 4
 
-# Final Token comparision - almost half!
+# Final Token comparison - almost half!
 #   CaffeineScript:12 / CoffeeScript:23 = 48% less
 # (ignoring the `a =`)
 ```
