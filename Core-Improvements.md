@@ -5,15 +5,15 @@ The most significant improvements over CoffeeScript.
 Invoke a method by following it with a list of arguments on separate lines:
 
 ```coffeescript
-# CoffeeScript
-method arg1,
+# CaffeineScript
+method
+  arg1
   arg2
   arg3
   arg4
 
-# CaffeineScript
-method
-  arg1
+# CoffeeScript
+method arg1,
   arg2
   arg3
   arg4
@@ -28,20 +28,28 @@ Currently, the first 5-20 lines of all my files is wasted extracting values from
 
 `include` solves this
 ```coffeescript
-# CoffeeScript
-{merge} = Foundation
-merge b, c
-
 # CaffeineScript
 include Foundation
 merge b, c
 
+# CoffeeScript
+{merge} = Foundation
+merge b, c
+
 # JavaScript
-var merge = Foundation.merge || global.merge;
+let {merge} = Foundation;
 merge(a, b);
 ```
 
 ```coffeescript
+
+# CaffeineScript
+include
+  &:ArtFoundation
+  &:ArtAtomic
+  &:ArtReact
+...
+
 # CoffeeScript
 Foundation = require "art-foundation"
 Atomic = require "art-atomic"
@@ -58,26 +66,6 @@ React = require "art-react"
   TextElement
   arrayWithout
 } = React
-...
-
-# CaffeineScript
-include
-  require "art-foundation"
-  require "art-atomic"
-  require "art-react"
-...
-
-# CaffeineScript - Alt 1
-# string literal args for include become 'require' statements
-include
-  "art-foundation"
-  "art-atomic"
-  "art-react"
-...
-
-# CaffeineScript - Alt 2
-# ArtSuite packages all of ArtFoundation, ArtAtomic, ArtReact and others into one object
-include "art-suite"
 ...
 ```
 
