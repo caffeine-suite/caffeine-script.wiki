@@ -15,7 +15,7 @@ CoffeeScript is my baseline. Given some of what I plan to do, I've decided it's 
 
 * commas after string or number literals are optional
 * implicit array: when a list of two or more items are found and only one item
-* blocks instead of matching bracket tokens
+* blocks instead of matching {} and [] tokens
 
 ```coffeescript
 # ARRAYS
