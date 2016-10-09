@@ -37,6 +37,10 @@ class ColorProps
 a: b ||
   c: d
 
+# the "b &&" shouldn't make this illegal
+a: b && for v in b
+  v
+
 # empty class declarations should be legal expressions
 myFunction class Suite
 
@@ -57,6 +61,11 @@ try foo catch @bar
 legal: / *\n[ \t]*\n/
 illegal: split / *\n[ \t]*\n/
 
+# super should be usuable in any object-literal
+class Foo extends CustomBaseClass
+  @customDefine
+    foo: -> super
+
 ```
 
 
@@ -70,7 +79,7 @@ foo: if test then return null
 ```
 
 
-Legal but Surprising CoffeeScript. Can you guess what these compile to?
+Legal but Surprising CoffeeScript. For fun, I've only shown the input without comment. These all compile, but not to what you'd expect. Test your CoffeeScript expertise! Can you guess what these compile to without actually compiling them?
 ```CoffeeScript
 # Example A
 foo = do
@@ -83,6 +92,12 @@ typeof obj is not "function"
 # Example C
 foo: 123
 foo-bar: 123
+
+# EXAMPLE D
+a
+  href: uri
+  span
+    “content”
 ```
 
 
