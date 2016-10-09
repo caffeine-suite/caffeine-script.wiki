@@ -9,9 +9,9 @@ I love CoffeeScript. I wanted CoffeeScript to be more.
 
 ### Should be Legal and Consistent in CoffeeScript
 
-I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprizing.
+I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising.
 
-#### Illegal CoffeeScript
+#### Should be Legal CoffeeScript
 ```coffeescript
 # block method invocation should be legal
 myFunction
