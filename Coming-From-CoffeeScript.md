@@ -66,23 +66,24 @@ a =
 
 Word string literals
 ```coffeescript
-:foo         # "foo"
+# these are equivalent
+"foo"
+:foo
 
-# combined with implicit arrays makes word lists easy:
-:foo :bar :baz    
-
-# CoffeeScript
+# combined with implicit arrays makes word lists easy!
+# these are equivalent
 ["foo", "bar", "baz"]
+:foo :bar :baz    
 ```
 
 Matchless, block string literals
 ```coffeescript
+# these are equivalent
 foo = "" 
   This string continues to the end of its block.
   It works just like CoffeeScript's multi-line string, but 
   you don't need to worry about matching the end-block.
 
-# CoffeeScript
 foo = "This string continues to the end of its block.
   It works just like CoffeeScript's multi-line string, but 
   you don't need to worry about matching the end-block."
