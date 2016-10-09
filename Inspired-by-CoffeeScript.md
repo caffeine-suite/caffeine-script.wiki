@@ -95,19 +95,9 @@ for demo in demos.sort (a, b) -> a - b
 for v, k of a: 1
   v
 
-# any order of class properties definitions should be legal
-# in general, object literals with comprehension values are a problem for CoffeeScript
-class ColorProps
-  @a: d for e in f
-  @b: g
-
 # literal object property values should accept any legal expression
 a: b ||
   c: d
-
-# the "b &&" shouldn't make this illegal
-a: b && for v in b
-  v
 
 # empty class declarations should be legal expressions
 myFunction class Suite
@@ -141,6 +131,20 @@ a
 # should be able access properties on the result of an 'if'
 if a then b else c
 .then ->
+
+#############################################
+# Object literals with comprehension values 
+# are a problem for CoffeeScript
+#############################################
+# change the order of @a and @b and this works:
+class ColorProps
+  @a: d for e in f
+  @b: g
+
+# remove "b &&" and this works:
+a: b && for v in b
+  v
+
 ```
 
 #### Surprising CoffeeScript
