@@ -83,37 +83,9 @@ I've built up a very long list of things that should be legal in CoffeeScript. I
 myFunction
   arg1
 
-# should be able to invoke a function on the result of a comprehension
-myFunction for v in myArray
-  v
-
-# for/in should accept any expression after in
-for demo in demos.sort (a, b) -> a - b
-  demo
-
-# for/of should accept any expression after of
-for v, k of a: 1
-  v
-
 # literal object property values should accept any legal expression
 a: b ||
   c: d
-
-# empty class declarations should be legal expressions
-myFunction class Suite
-
-# if should take any legal expression as its test
-if myFunction a: b
-  c
-
-# catch should support destructuring
-try
-  foo
-catch {e}
-  e
-
-# oneliner try... works, so should try... catch...
-try foo catch @bar
 
 # regex beginning with a space should be legal in more places
 legal: / *\n[ \t]*\n/
@@ -128,9 +100,56 @@ class Foo extends CustomBaseClass
 a
 && b
 
-# should be able access properties on the result of an 'if'
+# catch should support destructuring
+try
+  foo
+catch {e}
+  e
+
+#############################################
+# Control Structures and Expressions
+#############################################
+
+# empty class declarations should be legal expressions
+myFunction class Suite
+
+# if should take any legal expression as its test
+if myFunction a: b
+  c
+
+# should be able to invoke a function on the result of a comprehension
+myFunction for v in myArray
+  v
+
+# for/in should accept any expression after in
+for demo in demos.sort (a, b) -> a - b
+  demo
+
+# for/of should accept any expression after of
+for v, k of a: 1
+  v
+
+# Should be able to access properties on the result 
+# of an 'if' or other control structure
+# just like any other statement.
 if a then b else c
 .then ->
+
+for demo in demos
+  demo
+.sort()
+
+#############################################
+# Control Structures and WhiteSpace
+#############################################
+
+# oneliner try... works, so should try... catch...
+try foo catch @bar
+
+# switch requires indents while if-else doesn't
+switch foo
+when bar
+else baz
 
 #############################################
 # Object literals with comprehension values 
