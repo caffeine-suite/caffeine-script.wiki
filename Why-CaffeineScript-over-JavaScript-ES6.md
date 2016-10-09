@@ -6,19 +6,19 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two
 #### Syntax
 
 ```coffeescript
-# CaffeineScript - 20 tokens and 1 matching: #{}
+# CaffeineScript - 20 tokens and 1 token-matching: #{}
 # (Please excuse the poor syntax highlighting - github doesn't support CaffeineScript yet...)
 Framework extract createFactory render Div
 
 HelloMessage = createFactory
   render: ->
-    Div "" Hello #{@props.name}.
+    Div '' Hello #{@props.name}.
 
 render HelloMessage name: :Bob
 ```
 
 ```javascript
-// ES6 - 44 tokens and 9 matchings: 4x(), 3x{}, 1x${}, and 1x``
+// ES6 - 44 tokens and 10 token-matchings: 4x(), 3x{}, 1x${}, 1x`` and 1x''
 var {createFactory, render, Div} = Framework;
 
 var HelloMessage = createFactory({
@@ -26,7 +26,7 @@ var HelloMessage = createFactory({
 });
 
 render(HelloMessage({
-  name: "Bob"
+  name: 'Bob'
 }));
 ```
 
