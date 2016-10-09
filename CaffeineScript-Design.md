@@ -6,18 +6,18 @@ Programming is the ultimate lever. Programming is both a tool and a meta-tool. I
 
 * fun & pleasurable to use
 * design for reading (we read 10-100x more code than we write)
-* minimize tokens without sacrifcing clarity
+* minimize tokens without sacrificing clarity
 
 #### Why Minimize Tokens?
 
-Why I think this seemingly oversimplistic goal is powerful:
+Why I think this seemingly over-simplistic goal is powerful:
 
 - Refactorability is the ONLY code quality metric
 - Reducing code size is the easiest and often most effective way to improve refactorability.
 - My overriding programming goal is intentionally simple: write less code.
 - Most good programming practices reduce code-size. The rest increase clarity.
 - I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts.
-- "Without sacrificying clarity" is subjective.
+- "Without sacrificing clarity" is subjective.
 
 #### How small or big should the language be?
 
