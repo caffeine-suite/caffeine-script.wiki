@@ -69,6 +69,10 @@ class Foo extends CustomBaseClass
 # starting a line with a binary operator should be legal
 a
 && b
+
+# should be able access properties on the result of an 'if'
+if a then b else c
+.then ->
 ```
 
 
