@@ -7,6 +7,60 @@ I love CoffeeScript. I wanted CoffeeScript to be more.
 
 ### Full ES6 Support for CoffeeScript
 
+The world is going to ES6, and for good reason. Unfortunately CoffeeScript has been left behind. There is no need for this! We can have awesome CoffeeScript syntax with all the new ES6 features.
+
+CaffeineScript generates exclusively ES6 code. CoffeeScript output will not run without ES6 support. BUT, for backward compatibility with ES5, you can run the output through Babel. It turns out Babel does a better job generating ES5 compliant code than CoffeeScript does.
+
+ES6 Features coming to CaffeineScript
+
+* ES6 Classes fix CoffeeScript's static-member inheritance problems
+* ES6 Destructuring defaults and skip-values: `[a,, b = foo] = bar`
+* ES6 computed object literal keys: `[foo]: 123`
+* ES6 `let` allows for a much cleaner for-in-do pattern
+* language-level syntax for streamlined ES6 Promises
+* Generate cleaner ES6 code: Much of CoffeeScript is now native in JavaScript. CaffeineScript can generate much cleaner code since it targets ES6. Examples: string-interpolation, classes, default-arg-values, destructuring and more
+
+### Better CoffeeScript Blocks
+
+I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I consider them a *major* problem that most people overlook:
+
+* they are visual clutter which distracts from the critical process of reading and understanding code
+* they are non-trivial to fix when wrong, and they are wrong a lot (so much of my life has been wasted fixing mis-matched brackets and parenthesis!)
+* And perhaps the biggest one: they are unfriendly to refactoring. This is huge to me. You can make a good case that how fast you can code is 99% proportional to how fast you can refactor code. Re-ordering code, or moving code in and out of sub-blocks are all some of the most common refactoring tasks. Having to update matching-token-pairs can make these trivial refactorings and make them take 10-100x longer than the otherwise should. Why? Because it's so easy to introduce bugs or waste time fixing syntax errors with bad token-pair-matchings.
+
+CoffeeScript goes a long way towards eliminating token-pair-matching, but it has glaring omissions like array literals.
+
+NOTE: I've left off syntax-highlighting in the block below because github doesn't have CaffeineScript highlighting yet and CoffeeScript highlighting makes a mess of these examples:
+```coffeescript
+# block method invocation
+MyComponent
+  MySubComponent foo: 1
+  MyOtherSubComponent bar: 2
+
+# array blocks
+[] 
+  1
+  2
+  3
+
+# string blocks
+""
+  Hi there!
+  Nice eh?
+  And no need to escape any quotes!
+    " "" """
+    ` `` ```
+    ' '' '''
+
+# comment blocks
+##
+  and this is just commented
+  right out!
+  And don't worry about your #'s or ##'s or ###'s... 
+  It's all good :).
+
+```
+
 ### Should-Be-Legal and Inconsistent CoffeeScript
 
 I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising. I believe CaffeineScript can fix all of these. (NOTE: As of this writing, CafScript is still a work-in-progress.)
@@ -131,5 +185,3 @@ foo: return null
 # ERROR: cannot use a pure statement in an expression
 foo: if test then return null
 ```
-
-### Better CoffeeScript Blocks
