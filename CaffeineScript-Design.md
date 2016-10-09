@@ -5,7 +5,7 @@ Programming is the ultimate lever. Programming is both a tool and a meta-tool. I
 ### Primary Design Stragies
 
 * fun & pleasurable to use
-* design for reading (we read 10x more code than we write)
+* design for reading (we read 10-100x more code than we write)
 * minimize tokens without sacrifcing clarity
 
 #### Why Minimize Tokens?
