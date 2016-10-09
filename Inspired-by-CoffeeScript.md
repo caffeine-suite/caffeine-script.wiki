@@ -7,11 +7,11 @@ I love CoffeeScript. I wanted CoffeeScript to be more.
 
 ### Full ES6 Support for CoffeeScript
 
-### Should be Legal and Consistent in CoffeeScript
+### Should-Be-Legal and Consistent CoffeeScript
 
 I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising.
 
-#### Should be Legal CoffeeScript
+#### Should-Be-Legal CoffeeScript
 ```coffeescript
 # block method invocation should be legal
 myFunction
