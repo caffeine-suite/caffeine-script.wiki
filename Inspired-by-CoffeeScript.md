@@ -1,11 +1,10 @@
 I love CoffeeScript. I wanted CoffeeScript to be more.
 
-* [[Inspired by CoffeeScript|Full ES6 Support for CoffeeScript]]
-* [[Should be Legal and Inconsistent CoffeeScript|Inspired by CoffeeScript#should-be-legal-and-inconsistent-coffeescript]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
-* [[Better CoffeeScript Blocks|Inspired by CoffeeScript#better-blocks|]]
-* [[Inspired by CoffeeScript|Better CoffeeScript Consistency]]
+* [[Full ES6 Support for CoffeeScript|Inspired by CoffeeScript#full-es6-support]]
+* [[Should-Be-Legal and Consistent|Inspired by CoffeeScript#should-be-legal-and-inconsistent-coffeescript]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
+* [[Bette Blocks|Inspired by CoffeeScript#better-blocks|]]
 
-### Full ES6 Support for CoffeeScript
+### Full ES6 Support
 
 The world is going to ES6, and for good reason. Unfortunately CoffeeScript has been left behind. There is no need for this! We can have awesome CoffeeScript syntax with all the new ES6 features.
 
