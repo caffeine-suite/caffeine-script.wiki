@@ -97,8 +97,8 @@ foo = do
 typeof obj is not "function"
 
 # Example C
-foo: 123
-foo-bar: 123
+foo_bar: a
+foo-bar: b
 
 # EXAMPLE D
 a
