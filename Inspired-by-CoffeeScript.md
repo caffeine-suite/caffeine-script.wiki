@@ -30,7 +30,7 @@ I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I c
 
 CoffeeScript goes a long way towards eliminating token-pair-matching, but it has glaring omissions like array literals.
 
-NOTE: I've left off syntax-highlighting in the block below because github doesn't have CaffeineScript highlighting yet and CoffeeScript highlighting makes a mess of these examples:
+NOTE: Existing github syntax-highlighting kinda mangles these examples, but it's better than nothing.
 ```coffeescript
 # block method invocation
 MyComponent
