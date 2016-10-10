@@ -176,7 +176,7 @@ a =
 
 #### Surprising CoffeeScript
 
-For fun, I've only shown the input without comment. These all compile, but not to what you'd expect. Test your CoffeeScript expertise! Can you guess what these compile to without actually compiling them?
+These all compile, but not to what you'd expect. For fun, I've only shown the input without comment. Test your CoffeeScript expertise! Can you guess what these compile to without actually compiling them?
 ```CoffeeScript
 # Example A
 foo = do
