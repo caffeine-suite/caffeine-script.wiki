@@ -196,7 +196,7 @@ foo_bar: a
 foo-bar: b
 ```
 
-EXAMPLE D
+Example D
 ```CoffeeScript
 a
   href: uri
@@ -204,13 +204,13 @@ a
     “content”
 ```
 
-EXAMPLE E
+Example E
 ```CoffeeScript
 switch a
   when b then if c then d else e
 ```
 
-EXAMPLE F
+Example F
 ```CoffeeScript
 a: b if c
 d: 1
