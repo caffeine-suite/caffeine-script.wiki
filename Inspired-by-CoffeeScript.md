@@ -215,8 +215,10 @@ Example F
 a: b if c
 d: 1
 e: f if g
+```
 
-# EXAMPLE G - lines starting with '.'
+Example G - lines starting with '.'
+```CoffeeScript
 new Class
 .foo
 
