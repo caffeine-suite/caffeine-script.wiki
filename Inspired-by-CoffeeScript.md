@@ -177,30 +177,41 @@ a =
 #### Surprising CoffeeScript
 
 These all compile, but not to what you'd expect. For fun, I've only shown the input without comment. Test your CoffeeScript expertise! Can you guess what these compile to without actually compiling them?
+
+Example A
 ```CoffeeScript
-# Example A
 foo = do
  a
  b
+```
 
-# Example B
+Example B
+```CoffeeScript
 typeof obj is not "function"
+```
 
-# Example C
+Example C
+```CoffeeScript
 foo_bar: a
 foo-bar: b
+```
 
-# EXAMPLE D
+EXAMPLE D
+```CoffeeScript
 a
   href: uri
   span
     “content”
+```
 
-# EXAMPLE E
+EXAMPLE E
+```CoffeeScript
 switch a
   when b then if c then d else e
+```
 
-# EXAMPLE F
+EXAMPLE F
+```CoffeeScript
 a: b if c
 d: 1
 e: f if g
