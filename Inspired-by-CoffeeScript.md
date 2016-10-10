@@ -78,10 +78,8 @@ MyComponent
 I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising. I believe CaffeineScript can fix all of these. (NOTE: As of this writing, CafScript is still a work-in-progress.)
 
 #### Should-Be-Legal in CoffeeScript
+Inconsistencies
 ```coffeescript
-#############################################
-# Inconsistencies
-#############################################
 # block method invocation should be legal
 # swap the order of the args and it works
 myFunction
@@ -113,11 +111,10 @@ try
   foo
 catch {e}
   e
+```
 
-#############################################
-# Control Structures and Expressions
-#############################################
-
+Control Structures and Expressions
+```coffeescript
 # empty class declarations should be legal expressions
 myFunction class Suite
 
@@ -146,11 +143,10 @@ if a then b else c
 for demo in demos
   demo
 .sort()
+```
 
-#############################################
-# Control Structures and WhiteSpace
-#############################################
-
+Control Structures and WhiteSpace
+```coffeescript
 # oneliner try... works, so should try... catch...
 try foo catch @bar
 
@@ -158,11 +154,10 @@ try foo catch @bar
 switch foo
 when bar
 else baz
+```
 
-#############################################
-# Object literals with comprehension values 
-# are a problem for CoffeeScript
-#############################################
+Object literals with comprehensions or tail control structures are a problem in CoffeeScript. 
+```coffeescript
 # change the order of @a and @b and this works:
 class ColorProps
   @a: d for e in f
@@ -171,6 +166,11 @@ class ColorProps
 # remove "b &&" and this works:
 a: b && for v in b
   v
+
+# remove "if path" to make this legal
+a = 
+  path: path if path
+  label: label if label
 
 ```
 
@@ -200,7 +200,12 @@ a
 switch a
   when b then if c then d else e
 
-# EXAMPLE F - lines starting with '.'
+# EXAMPLE F
+a: b if c
+d: 1
+e: f if g
+
+# EXAMPLE G - lines starting with '.'
 new Class
 .foo
 
