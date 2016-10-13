@@ -95,6 +95,7 @@ b = """
   string with newlines.
   """
 c = "To end of line string."
+d = f "word-string", foo
 
 # CaffeineScript
 a = ""
@@ -106,6 +107,7 @@ b = """
   my multiline
   string with newlines.
 c = "" To end of line string.
+d = f :word-string, foo
 ```
 
 CaffeineScript Arrays Literals
