@@ -362,32 +362,31 @@ CoffeeScript shortcomings:
 
 Object extraction
 ```coffeescript
+# CafScript - 6 tokens
+compile() extract compiled extract js
+# OR
+compile() extract compiled.js
+
 # CoffeeScript - 10 tokens
 {compiled:{js}} = compile()
-
-# CoffeeScript without pattern assignment - 8 tokens
+# OR, without pattern assignment, its actually shorter - 8 tokens
 js = compile().compiled.js
-
-# CaffeineScript - 6 tokens
-compile() extract compiled extract js
 ```
 
 Object extraction
 ```coffeescript
-# CoffeeScript - 10 tokens
-{Elements:{Base, Bitmap}} = Engine
-
-# CoffeeScript alt - 12 tokens
-{Elements} = Engine
-{Base, Bitmap} = Elements
-
-# CaffeineScript - 7 tokens
+# CafScript - 7 tokens
 Engine extract Elements extract Base, Bitmap
-
-# CaffeineScript alt - 6 tokens
+# OR - 6 tokens
 Engine extract Elements extract
   Base
   Bitmap
+
+# CoffeeScript - 10 tokens
+{Elements:{Base, Bitmap}} = Engine
+# OR - 12 tokens
+{Elements} = Engine
+{Base, Bitmap} = Elements
 ```
 
 Array extraction
