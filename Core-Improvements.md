@@ -138,7 +138,7 @@ All CaffeineScript Array Literal Forms for 1D Arrays
 ```coffeescript
 # array one-liners
 a =   [1, 2, 3]
-a = [] 1, 2, 3  # no-match 
+a = [] 1, 2, 3  # one-liner array without bracket-matching
 a =    1, 2, 3  # array is implicit when there are 2 or more elements
 a =    1  2  3  # implicit commas after number and string literals
 
