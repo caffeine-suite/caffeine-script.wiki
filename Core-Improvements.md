@@ -240,18 +240,6 @@ a =
   foo: 3
 ```
 
-
-function definitions
-```coffeescript
-# CoffeeScript
-a = (foo, bar, baz, who) ->
-  # ...
-
-# CaffeineScript
-a = () foo, bar, baz, who ->
-  # ...
-```
-
 ### Consistent Meaning for lines starting with '.' (and other binary operators)
 
 New rules:
