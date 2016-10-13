@@ -24,9 +24,15 @@ method(arg1, arg2, arg3, arg4);
 
 ### include
 
+Automatically import any unassigned variable references from the specified library-objects, and, failing that, from the global namespace.
+
+#### Motivation
+
 Currently, the first 5-20 lines of all my files are wasted extracting values from libraries. These need to be constantly updated as I use new parts from my libraries in each file. Also, they tend to accumulate junk over time; I rarely remove extracted values no longer need.
 
 `include` solves this
+
+#### Example
 ```coffeescript
 # CaffeineScript
 include Foundation
