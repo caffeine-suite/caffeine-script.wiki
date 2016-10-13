@@ -25,7 +25,8 @@ I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I c
 
 * they are visual clutter which distracts from the critical process of reading and understanding code
 * they are non-trivial to fix when wrong, and they are wrong a lot (so much of my life has been wasted fixing mis-matched brackets and parenthesis!)
-* And perhaps the biggest one: they are unfriendly to refactoring. This is huge to me. You can make a good case that how fast you can code is 99% proportional to how fast you can refactor code. Re-ordering code, or moving code in and out of sub-blocks are all some of the most common refactoring tasks. Having to update matching-token-pairs can make these trivial refactorings and make them take 10-100x longer than the otherwise should. Why? Because it's so easy to introduce bugs or waste time fixing syntax errors with bad token-pair-matchings.
+* And perhaps the biggest one: they are unfriendly to refactoring. This is huge. You can make a good case that how fast you can code is 99% proportional to how fast you can refactor code. Re-ordering code, or moving code in and out of sub-blocks are some of the most common refactoring tasks. Having to update matching-token-pairs can cause these trivial refactors to take 10-100x longer than the otherwise should. Why? Because it's so easy to introduce bugs or waste time fixing syntax errors with bad token-pair-matchings.
+* In an indentation-based language these refactors *are* trivial. You can just change the order of lines or change their indentation level and rarely introduce bugs.
 
 CoffeeScript goes a long way towards eliminating token-pair-matching, but it has glaring omissions like array literals.
 
