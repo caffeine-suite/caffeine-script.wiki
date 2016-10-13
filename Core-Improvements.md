@@ -351,7 +351,7 @@ encodedBitmap
   || defaultUrl
 ```
 
-### Improved pattern assignment
+### Improved Pattern Assignment / Destructuring
 
 CoffeeScript shortcomings:
 
