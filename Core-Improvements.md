@@ -246,15 +246,15 @@ New rules:
 
 * starting a line with '.' applies the '.' operator to the return result of the previous line
   * think of it as-if the previous line had ()s around the whole line
-  * or, think of it as like a binary operator with the lowest precedence
+  * or, think of it as a binary operator with the lowest precedence
 * indenting and starting a line with '.' acts as-if there was no newline
   * it directly apples to the last token on the previous line
-  * or, think of it as like a binary operator with the highest precedence
+  * or, think of it as a binary operator with the highest precedence
 * PROS
   * Predictability
   * Editability - changing the order of lines has a straightforward result
   * Further reduces the needs for ()s
-  * Works in more (all) places (after an if-statement for example)
+  * Works in after all statements and expressions (after an if-statement for example)
 
 Just '.'
 ```coffeescript
