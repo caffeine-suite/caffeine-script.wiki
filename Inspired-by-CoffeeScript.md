@@ -30,6 +30,7 @@ I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I c
 
 CoffeeScript goes a long way towards eliminating token-pair-matching, but it has glaring omissions like array literals.
 
+#### New Indentation-Block Types
 NOTE: Existing github syntax-highlighting kinda mangles these examples, but it's better than nothing.
 ```coffeescript
 # block method invocation
