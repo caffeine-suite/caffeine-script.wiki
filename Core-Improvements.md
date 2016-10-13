@@ -206,6 +206,22 @@ a =
 # (ignoring the `a =`)
 ```
 
+Duplicate property names in Object-literals start a new object in the list:
+```coffeescript
+# CoffeeScript - 16 tokens
+a = [
+  {foo: 1}
+  {foo: 2}
+  {foo: 3}
+]
+
+# CaffeineScript - 8 tokens
+a = 
+  foo: 1
+  foo: 2
+  foo: 3
+```
+
 
 function definitions
 ```coffeescript
