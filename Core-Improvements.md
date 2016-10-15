@@ -358,7 +358,9 @@ CoffeeScript shortcomings:
 * anything more than trivial [] and {} extraction generally isn't worth it
   * isn't any more token-efficient than non-pattern assignment
   * it is hard to read since data flow is going right-to-left initially and then left-to-right
+* CoffeeScript/ES6 destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
 * requires a lot of {} and [] matching
+* NOTE: The old style of destructuring will continue to be supported. It's the same as ES6, so it will be familiar with JavaScript programmers, and it has slightly different semantics.
 
 Object extraction
 ```coffeescript
