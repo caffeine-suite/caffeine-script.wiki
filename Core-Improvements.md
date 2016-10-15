@@ -426,6 +426,11 @@ Engine extract? Elements extract? Base, Bitmap
 
 Default extraction
 ```coffeescript
+# CaffeineScript - 12 tokens
+Engine extract? Elements extract?
+  Base = default1
+  Bitmap = default2
+
 # CoffeeScript - 21 tokens
 {Elements:{Base, Bitmap}} = Engine if Engine?.Elements
 Base ||= default1
@@ -434,11 +439,6 @@ Bitmap ||= default2
 # Javascript - 36 tokens
 var Base = (Engine && Engine.Elements && Engine.Elements.Base) || default1;
 var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
-
-# CaffeineScript - 12 tokens
-Engine extract? Elements extract?
-  Base = default1
-  Bitmap = default2
 ```
 
 Function argument extraction with defaults
@@ -461,6 +461,24 @@ Function argument extraction, capture unextracted argument, with full defaults
 
 # CaffeineScript - 14 tokens
 (options = {} extract a = 1, b = 2) ->
+```
+
+Used in an expression, extract returns:
+
+1. false if any of the extractions returned null or undefined
+2. Otherwise returns the last extracted value
+
+```coffeescript
+# CafScript
+if MyLib extract foo bar baz
+  foo bar baz()
+else throw new Error "Expected MyLive to have foo, bar and baz!"
+```
+```coffeescript
+# CafScript
+if MyLib extract foo extract? boo
+  boo()
+else throw new Error "Failed to find MyLive.foo.boo!"
 ```
 
 Works like other binary operators
