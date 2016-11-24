@@ -12,7 +12,7 @@ array myIndex, myValue in mySource
 ```
 #### Syntax
 
-```
+```coffeescript
 comprehension: type /from|in/? expression clauses
 comprehension: type variableDefinition /from|in/ expression clauses
 
