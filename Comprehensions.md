@@ -10,6 +10,20 @@ array myIndex, myValue in mySource with myValue
 array myIndex, myValue in mySource
   myValue
 ```
+#### Syntax
+
+```
+comprehension: /object|array|map|each|find/ /from|in/? expression clauses
+comprehension: /object|array|map|each|find/ variableDefinition /from|in/ expression clauses
+clauses: intoClause? byClause? whenClause? withClause?
+
+intoClause: /into/ expression
+byClause:   /by/ expression
+whenClause: /when/ expression
+
+withClause: /with|do/ expression
+withClause: block
+```
 
 #### When
 ```coffeescript
