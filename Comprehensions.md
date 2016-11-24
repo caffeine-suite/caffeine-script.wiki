@@ -13,9 +13,11 @@ array myIndex, myValue in mySource
 #### Syntax
 
 ```
-comprehension: /object|array|map|each|find/ /from|in/? expression clauses
-comprehension: /object|array|map|each|find/ variableDefinition /from|in/ expression clauses
-clauses: intoClause? byClause? whenClause? withClause?
+comprehension: type /from|in/? expression clauses
+comprehension: type variableDefinition /from|in/ expression clauses
+
+type:       /object|array|map|each|find/
+clauses:    intoClause? byClause? whenClause? withClause?
 
 intoClause: /into/ expression
 byClause:   /by/ expression
