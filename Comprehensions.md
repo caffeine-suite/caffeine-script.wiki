@@ -30,7 +30,7 @@ withClause: block
 #### When
 ```coffeescript
 # create a new array
-# from ever value in mySource
+# from every value in mySource
 # that is true for: myTest value
 array value in mySource when myTest value
 ```
