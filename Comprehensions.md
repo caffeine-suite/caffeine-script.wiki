@@ -30,14 +30,13 @@ comprehension: type /from|in/? fromClause optionalClauses
 comprehension: type variableDefinition /from|in/ fromClause optionalClauses
 
 type:                 /object|array|map|each|find/
-optionalClauses:      intoClause? byClause? whenClause? withClause?
+fromClause:                    expression
 
-fromClause:           expression
-intoClause: /into/    expression
-byClause:   /by/      expression
+optionalClauses: intoClause? byClause? whenClause? withClause?
+intoClause: /into/             expression
+byClause:   /by/               expression
 whenClause: /when|while|until/ expression
-
-withClause: /with|do/ expression
+withClause: /with|do/          expression
 withClause: block
 ```
 
