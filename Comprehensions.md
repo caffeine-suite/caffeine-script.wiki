@@ -20,8 +20,10 @@ Comprehensions start with a reserved word which indicates the *type* of the comp
   * `object` returns a new object
   * `map` returns a new Map
 * Comprehension-like loops
-  * `each` returns the 
-
+  * `each` returns the fromClause value or the value specified in the variableDefinition
+  * `find` 
+    * if a whenClause is specified, find returns the value of the first withClause and stops.
+    * if there is no whenClause, find returns the first present value returned from a withClause and stops.
 
 #### Syntax
 
@@ -38,7 +40,26 @@ byClause:   /by/               expression
 whenClause: /when|while|until/ expression
 withClause: /with|do/          expression
 withClause: block
+
+variableDefinition: functionParams
 ```
+
+#### Variable Definition
+
+Variable definition uses the same syntax as function parameters - without the parenthesis. Order matters as does the number of parameters:
+
+* 0 variables - You don't have to specify any variables. Since the with-clause returns the value from each iteration by default, this can be useful. Most the time, though, you'll want to be able to access one or more of the loop variables.
+* 1 variable: value
+* 2 variables: key, value
+* 3 variables: key, value, out
+
+Where:
+* key: is the index or property-name for the current value
+* value: the current value
+* out: the value the comprehension will return
+
+Each iteration of the loop sets key, value and out.  
+
 
 #### When
 ```coffeescript
