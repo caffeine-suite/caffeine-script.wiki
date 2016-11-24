@@ -19,9 +19,9 @@ comprehension: type variableDefinition /from|in/ expression clauses
 type:       /object|array|map|each|find/
 clauses:    intoClause? byClause? whenClause? withClause?
 
-intoClause: /into/ expression
-byClause:   /by/ expression
-whenClause: /when/ expression
+intoClause: /into/    expression
+byClause:   /by/      expression
+whenClause: /when/    expression
 
 withClause: /with|do/ expression
 withClause: block
