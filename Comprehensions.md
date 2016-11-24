@@ -23,7 +23,7 @@ Comprehensions start with a reserved word which indicates the *type* of the comp
   * `each` returns the fromClause value or the value specified in the variableDefinition
   * `find` 
     * with whenClause: returns the value of the first withClause and stops
-    * without whenClause: returns the first present value returned from a withClause and stops
+    * without whenClause: returns the first present value returned from withClause and stops
 
 #### Syntax
 
