@@ -22,8 +22,8 @@ Comprehensions start with a reserved word which indicates the *type* of the comp
 * Comprehension-like loops
   * `each` returns the fromClause value or the value specified in the variableDefinition
   * `find` 
-    * if a whenClause is specified, find returns the value of the first withClause and stops.
-    * if there is no whenClause, find returns the first present value returned from a withClause and stops.
+    * with whenClause: returns the value of the first withClause and stops
+    * without whenClause: returns the first present value returned from a withClause and stops
 
 #### Syntax
 
