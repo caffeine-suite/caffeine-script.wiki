@@ -10,18 +10,32 @@ array myIndex, myValue in mySource with myValue
 array myIndex, myValue in mySource
   myValue
 ```
+
+#### Types
+
+Comprehensions start with a reserved word which indicates the *type* of the comprehension. The types are:
+
+* True Comprehensions
+  * `array` returns a new array
+  * `object` returns a new object
+  * `map` returns a new Map
+* Comprehension-like loops
+  * `each` returns the 
+
+
 #### Syntax
 
 ```coffeescript
-comprehension: type /from|in/? expression clauses
-comprehension: type variableDefinition /from|in/ expression clauses
+comprehension: type /from|in/? fromClause optionalClauses
+comprehension: type variableDefinition /from|in/ fromClause optionalClauses
 
-type:       /object|array|map|each|find/
-clauses:    intoClause? byClause? whenClause? withClause?
+type:                 /object|array|map|each|find/
+optionalClauses:      intoClause? byClause? whenClause? withClause?
 
+fromClause:           expression
 intoClause: /into/    expression
 byClause:   /by/      expression
-whenClause: /when/    expression
+whenClause: /when|while|until/ expression
 
 withClause: /with|do/ expression
 withClause: block
