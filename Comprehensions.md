@@ -1,6 +1,6 @@
 #### Basic forms
 ```coffeescript
-# all these are equivalent
+# all these these return a new array of every value in mySource
 array mySource 
 array myValue in mySource
 array myValue in mySource with myValue
