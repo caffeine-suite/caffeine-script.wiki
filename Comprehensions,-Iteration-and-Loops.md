@@ -18,7 +18,6 @@ Comprehensions start with a reserved word which indicates the *type* of the comp
 * True Comprehensions
   * `array` returns a new array
   * `object` returns a new object
-  * `map` returns a new Map
 * Comprehension-like loops
   * `each` returns the fromClause value or the value specified in the variableDefinition
   * `find` 
@@ -32,7 +31,7 @@ Comprehensions start with a reserved word which indicates the *type* of the comp
 comprehension: type /from|in/? fromClause optionalClauses
 comprehension: type variableDefinition /from|in/ fromClause optionalClauses
 
-type:       /object|array|map|each|find/
+type:       /object|array|each|find/
 fromClause: expression
 
 optionalClauses: intoClause? byClause? whenClause? withClause?
