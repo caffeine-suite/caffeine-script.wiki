@@ -36,10 +36,10 @@ type:       /object|array|map|each|find/
 fromClause: expression
 
 optionalClauses: intoClause? byClause? whenClause? withClause?
-intoClause: /into/             expression
-byClause:   /by/               expression
-whenClause: /when|while|until/ expression
-withClause: /with|do/          expression
+intoClause: /into/     expression
+byClause:   /by/       expression
+whenClause: /when/     expression
+withClause: /with|do/  expression
 withClause: block
 
 variableDefinition: functionParams
