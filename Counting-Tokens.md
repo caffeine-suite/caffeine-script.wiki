@@ -12,7 +12,7 @@ The edge cases below could be parsed by a tokenizer either way.
 
 Below are some examples where there should be no controversy. There is only one way a tokenizer could parse them:
 
-* 3 tokens: ```[1]```
+* This is 3 tokens: ```[1]```
 
 #### Not All Tokens are Equal Mental Burden
 
