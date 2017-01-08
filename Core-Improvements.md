@@ -2,7 +2,7 @@ The most significant improvements over CoffeeScript.
 
 ### Block method invocation
 
-Invoke a method by following it with a list of arguments on separate lines:
+Invoke a method by following it with an indented list of arguments on separate lines:
 
 ```coffeescript
 # CaffeineScript
