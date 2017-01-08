@@ -28,10 +28,10 @@ Requiring a lot of things? Having to edit your require statements a lot when you
 
 ```coffeescript
 # CaffeineScript
-&:ArtSuite
-&:MyLocalFile
-&:MyLocalDir/AnotherFile
-{log} = &:ArtSuite
+&ArtSuite
+&MyLocalFile
+&MyLocalDir/AnotherFile
+{log} = &ArtSuite
 
 # CoffeeScript
 ArtSuite = require 'art-suite'
@@ -71,9 +71,9 @@ merge(a, b);
 
 # CaffeineScript
 include
-  &:ArtFoundation
-  &:ArtAtomic
-  &:ArtReact
+  &ArtFoundation
+  &ArtAtomic
+  &ArtReact
 ...
 
 # CoffeeScript
