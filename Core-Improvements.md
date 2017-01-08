@@ -1,5 +1,7 @@
 The most significant improvements over CoffeeScript.
 
+I count tokens in many examples below to show how CaffeineScript improves over CoffeeScript and JavaScript ES6. Learn more about [[Counting Tokens]].
+
 ### Block method invocation
 
 Invoke a method by following it with an indented list of arguments on separate lines:
@@ -589,20 +591,3 @@ foo: 1
 foo.bar: 2
 foo-bar: 3
 ```
-
-# NOTE: Counting Tokens
-
-I'm still refining what I consider a token. Strictly, it's what the tokenizer of a parser recognizes, but depending on how you write your tokenizer, you can alter the count.
-
-The edge cases below could be parsed by a tokenizer either way.
-
-* 1 token: empty brackets ```{}, [], ""```
-  * why: conceptually these are single entities and, when reading code, are understood as a single, simple thing
-* 1 tokens: labels ```foo: 123```
-  * why: removing ':' usually breaks parsing, if not, it results in radically different semantics
-* 2 tokens: trailing questionmark: ```foo?```
-  * why: Removing the '?' results in another legal parse with different semantics
-
-Below are some examples where there is not controversy. There is only one way a tokenizer could parse them:
-
-* 3 tokens: ```[1]```
