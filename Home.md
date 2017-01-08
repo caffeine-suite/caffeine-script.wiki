@@ -2,11 +2,11 @@
 
 CaffeineScript makes programming more wonderful, code more beautiful and programmers more productive.
 
+CaffeineScript is a lean, high-level programming language that compiles to JavaScript that is inspired by CoffeeScript, Ruby and ES6.
+
+#### Motivation
+
 I'm making this language for me, much as Matz did with Ruby. If you agree with the philosophy behind the language, maybe it's for you too.
-
-### What is CaffeineScript?
-
-CaffeineScript is a lean, high-level programming language that compiles to JavaScript. It is inspired by CoffeeScript, Ruby and ES6.
 
 #### Wiki TOC
 
