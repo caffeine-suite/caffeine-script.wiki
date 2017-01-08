@@ -8,7 +8,7 @@ I love CoffeeScript. I wanted CoffeeScript to be more. There are three main clas
 
 The world is going to ES6, and for good reason. Unfortunately CoffeeScript has been left behind. There is no need for this! We can have awesome CoffeeScript syntax with all the new ES6 features.
 
-CaffeineScript generates exclusively ES6 code. CoffeeScript output will not run without ES6 support. BUT, for backward compatibility with ES5, you can run the output through Babel. It turns out Babel does a better job generating ES5 compliant code than CoffeeScript does.
+CaffeineScript generates exclusively ES6 code. CaffeineScript output will not run without ES6 support. BUT, for backward compatibility with ES5, you can run the output through Babel. It turns out Babel does a better job generating ES5 compliant code than CoffeeScript does.
 
 ES6 Features coming to CaffeineScript
 
