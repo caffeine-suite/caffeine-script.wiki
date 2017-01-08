@@ -3,9 +3,10 @@ I'm still refining what I consider a token. Strictly, it's what the tokenizer of
 The edge cases below could be parsed by a tokenizer either way.
 
 * 1 token: empty brackets ```{}, [], ""```
-  * Why? Conceptually these are single entities and, when reading code, are understood as a single, simple thing
+  * Conceptually these are single entities and, when reading code, are understood as a single, simple thing
 * 1 tokens: labels ```foo: 123``` (this example is 2 tokens - the label and the number)
-  * Why? Removing ':' usually breaks parsing, if not, it results in radically different semantics
+  * Removing ':' usually breaks parsing, if not, it results in radically different semantics.
+  * `"foo"` and `foo` are both obviously 1-token, therefor `foo:` should also be counted as 1-token.
 * 2 tokens: trailing questionmark: ```foo?```
   * Why? Removing the '?' results in another legal parse with different semantics
 
