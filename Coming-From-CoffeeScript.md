@@ -14,7 +14,7 @@ CoffeeScript is my baseline. Given some of what I plan to do, I've decided it's 
 ### Object and Array Literals
 
 * commas after string or number literals are optional
-* implicit array: when a list of two or more items are found and only one item
+* implicit array: when a list of two or more items are found and only one item is expected
 * blocks instead of matching {} and [] tokens
 
 ```coffeescript
