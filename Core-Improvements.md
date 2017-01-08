@@ -551,8 +551,6 @@ class Foo extends Art.Foundation.BaseObject
 
 CoffeeScript's 'for' loop is actually a 'map.' Sometimes you don't want that. This is both a performance and a semantic problem.
 
-(I'm still debating what the keywords should be.)
-
 ```coffeescript
 # CoffeeScript
 # create and return new array
@@ -569,7 +567,7 @@ CoffeeScript's 'for' loop is actually a 'map.' Sometimes you don't want that. Th
 # CaffeineScript
 # create and return new array
 (list) ->
-  map element in list
+  array element from list
     element.foo
 
 # return list; doesn't create a new array
