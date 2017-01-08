@@ -254,7 +254,7 @@ New rules:
   * Predictability
   * Editability - changing the order of lines has a straightforward result
   * Further reduces the needs for ()s
-  * Works in after all statements and expressions (after an if-statement for example)
+  * Works after all statements and expressions (after an if-statement for example)
 
 Just '.'
 ```coffeescript
