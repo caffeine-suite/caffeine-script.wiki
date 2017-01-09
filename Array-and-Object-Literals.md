@@ -142,9 +142,9 @@ a = {} # < explicit object literal block
 ```
 
 ```javascript
-# Javascript
+# Javascript ES6
 a = {
-  user:    user,
+  user,
   caption: post.caption,
   count:   this.count,
   "a + b": a + b,
