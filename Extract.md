@@ -61,7 +61,7 @@ myArray extract []
   c
 ```
 
-### Conditional Extraction
+## Conditional Extraction
 ```coffeescript
 # CoffeeScript - 7 tokens
 {Elements} = Engine if Engine
@@ -79,7 +79,7 @@ Engine extract? Elements
 Engine extract? Elements extract? Base, Bitmap
 ```
 
-### Default Extraction
+## Default Extraction
 ```coffeescript
 # CaffeineScript - 12 tokens
 Engine extract? Elements extract?
@@ -105,7 +105,7 @@ var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
 # CaffeineScript - 8 tokens
 (extract? a, b) ->
 ```
-#### Plus Unextracted Argument Capture
+### Function Argument Extraction with Defaults AND Unextracted Argument Capture
 ```coffeescript
 # CoffeeScript - 19 tokens
 (options = {}) ->
@@ -117,7 +117,7 @@ var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
 (options = {} extract a = 1, b = 2) ->
 ```
 
-### Extract's Return-Value
+## Extract's Return-Value
 
 Used in an expression, extract returns:
 
