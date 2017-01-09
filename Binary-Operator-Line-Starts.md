@@ -108,8 +108,7 @@ encodedBitmap ||
 (sourceUrl && RestClient.get sourceUrl || defaultUrl)
 ```
 ```javascript
-// Javascript
-# CoffeeScript - 19 tokens
+// Javascript 24 tokens
 encodedBitmap ||
   (file && readAsBinaryString(file)) ||
   (sourceUrl && RestClient.get(sourceUrl || defaultUrl));
