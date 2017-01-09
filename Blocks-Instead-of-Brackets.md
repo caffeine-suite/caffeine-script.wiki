@@ -5,6 +5,8 @@ I've wasted too many months (years?!?) of my life searching for mismatched begin
 Div
   'Click this link to learn about an awesome language: '
   A href: 'http://CafScript.com', 'CafScript'
+
+
   
 # Block Strings
 log ""
@@ -12,12 +14,15 @@ log ""
   Even this: '"" """'
   Because it is indented, almost nothing needs to be escaped.
 
-# Block Comments
 
+
+# Block Comments
 ##
   All indented text after a double ## is escaped!
   All characters are legal, including any combination of: / * #
   (please imagine these three lines syntax-highlighted as comments!)
+
+
 
 # NOTE: This is github's CoffeeScript syntax highlighting.
 # It's close enough to help, I think, but...
