@@ -1,5 +1,30 @@
 I've wasted too many months (years?!?) of my life searching for mismatched begin/end-blocks, brackets, quotes, etc. CoffeeScript's indention-based blocks help, but there are still lots of places matching delimiters are required. Let's eliminated the need for all matching delimiters and just use block indention.
 
+```coffeescript
+# NOTE: This is github's CoffeeScript syntax highlighting.
+# It's close enough to help, I think, but...
+# please excuse when it is wrong for CaffeineScript.
+# I look forward to github syntax highlighting support for CaffeineScript!
+
+# Block Method Invocation
+Div
+  'Click this link to learn about an awesome language: '
+  A href: 'http://CafScript.com', 'CafScript'
+  
+# Block Strings
+log ""
+  The rest of this indented area is in the string.
+  Even this: '"" """'
+  Because it is indented, almost nothing needs to be escaped.
+
+# Block Comments
+
+##
+  All indented text after a double ## is escaped!
+  All characters are legal, including and combination of: / * #
+  (please imagine these three lines syntax-highlighted as comments!)
+```
+
 * [[Strings]]
 * [[Array and Object Literals]]
 
