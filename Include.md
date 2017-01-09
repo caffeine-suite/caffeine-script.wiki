@@ -59,6 +59,7 @@ merge b, c
 # CoffeeScript
 {merge = global.merge} = Foundation
 merge b, c
+```
 
 ```javascript
 // JavaScript ES6
