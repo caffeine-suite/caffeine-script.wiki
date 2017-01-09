@@ -52,6 +52,7 @@ let {merge = global.merge} = Foundation;
 merge(a, b);
 ```
 
-### Vs Javascript `with`
+### Vs Javascript 'with'
 
+Include looks a bit like the maligned Javascript 'with,' but there are significant differences:
 [[Comparing Include and With]]
