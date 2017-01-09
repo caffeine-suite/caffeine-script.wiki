@@ -10,11 +10,20 @@ I'm making this language for me, much as Matz did with Ruby. If you agree with t
 
 #### Wiki TOC
 
-* About the Language
-  * [[Core Improvements]]
-  * [[CaffeineScript Design]]
+About the Language
+* [[CaffeineScript Design]]
 
-* Comparing with CoffeeScript and JavaScript
+Highlights
+* [[Blocks Instead of Brackets]]
+* [[Everything Returns a Value]]
+* [[CommonJs]]
+* [[Array and Object Literals]]
+* [[Extract]]
+* [[Include]]
+* [[Strings]]
+* [[Binary Operator Line Starts]]
+
+Comparing with CoffeeScript and JavaScript
   * [[Inspired by CoffeeScript]]
   * [[Coming From CoffeeScript]]
   * [[Coming from JavaScript]]
@@ -43,13 +52,3 @@ match:
 #   {pattern: 'zoom', action: (function() {return 'fast';})}
 # ]};
 ```
-
-#### Highlights
-
-* [[Blocks Instead of Brackets]]
-* [[Everything Returns a Value]]
-* [[CommonJs]]
-* [[Array and Object Literals]]
-* [[Extract]]
-* [[Include]]
-* [[Binary Operator Line Starts]]
