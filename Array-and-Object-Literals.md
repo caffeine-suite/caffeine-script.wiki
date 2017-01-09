@@ -1,4 +1,4 @@
-CaffeineScript Arrays Literals
+### Arrays Literals
 ```coffeescript
 # JavaScript-style - 19 tokens
 a = [
@@ -22,7 +22,7 @@ a =
   "Alice"  1978  :female
 ```
 
-All CaffeineScript Array Literal Forms for 1D Arrays
+### All Array Literal Forms for 1D Arrays
 ```coffeescript
 # array one-liners
 a =   [1, 2, 3]
@@ -42,6 +42,8 @@ a =
   2
   3
 ```
+
+### Object Literals
 
 Object literals are still implicit, but inside other lists such as arrays, you may want to specify multiple objects on a row.
 ```coffeescript
