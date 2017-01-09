@@ -7,7 +7,16 @@ CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems
 * requires a lot of {} and [] matching
 * NOTE: The old style of destructuring will continue to be supported. It's the same as ES6, so it will be familiar with JavaScript programmers, and it has slightly different semantics.
 
-Object extraction
+## Extraction with `extract`
+
+Enter 'extract' - an alternative destructuring assignment syntax. Features:
+
+* Data-flow direction is always the same direction: left-to-right
+* Conditional extraction
+* Returns the last value extracted - as long as all values could be extracted.
+* Reduced tokens
+
+### Object-Value Extraction
 ```coffeescript
 # CafScript - 6 tokens
 compile() extract compiled extract js
