@@ -33,11 +33,11 @@ React = require "art-react"
 } = React
 ```
 
-#### Motivation
+### Motivation
 
 Currently, the first 5-20 lines of all my files are wasted extracting values from libraries. These need to be constantly updated as I use new parts from my libraries in each file. Also, they tend to accumulate junk over time; I rarely remove extracted values no longer need.
 
-#### Example
+### Simple Example
 ```coffeescript
 # CaffeineScript
 include Foundation
