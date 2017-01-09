@@ -151,5 +151,5 @@ a =
 
 The rule is:
 
-* If it is a pathed reference, the final identifier is used as the key. Effectively, "@" and everything before the last '.' in a dot-chain are removed when generating the key. (The inverse of pathing in [[Extract]]tion.
+* If it is a pathed reference, the final identifier is used as the key. Effectively, "@" and everything before the last '.' in a dot-chain are removed when generating the key. This is the exact inverse of pathing in with [[Extract]].
 * Otherwise, the key is the source-code.
