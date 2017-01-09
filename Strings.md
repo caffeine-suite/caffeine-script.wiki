@@ -3,7 +3,7 @@ CaffeineScript has lots of nice, streamlined ways to express strings:
 ```coffeescript
 # CaffeineScript
 a = "" To end of line string.
-b = f :word-string, foo
+b = :word-string
 
 c = ""
   This is
@@ -19,7 +19,7 @@ d = """
 ```coffeescript
 # CoffeeScript
 a = "To end of line string."
-b = f "word-string", foo
+b = "word-string"
 
 c = "
   This is
