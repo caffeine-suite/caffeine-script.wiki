@@ -15,8 +15,9 @@ Enter 'extract' - an alternative destructuring assignment syntax. Features:
 * Conditional extraction
 * Returns the last value extracted - as long as all values could be extracted.
 * Reduced tokens
+* Pathed extraction
 
-### Object-Value Extraction
+Example:
 ```coffeescript
 # CafScript - 6 tokens
 compile() extract compiled extract js
@@ -29,7 +30,7 @@ compile() extract compiled.js
 js = compile().compiled.js
 ```
 
-Object extraction
+### Object Extraction
 ```coffeescript
 # CafScript - 7 tokens
 Engine extract Elements extract Base, Bitmap
@@ -45,7 +46,7 @@ Engine extract Elements extract
 {Base, Bitmap} = Elements
 ```
 
-Array extraction
+### Array Extraction
 ```coffeescript
 # CoffeeScript - 9 tokens
 [a, b, c] = myArray
@@ -60,7 +61,7 @@ myArray extract []
   c
 ```
 
-Conditional extraction
+### Conditional Extraction
 ```coffeescript
 # CoffeeScript - 7 tokens
 {Elements} = Engine if Engine
@@ -69,7 +70,7 @@ Conditional extraction
 Engine extract? Elements
 ```
 
-Nested conditional extraction
+### Nested Conditional Extraction
 ```coffeescript
 # CoffeeScript - 15 tokens
 {Elements:{Base, Bitmap}} = Engine if Engine?.Elements
@@ -78,7 +79,7 @@ Nested conditional extraction
 Engine extract? Elements extract? Base, Bitmap
 ```
 
-Default extraction
+### Default Extraction
 ```coffeescript
 # CaffeineScript - 12 tokens
 Engine extract? Elements extract?
@@ -95,7 +96,7 @@ var Base = (Engine && Engine.Elements && Engine.Elements.Base) || default1;
 var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
 ```
 
-Function argument extraction with defaults
+### Function Argument Extraction with Defaults
 ```coffeescript
 # CoffeeScript - 13 tokens
 (options = {}) ->
@@ -104,8 +105,7 @@ Function argument extraction with defaults
 # CaffeineScript - 8 tokens
 (extract? a, b) ->
 ```
-
-Function argument extraction, capture unextracted argument, with full defaults
+#### Plus Unextracted Argument Capture
 ```coffeescript
 # CoffeeScript - 19 tokens
 (options = {}) ->
