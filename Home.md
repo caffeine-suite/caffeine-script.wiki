@@ -50,3 +50,5 @@ match:
 * [[Everything Returns a Value]]
 * [[Integrated CommonJs]]
 * [[Array and Object Literals]]
+* [[Extract]]
+* [[Include]]
