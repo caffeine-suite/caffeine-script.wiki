@@ -48,7 +48,7 @@ match:
 
 * [[Blocks Instead of Brackets]]
 * [[Everything Returns a Value]]
-* [[Integrated CommonJs]]
+* [[CommonJs]]
 * [[Array and Object Literals]]
 * [[Extract]]
 * [[Include]]
