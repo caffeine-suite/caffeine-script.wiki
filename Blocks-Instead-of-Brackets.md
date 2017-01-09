@@ -21,7 +21,7 @@ log ""
 
 ##
   All indented text after a double ## is escaped!
-  All characters are legal, including and combination of: / * #
+  All characters are legal, including any combination of: / * #
   (please imagine these three lines syntax-highlighted as comments!)
 ```
 
