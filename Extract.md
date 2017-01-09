@@ -117,6 +117,8 @@ var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
 (options = {} extract a = 1, b = 2) ->
 ```
 
+### Extract's Return-Value
+
 Used in an expression, extract returns:
 
 1. false if any of the extractions returned null or undefined
