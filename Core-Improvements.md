@@ -33,24 +33,6 @@ method arg1,
 method(arg1, arg2, arg3, arg4);
 ```
 
-### Smart CommonJs Require
-
-Requiring a lot of things? Having to edit your require statements a lot when you refactor? Smart-require reduces syntax and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. Also, if you reference a require more than once, it only requires it the first time and then access the local variable every other time.
-
-```coffeescript
-# CaffeineScript
-&ArtSuite
-&MyLocalFile
-&MyLocalDir/AnotherFile
-{log} = &ArtSuite
-
-# CoffeeScript
-ArtSuite = require 'art-suite'
-MyLocalFile = require './my_local_file'
-AnotherFile = require '../myLocalDir/another-file'
-{log} = ArtFile
-```
-
 ### Keyword: include
 
 Automatically import any unassigned variable references from the specified library-objects, and, failing that, from the global namespace.
