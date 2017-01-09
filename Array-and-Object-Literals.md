@@ -138,16 +138,18 @@ a = {} # < explicit object literal block
   post.caption
   @count
   a + b
+  info: "normal, explicit keys work here, too"
 ```
 
-Which is the same as
-```coffeescript
-a = 
-  user:    user
-  caption: post.caption
-  count:   @count
-  "a + b": a + b
+```javascript
+# Javascript
+a = {
+  user:    user,
+  caption: post.caption,
+  count:   this.count,
+  "a + b": a + b,
   info:    "normal, explicit keys work here, too"
+};
 ```
 
 The rule is:
