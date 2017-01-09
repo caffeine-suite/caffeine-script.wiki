@@ -106,6 +106,9 @@ var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
 (extract? a, b) ->
 ```
 ### Function Argument Extraction with Defaults AND Unextracted Argument Capture
+
+A constant frustration of mine with CoffeeScript is I want to extract some values from an argument, but I also need access to that argument later. There is no good way to do this in CoffeeScript or ES6. By separating 'extract' from normal assignment, there is no longer a syntax ambiguity to have defaults, extraction and named arguments:
+
 ```coffeescript
 # CoffeeScript - 19 tokens
 (options = {}) ->
