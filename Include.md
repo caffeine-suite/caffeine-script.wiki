@@ -1,3 +1,5 @@
+## Automatic Library Extraction with Include
+
 The new keyword `include` automatically imports any unassigned variable references from the specified library-objects, and, failing that, from the global namespace:
 
 ### Example
@@ -35,9 +37,13 @@ React = require "art-react"
 
 ### Motivation
 
-Currently, the first 5-20 lines of all my files are wasted extracting values from libraries. These need to be constantly updated as I use new parts from my libraries in each file. Also, they tend to accumulate junk over time; I rarely remove extracted values no longer need.
+Manual library extraction has several problems:
 
-### Simple Example
+* Busy work: It's verbose, and it's something the compiler can do for us.
+* Error prone: I constantly have to fix errors due to not including the right things.
+* Garbage: An included value that is not used causes no errors, but it has a runtime cost as well as cluttering up source files.
+
+### Another, Simpler Example
 ```coffeescript
 # CaffeineScript
 include Foundation
