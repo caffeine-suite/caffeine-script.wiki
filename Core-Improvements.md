@@ -8,6 +8,8 @@ I count tokens in many examples below to show how CaffeineScript improves over C
 
 * [[Blocks Instead of Brackets]]
 * [[Extract]]
+* [[Strings]]
+* [[Array and Object Literals]]
 
 ### Block method invocation
 
