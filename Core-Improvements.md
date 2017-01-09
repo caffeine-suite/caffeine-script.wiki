@@ -2,7 +2,12 @@ The most significant improvements over CoffeeScript.
 
 I count tokens in many examples below to show how CaffeineScript improves over CoffeeScript and JavaScript ES6. Learn more about [[Counting Tokens]].
 
+## Core Improvements
+
+(I'm factoring this page out into multiple, focused pages.)
+
 * [[Blocks Instead of Brackets]]
+* [[Extract]]
 
 ### Block method invocation
 
@@ -216,145 +221,7 @@ encodedBitmap
 
 It's easier to refactor the *order* of a chain of lines *starting* with binary operators (CafScript) rather than lines *ending* with binary operators (CoffeeScript). Usually the first line is 'fixed.' It's the other lines which you may want to change their order of execution. Line-start-binary-operators let you re-order all but the first line easily. Line-end-binary-operators let you re-order all lines by the last-line - which I have found is usually the wrong answer.
 
-### Improved Pattern Assignment / Destructuring
 
-CoffeeScript shortcomings:
-
-* anything more than trivial [] and {} extraction generally isn't worth it
-  * isn't any more token-efficient than non-pattern assignment
-  * it is hard to read since data flow is going right-to-left initially and then left-to-right
-* CoffeeScript/ES6 destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
-* requires a lot of {} and [] matching
-* NOTE: The old style of destructuring will continue to be supported. It's the same as ES6, so it will be familiar with JavaScript programmers, and it has slightly different semantics.
-
-Object extraction
-```coffeescript
-# CafScript - 6 tokens
-compile() extract compiled extract js
-# OR
-compile() extract compiled.js
-
-# CoffeeScript - 10 tokens
-{compiled:{js}} = compile()
-# OR, without pattern assignment, its actually shorter - 8 tokens
-js = compile().compiled.js
-```
-
-Object extraction
-```coffeescript
-# CafScript - 7 tokens
-Engine extract Elements extract Base, Bitmap
-# OR - 6 tokens
-Engine extract Elements extract
-  Base
-  Bitmap
-
-# CoffeeScript - 10 tokens
-{Elements:{Base, Bitmap}} = Engine
-# OR - 12 tokens
-{Elements} = Engine
-{Base, Bitmap} = Elements
-```
-
-Array extraction
-```coffeescript
-# CoffeeScript - 9 tokens
-[a, b, c] = myArray
-
-# CaffeineScript - 8 tokens
-myArray extract [] a, b, c
-
-# CaffeineScript alt - 6 tokens
-myArray extract []
-  a
-  b
-  c
-```
-
-Conditional extraction
-```coffeescript
-# CoffeeScript - 7 tokens
-{Elements} = Engine if Engine
-
-# CaffeineScript - 4 tokens
-Engine extract? Elements
-```
-
-Nested conditional extraction
-```coffeescript
-# CoffeeScript - 15 tokens
-{Elements:{Base, Bitmap}} = Engine if Engine?.Elements
-
-# CaffeineScript - 9 tokens
-Engine extract? Elements extract? Base, Bitmap
-```
-
-Default extraction
-```coffeescript
-# CaffeineScript - 12 tokens
-Engine extract? Elements extract?
-  Base = default1
-  Bitmap = default2
-
-# CoffeeScript - 21 tokens
-{Elements:{Base, Bitmap}} = Engine if Engine?.Elements
-Base ||= default1
-Bitmap ||= default2
-
-# Javascript - 36 tokens
-var Base = (Engine && Engine.Elements && Engine.Elements.Base) || default1;
-var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
-```
-
-Function argument extraction with defaults
-```coffeescript
-# CoffeeScript - 13 tokens
-(options = {}) ->
-  {a, b} = options
-
-# CaffeineScript - 8 tokens
-(extract? a, b) ->
-```
-
-Function argument extraction, capture unextracted argument, with full defaults
-```coffeescript
-# CoffeeScript - 19 tokens
-(options = {}) ->
-  {a, b} = options
-  a ||= 1
-  b ||= 2
-
-# CaffeineScript - 14 tokens
-(options = {} extract a = 1, b = 2) ->
-```
-
-Used in an expression, extract returns:
-
-1. false if any of the extractions returned null or undefined
-2. Otherwise returns the last extracted value
-
-```coffeescript
-# CafScript
-if MyLib extract foo bar baz
-  foo bar baz()
-else throw new Error "Expected MyLive to have foo, bar and baz!"
-```
-```coffeescript
-# CafScript
-if MyLib extract foo extract? boo
-  boo()
-else throw new Error "Failed to find MyLive.foo.boo!"
-```
-
-Works like other binary operators
-```coffeescript
-# CoffeeScript - 6 tokens
-{a, b} = ... # long complex expression
-
-# CaffeineScript - 4 tokens
-... # long complex expression
-extract a, b
-```
 
 # Other Improvements / Refinements
 
