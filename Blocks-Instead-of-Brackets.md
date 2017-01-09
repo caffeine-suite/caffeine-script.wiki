@@ -20,9 +20,8 @@ log ""
 #### Block Comments
 ```coffeescript
 ##
-  All indented text after a double ## is escaped!
-  All characters are legal, including any combination of: / * #
-  (please imagine these three lines syntax-highlighted as comments!)
+  All indented lines after a double ## are escaped!
+  All characters are legal, including any sequence of: / * #
 ```
 
 #### Syntax Highlighting Note
