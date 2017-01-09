@@ -11,10 +11,12 @@ b = """
   This is
   my multiline
   string with newlines.
+# """ < to fix syntax highlighting :(
 
 c = "" To end of line string.
 d = f :word-string, foo
 
+```coffeescript
 # CoffeeScript
 a = "
   This is
