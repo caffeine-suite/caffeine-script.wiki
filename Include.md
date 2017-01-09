@@ -66,6 +66,11 @@ merge b, c
 let {merge = global.merge} = Foundation;
 merge(a, b);
 ```
+```javascript
+// JavaScript ES5
+let merge = Foundation.merge || global.merge;
+merge(a, b);
+```
 
 ### Vs Javascript 'with'
 
