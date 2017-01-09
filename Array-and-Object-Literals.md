@@ -142,7 +142,7 @@ a = {} # < explicit object literal block
 ```
 
 ```javascript
-# Javascript ES6
+// Javascript ES6
 a = {
   user,
   caption: post.caption,
