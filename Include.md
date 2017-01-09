@@ -44,7 +44,7 @@ Manual library extraction has several problems:
 
 * Busy work: It's verbose, and it's something the compiler can do for us.
 * Error prone: I constantly have to fix errors due to not including the right things.
-* Garbage: An included value that is not used causes no errors, but it has a runtime cost as well as cluttering up source files.
+* Garbage: An included value that is not used causes no errors, but it has a runtime cost as well as cluttering up source files. I regularly find my own files have more than 50% garbage in their includes - and I'm not a lazy coder.
 
 ### Another, Simpler Example
 
