@@ -15,6 +15,7 @@ b = """
 
 c = "" To end of line string.
 d = f :word-string, foo
+```
 
 ```coffeescript
 # CoffeeScript
