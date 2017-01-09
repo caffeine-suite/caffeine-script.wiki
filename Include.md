@@ -10,7 +10,6 @@ include
   &ArtFoundation
   &ArtAtomic
   &ArtReact
-# ...
 ```
 
 Instead of this:
@@ -32,7 +31,6 @@ React = require "art-react"
   TextElement
   arrayWithout
 } = React
-# ...
 ```
 
 #### Motivation
