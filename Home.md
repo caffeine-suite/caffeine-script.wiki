@@ -31,7 +31,9 @@ I'm making this language for me, much as Matz did with Ruby. If you agree with t
 
 #### Why CaffeineScript?
 
-It's lean, agile and fits like a glove. And because you can do things like this:
+It's lean, agile and fun! 
+
+Plus, you can do cool things like this:
 
 ```coffeescript
 a:
