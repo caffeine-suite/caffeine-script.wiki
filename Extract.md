@@ -1,4 +1,4 @@
-CoffeeScript shortcomings:
+CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
 
 * anything more than trivial [] and {} extraction generally isn't worth it
   * isn't any more token-efficient than non-pattern assignment
