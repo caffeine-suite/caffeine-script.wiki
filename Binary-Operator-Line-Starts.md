@@ -28,21 +28,18 @@ new MyClass
 
 ### Indented Dot-Line-Starts
 ```coffeescript
-# CoffeeScript
-new MyClass.getSomeOtherClass()
-
 # CaffeineScript
 new MyClass
   .getSomeOtherClass()
 ```
 
+```javascript
+// Javascript
+new MyClass.getSomeOtherClass();
+```
+
 ### Mixed Indented and Non-Indented Dot-Line-Starts
 ```coffeescript
-# CoffeeScript
-(new MyClass.a(1).b(2))
-.foo "hi"
-.bar "bye"
-
 # CaffeineScript
 new MyClass
   .a 1
@@ -50,18 +47,15 @@ new MyClass
 .foo "hi"
 .bar "bye"
 ```
+```javascript
+// Javascript
+(new MyClass.a(1).b(2)).foo("hi").bar("bye");
+```
 
 ### With Control Statements
 It works after 'if' and all other kinds of control statements.
 
 ```coffeescript
-# CoffeeScript
-(if foo
-  foo 1
-else
-  1)
-.myMethod 123
-
 # CaffeineScript
 if foo
   foo 1
@@ -70,18 +64,21 @@ else
 .myMethod 123
 ```
 
+```javascript
+// Javascript
+(foo ? foo(a) : 1).myMethod(123);
+```
+
 ### With Assignment
 ```coffeescript
-# CoffeeScript
-foo = bar
-.fud()
-
-# JavaScript
-foo = bar.fud();
-
 # CaffeineScript
 foo = bar
   .fud()
+```
+
+```javascript
+// JavaScript
+foo = bar.fud();
 ```
 
 And the other way around:
