@@ -112,7 +112,7 @@ encodedBitmap
   || defaultUrl
 ```
 
-### Additional Benefit
+### Beneficial for Refactoring
 
 It's easier to refactor the *order* of a chain of lines *starting* with binary operators (CafScript) rather than lines *ending* with binary operators (CoffeeScript). Usually the first line is 'fixed.' It's the other lines which you may want to change their order of execution. Line-start-binary-operators let you re-order all but the first line easily. Line-end-binary-operators let you re-order all lines by the last-line - which I have found is usually the wrong answer.
 
