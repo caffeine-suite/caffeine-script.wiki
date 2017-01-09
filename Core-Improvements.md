@@ -10,7 +10,7 @@ I count tokens in many examples below to show how CaffeineScript improves over C
 * [[Extract]]
 * [[Strings]]
 * [[Array and Object Literals]]
-* [[Integrated CommonJs]]
+* [[CommonJs]]
 * [[Include]]
 
 ### Block method invocation
