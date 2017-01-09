@@ -43,3 +43,10 @@ match:
 #   {pattern: 'zoom', action: (function() {return 'fast';})}
 # ]};
 ```
+
+#### Highlights
+
+* [[Blocks Instead of Brackets]]
+* [[Everything Returns a Value]]
+* [[Integrated CommonJs]]
+* [[Array and Object Literals]]
