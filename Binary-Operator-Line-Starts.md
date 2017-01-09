@@ -1,0 +1,118 @@
+The ability to start a line with a binary operator reduces syntax and increases readability.
+
+### Simple Rules
+
+* starting a line with '.' applies the '.' operator to the return result of the previous line
+  * think of it as-if the previous line had ()s around the whole line
+  * or, think of it as a binary operator with the lowest precedence
+* indenting and starting a line with '.' acts as-if there was no newline
+  * it directly apples to the last token on the previous line
+  * or, think of it as a binary operator with the highest precedence
+* PROS
+  * Predictability
+  * Editability - changing the order of lines has a straightforward result
+  * Further reduces the needs for ()s
+  * Works after all statements and expressions (after an if-statement for example)
+
+### Just '.'
+```coffeescript
+# CoffeeScript
+(new MyClass)
+.foo()
+
+# CaffeineScript
+new MyClass
+.foo()
+```
+
+### Indent and '.'
+```coffeescript
+# CoffeeScript
+new MyClass.getSomeOtherClass()
+
+# CaffeineScript
+new MyClass
+  .getSomeOtherClass()
+```
+
+both
+```coffeescript
+# CoffeeScript
+(new MyClass.a(1).b(2))
+.foo "hi"
+.bar "bye"
+
+# CaffeineScript
+new MyClass
+  .a 1
+  .b 2
+.foo "hi"
+.bar "bye"
+```
+
+### With Control Statements
+It works after 'if' and all other kinds of control statements.
+
+```coffeescript
+# CoffeeScript
+(if foo
+  foo 1
+else
+  1)
+.myMethod 123
+
+# CaffeineScript
+if foo
+  foo 1
+else
+  1
+.myMethod 123
+```
+
+### With Assignment
+```coffeescript
+# CoffeeScript
+foo = bar
+.fud()
+
+# JavaScript
+foo = bar.fud();
+
+# CaffeineScript
+foo = bar
+  .fud()
+```
+
+And the other way around:
+```coffeescript
+# CaffeineScript
+foo = bar
+.fud()
+
+# CoffeeScript
+(foo = bar)
+.fud()
+
+# JavaScript
+(foo = bar).fud();
+```
+
+### Other Binary Operators
+The exact same logic applies to all binary operators.
+```coffeescript
+# CoffeeScript - 19 tokens
+encodedBitmap ||
+(file && readAsBinaryString file) ||
+(sourceUrl && RestClient.get sourceUrl || defaultUrl)
+
+# CaffeineScript - 15 tokens
+encodedBitmap
+|| file && readAsBinaryString file
+|| sourceUrl && RestClient.get sourceUrl
+  || defaultUrl
+```
+
+### Additional Benefit
+
+It's easier to refactor the *order* of a chain of lines *starting* with binary operators (CafScript) rather than lines *ending* with binary operators (CoffeeScript). Usually the first line is 'fixed.' It's the other lines which you may want to change their order of execution. Line-start-binary-operators let you re-order all but the first line easily. Line-end-binary-operators let you re-order all lines by the last-line - which I have found is usually the wrong answer.
+
