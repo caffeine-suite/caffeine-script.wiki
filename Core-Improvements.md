@@ -10,6 +10,8 @@ I count tokens in many examples below to show how CaffeineScript improves over C
 * [[Extract]]
 * [[Strings]]
 * [[Array and Object Literals]]
+* [[Integrated CommonJs]]
+* [[Include]]
 
 ### Block method invocation
 
@@ -33,60 +35,7 @@ method arg1,
 method(arg1, arg2, arg3, arg4);
 ```
 
-### Keyword: include
 
-Automatically import any unassigned variable references from the specified library-objects, and, failing that, from the global namespace.
-
-[[Comparing Include and With]]
-
-#### Motivation
-
-Currently, the first 5-20 lines of all my files are wasted extracting values from libraries. These need to be constantly updated as I use new parts from my libraries in each file. Also, they tend to accumulate junk over time; I rarely remove extracted values no longer need.
-
-`include` solves this
-
-#### Example
-```coffeescript
-# CaffeineScript
-include Foundation
-merge b, c
-
-# CoffeeScript
-{merge} = Foundation
-merge b, c
-
-# JavaScript
-let {merge} = Foundation;
-merge(a, b);
-```
-
-```coffeescript
-
-# CaffeineScript
-include
-  &ArtFoundation
-  &ArtAtomic
-  &ArtReact
-...
-
-# CoffeeScript
-Foundation = require "art-foundation"
-Atomic = require "art-atomic"
-React = require "art-react"
-
-{log, capitalize} = Foundation
-{point, hslColor} = Atomic
-{
-  createComponentFactory
-  Component
-  CanvasElement
-  Element
-  RectangleElement
-  TextElement
-  arrayWithout
-} = React
-...
-```
 
 
 
