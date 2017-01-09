@@ -4,7 +4,7 @@ The new keyword `include` automatically imports any unassigned variable referenc
 
 ### Example
 
-Include allows you to do this:
+Include allows you to do this (*):
 
 ```coffeescript
 # CaffeineScript
@@ -37,6 +37,8 @@ React = require "art-react"
   arrayWithout
 } = React
 ```
+
+(*) see [[CommonJs]] for more about the `&Foo` syntax
 
 ### Motivation
 
