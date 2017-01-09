@@ -25,6 +25,7 @@ log ""
 # I look forward to github syntax highlighting support for CaffeineScript!
 ```
 
+## Features Using Blocks
 * [[Strings]]
 * [[Array and Object Literals]]
 
