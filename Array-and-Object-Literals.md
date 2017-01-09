@@ -1,3 +1,19 @@
+CaffeineScript makes structured literals lightweight and fun! Examples:
+
+```coffeescript
+
+# Array of 3-element Arrays
+a = 
+  "Bob"    1976  :male
+  "Alice"  1978  :female
+
+# Array of 3 objects
+b = 
+  foo: 1
+  foo: 2
+  foo: 3
+```
+
 ### Arrays Literals
 ```coffeescript
 # JavaScript-style - 19 tokens
