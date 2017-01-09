@@ -15,7 +15,7 @@ CaffeineScript's binary-operator-line-starts are:
   * it directly apples to the last token on the previous line
   * or, think of it as a binary operator with the highest precedence
 
-### Just '.'
+### Dot-Line-Starts
 ```coffeescript
 # CoffeeScript
 (new MyClass)
@@ -26,7 +26,7 @@ new MyClass
 .foo()
 ```
 
-### Indent and '.'
+### Indented Dot-Line-Starts
 ```coffeescript
 # CoffeeScript
 new MyClass.getSomeOtherClass()
@@ -36,7 +36,7 @@ new MyClass
   .getSomeOtherClass()
 ```
 
-both
+### Mixed Indented and Non-Indented Dot-Line-Starts
 ```coffeescript
 # CoffeeScript
 (new MyClass.a(1).b(2))
