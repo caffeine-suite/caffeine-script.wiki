@@ -147,6 +147,7 @@ a =
   caption: post.caption
   count:   @count
   "a + b": a + b
+  info:    "normal, explicit keys work here, too"
 ```
 
 The rule is:
