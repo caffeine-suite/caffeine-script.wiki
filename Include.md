@@ -1,34 +1,20 @@
 The new keyword `include` automatically imports any unassigned variable references from the specified library-objects, and, failing that, from the global namespace:
 
-#### Motivation
+### Example
 
-Currently, the first 5-20 lines of all my files are wasted extracting values from libraries. These need to be constantly updated as I use new parts from my libraries in each file. Also, they tend to accumulate junk over time; I rarely remove extracted values no longer need.
-
-`include` solves this
-
-#### Example
-```coffeescript
-# CaffeineScript
-include Foundation
-merge b, c
-
-# CoffeeScript
-{merge} = Foundation
-merge b, c
-
-# JavaScript
-let {merge} = Foundation;
-merge(a, b);
-```
+Include allows you to do this:
 
 ```coffeescript
-
 # CaffeineScript
 include
   &ArtFoundation
   &ArtAtomic
   &ArtReact
-...
+# ...
+```
+
+Instead of this:
+```coffeescript
 
 # CoffeeScript
 Foundation = require "art-foundation"
@@ -46,7 +32,26 @@ React = require "art-react"
   TextElement
   arrayWithout
 } = React
-...
+# ...
+```
+
+#### Motivation
+
+Currently, the first 5-20 lines of all my files are wasted extracting values from libraries. These need to be constantly updated as I use new parts from my libraries in each file. Also, they tend to accumulate junk over time; I rarely remove extracted values no longer need.
+
+#### Example
+```coffeescript
+# CaffeineScript
+include Foundation
+merge b, c
+
+# CoffeeScript
+{merge = global.merge} = Foundation
+merge b, c
+
+# JavaScript
+let {merge = global.merge} = Foundation;
+merge(a, b);
 ```
 
 ### Vs Javascript `with`
