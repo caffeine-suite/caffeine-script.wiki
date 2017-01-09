@@ -152,7 +152,11 @@ a = {
 };
 ```
 
-The rule is:
+#### Implicit Key Rules:
 
-* If it is a pathed reference, the final identifier is used as the key. Effectively, "@" and everything before the last '.' in a dot-chain are removed when generating the key. This is the exact inverse of pathing in with [[Extract]].
-* Otherwise, the key is the source-code.
+* If it is a pathed reference, the final identifier is used as the key. 
+  - Effectively, "@" and everything before the last '.' in a dot-chain are removed when generating the key.
+  - This is the exact inverse of pathing in with [[Extract]].
+* Otherwise, the key is the source-code, slightly cleaned up.
+  - Use this for introspection.
+  - Very handy for Tests and Logging 
