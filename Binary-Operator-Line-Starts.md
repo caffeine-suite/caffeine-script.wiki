@@ -86,28 +86,33 @@ And the other way around:
 # CaffeineScript
 foo = bar
 .fud()
-
-# CoffeeScript
-(foo = bar)
-.fud()
-
-# JavaScript
+```
+```javascript
+// Javascript
 (foo = bar).fud();
 ```
 
 ### Other Binary Operators
 The exact same logic applies to all binary operators.
 ```coffeescript
-# CoffeeScript - 19 tokens
-encodedBitmap ||
-(file && readAsBinaryString file) ||
-(sourceUrl && RestClient.get sourceUrl || defaultUrl)
-
 # CaffeineScript - 15 tokens
 encodedBitmap
 || file && readAsBinaryString file
 || sourceUrl && RestClient.get sourceUrl
   || defaultUrl
+```
+```coffeescript
+# CoffeeScript - 19 tokens
+encodedBitmap ||
+(file && readAsBinaryString file) ||
+(sourceUrl && RestClient.get sourceUrl || defaultUrl)
+```
+```javascript
+// Javascript
+# CoffeeScript - 19 tokens
+encodedBitmap ||
+  (file && readAsBinaryString(file)) ||
+  (sourceUrl && RestClient.get(sourceUrl || defaultUrl));
 ```
 
 ### Beneficial for Refactoring
