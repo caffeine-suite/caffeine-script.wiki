@@ -127,3 +127,29 @@ a =
   foo: 2
   foo: 3
 ```
+
+### Implicit Keys for Object Literals
+
+Inside an *explicit* object-literal, you can omit keys for your values and have them automatically generated for you:
+
+```coffeescript
+a = {} # < explicit object literal block
+  user
+  post.caption
+  @count
+  a + b
+```
+
+Which is the same as
+```coffeescript
+a = 
+  user:    user
+  caption: post.caption
+  count:   @count
+  "a + b": a + b
+```
+
+The rule is:
+
+* If it is a pathed reference, the final identifier is used as the key. Effectively, "@" and everything before the last '.' in a dot-chain are removed when generating the key.
+* Otherwise, the key is the source-code.
