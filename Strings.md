@@ -2,34 +2,34 @@ CaffeineScript has lots of nice, streamlined ways to express strings:
 
 ```coffeescript
 # CaffeineScript
-a = ""
+a = "" To end of line string.
+b = f :word-string, foo
+
+c = ""
   This is
   my multiline
   string without newlines.
 
-b = """
+d = """
   This is
   my multiline
   string with newlines.
-# """ < to fix syntax highlighting :(
-
-c = "" To end of line string.
-d = f :word-string, foo
 ```
 
 ```coffeescript
 # CoffeeScript
-a = "
+a = "To end of line string."
+b = f "word-string", foo
+
+c = "
   This is
   my multiline
   string without newlines.
   "
 
-b = """
+d = """
   This is
   my multiline
   string with newlines.
   """
-c = "To end of line string."
-d = f "word-string", foo
 ```
