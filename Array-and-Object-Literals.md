@@ -128,16 +128,16 @@ a =
   foo: 3
 ```
 
-### Implicit Keys for Object Literals
+### Object Structuring
 
-Inside an *explicit* object-literal, you can omit keys for your values and have them automatically generated for you:
+The opposite of object-destructuring, object-structuring allows you to create objects with further reduced syntax. Inside an *explicit* object-literal, you can omit keys for your values and have them automatically generated for you:
 
 ```coffeescript
 a = {} # < explicit object literal block
   user
   post.caption
   @count
-  a + b
+  {x, y} = myPoint
   info: "normal, explicit keys work here, too"
 ```
 
@@ -147,9 +147,19 @@ a = {
   user,
   caption: post.caption,
   count:   this.count,
-  "a + b": a + b,
+  x:       myPoint.x,
+  y:       myPoint.y,
   info:    "normal, explicit keys work here, too"
 };
+```
+
+This provides a built-in way to 'select' props from one object, creating a new one, without listing the prop names more than once:
+
+```coffeescript
+a = {} userRecord extract name, address 
+
+# OR
+a = {} {name, address} = userRecord 
 ```
 
 #### Implicit Key Rules:
