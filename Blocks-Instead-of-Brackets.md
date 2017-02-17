@@ -21,6 +21,15 @@ log ""
   Because it is indented, almost nothing needs to be escaped.
 ```
 
+#### Block Arrays
+```coffeescript
+log []
+  1
+  2
+  3
+```
+
+
 #### Block Comments
 ```coffeescript
 ##
