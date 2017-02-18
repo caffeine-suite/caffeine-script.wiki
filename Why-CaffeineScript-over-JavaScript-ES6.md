@@ -8,9 +8,9 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two
 ```coffeescript
 # CaffeineScript - 20 tokens and 1 token-matching: #{}
 # (Please excuse the poor syntax highlighting - github doesn't support CaffeineScript yet...)
-Framework extract createFactory render Div
+import &MyFramework
 
-HelloMessage = createFactory
+class HelloMessage extends Component
   render: ->
     Div '' Hello #{@props.name}.
 
@@ -19,11 +19,11 @@ render HelloMessage name: :Bob
 
 ```javascript
 // ES6 - 44 tokens and 10 token-matchings: 4x(), 3x{}, 1x${}, 1x`` and 1x''
-var {createFactory, render, Div} = Framework;
+var {createFactory, render, Div} = require('MyFramework');
 
-var HelloMessage = createFactory({
-  render: () => Div(`Hello ${this.props.name}.`)
-});
+var HelloMessage = (class HelloMessage extends Component {
+  render: () => Div(`Hello ${this.props.name}.`);
+}).createWithPostCreate();
 
 render(HelloMessage({
   name: 'Bob'
