@@ -6,8 +6,7 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two
 #### Syntax
 
 ```coffeescript
-# CaffeineScript - 20 tokens and 1 token-matching: #{}
-# (Please excuse the poor syntax highlighting - github doesn't support CaffeineScript yet...)
+# CaffeineScript - 18 tokens and 1 token-matching: #{}
 import &MyFramework
 
 class HelloMessage extends Component
@@ -18,16 +17,16 @@ render HelloMessage name: :Bob
 ```
 
 ```javascript
-// ES6 - 44 tokens and 10 token-matchings: 4x(), 3x{}, 1x${}, 1x`` and 1x''
-var {createFactory, render, Div} = require('MyFramework');
+// ES6 - 54 tokens and 11 token-matchings: 5x(), 3x{}, 1x${}, 1x`` and 1x''
+var {createFactory, render, Div} = require('MyFramework'); 
 
-var HelloMessage = (class HelloMessage extends Component {
-  render: () => Div(`Hello ${this.props.name}.`);
-}).createWithPostCreate();
+var HelloMessage = (class HelloMessage extends Component { 
+  render: () => Div(`Hello ${this.props.name}.`); 
+}).createWithPostCreate(); 
 
 render(HelloMessage({
   name: 'Bob'
-}));
+})); 
 ```
 
 #### Everything Should Return a Value
