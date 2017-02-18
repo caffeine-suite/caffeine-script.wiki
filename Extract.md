@@ -137,7 +137,7 @@ else throw new Error "Expected MyLib to have foo, bar and baz!"
 ```
 ```coffeescript
 # CafScript
-if MyLib extract foo extract? boo
+if MyLib extract foo?.boo
   boo()
 else throw new Error "Failed to find MyLib.foo.boo!"
 ```
