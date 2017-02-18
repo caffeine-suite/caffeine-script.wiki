@@ -8,9 +8,17 @@ Requiring a lot of things? Having to edit your require statements a lot when you
 &MyLocalDir/AnotherFile
 {log} = &ArtSuite
 
+class Foo 
+  # ...
+```
+
+```coffeescript
 # CoffeeScript
 ArtSuite = require 'art-suite'
 MyLocalFile = require './my_local_file'
 AnotherFile = require '../myLocalDir/another-file'
 {log} = ArtFile
+
+module.exports = class Foo
+  # ...
 ```
