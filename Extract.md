@@ -48,9 +48,6 @@ Engine extract Elements extract
 
 ### Array Extraction
 ```coffeescript
-# CoffeeScript - 9 tokens
-[a, b, c] = myArray
-
 # CaffeineScript - 8 tokens
 myArray extract [] a, b, c
 
@@ -59,24 +56,27 @@ myArray extract []
   a
   b
   c
+
+# CoffeeScript - 9 tokens
+[a, b, c] = myArray
 ```
 
 ## Conditional Extraction
 ```coffeescript
-# CoffeeScript - 7 tokens
-{Elements} = Engine if Engine
-
 # CaffeineScript - 4 tokens
 Engine extract? Elements
+
+# CoffeeScript - 7 tokens
+{Elements} = Engine if Engine
 ```
 
 ### Nested Conditional Extraction
 ```coffeescript
-# CoffeeScript - 15 tokens
-{Elements:{Base, Bitmap}} = Engine if Engine?.Elements
-
 # CaffeineScript - 9 tokens
 Engine extract? Elements extract? Base, Bitmap
+
+# CoffeeScript - 15 tokens
+{Elements:{Base, Bitmap}} = Engine if Engine?.Elements
 ```
 
 ## Default Extraction
@@ -98,26 +98,28 @@ var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
 
 ### Function Argument Extraction with Defaults
 ```coffeescript
+# CaffeineScript - 8 tokens
+(extract? a, b) ->
+
 # CoffeeScript - 13 tokens
 (options = {}) ->
   {a, b} = options
-
-# CaffeineScript - 8 tokens
-(extract? a, b) ->
 ```
 ### Function Argument Extraction with Defaults AND Unextracted Argument Capture
 
 A constant frustration of mine with CoffeeScript is I want to extract some values from an argument, but I also need access to that argument later. There is no good way to do this in CoffeeScript or ES6. By separating 'extract' from normal assignment, there is no longer a syntax ambiguity to have defaults, extraction and named arguments:
 
 ```coffeescript
+# CaffeineScript - 14 tokens
+(options = {} extract a = 1, b = 2) ->
+# OR 12 tokens
+(options extract? a = 1, b = 2) ->
+
 # CoffeeScript - 19 tokens
 (options = {}) ->
   {a, b} = options
   a ||= 1
   b ||= 2
-
-# CaffeineScript - 14 tokens
-(options = {} extract a = 1, b = 2) ->
 ```
 
 ## Extract's Return-Value
@@ -131,21 +133,21 @@ Used in an expression, extract returns:
 # CafScript
 if MyLib extract foo bar baz
   foo bar baz()
-else throw new Error "Expected MyLive to have foo, bar and baz!"
+else throw new Error "Expected MyLib to have foo, bar and baz!"
 ```
 ```coffeescript
 # CafScript
 if MyLib extract foo extract? boo
   boo()
-else throw new Error "Failed to find MyLive.foo.boo!"
+else throw new Error "Failed to find MyLib.foo.boo!"
 ```
 
 Works like other binary operators
 ```coffeescript
-# CoffeeScript - 6 tokens
-{a, b} = ... # long complex expression
-
 # CaffeineScript - 4 tokens
 ... # long complex expression
 extract a, b
+
+# CoffeeScript - 6 tokens
+{a, b} = ... # long complex expression
 ```
