@@ -24,9 +24,7 @@ I'm making this language for me, much as Matz did with Ruby. If you agree with t
   * [[Binary Operator Line Starts]]
 
 * Comparing with CoffeeScript and JavaScript
-  * [[Inspired by CoffeeScript]]
   * [[Coming From CoffeeScript]]
-  * [[CoffeeScript Conversion]]
   * [[Coming from JavaScript]]
   * [[Why CaffeineScript over JavaScript ES6]]
 
