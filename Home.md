@@ -26,7 +26,6 @@ I'm making this language for me, much as Matz did with Ruby. If you agree with t
 * Comparing with CoffeeScript and JavaScript
   * [[Coming From CoffeeScript]]
   * [[Coming from JavaScript]]
-  * [[Why CaffeineScript over JavaScript ES6]]
 
 #### Why CaffeineScript?
 
