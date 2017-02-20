@@ -364,6 +364,10 @@ foo = "This string continues to the end of its block.
 
 # Notes On Converting from CoffeeScript
 
+### Classes
+
+CaffeineScript uses ES6 classes. CoffeeScript 1.x class CANNOT EXTEND ES6 CLASSES. But, ES6 classes CAN extend CoffeeScript classes. So, as you convert your CoffeeScript, start with the leaf-node classes - classes which are not extended, and then work your way up the inheritance tree.
+
 ### Semantic Changes
 
 Compiles, but means something different.
