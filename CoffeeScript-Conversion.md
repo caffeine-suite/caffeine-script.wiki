@@ -20,7 +20,9 @@ array value in myArray with value + 1
 
 Won't compile.
 
-* `for ... in/of` is gone. Replace for with each or array depending on what you want the return-value to be.
+* `for ... in/of` is gone. Replace for with each or array depending on what you want the return-value to be. The iteration type, in vs of, is detected at runtime.
+
+> I have tentative plans for specifying the iteration type for performance reasons, but I want to see a concrete example where performance is a problem.
 
 Blocks are more strict. Once you start a block, any de-indentation ends the block:
 ```coffeescript
