@@ -2,6 +2,9 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two
 
 * syntax
 * everything should return a value
+* JavaScript's warts
+  - `"" == 0` should not be true
+  - `"" || 1` should return `""`
 
 #### Syntax
 
