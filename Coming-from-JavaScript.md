@@ -3,8 +3,11 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two
 * syntax
 * everything should return a value
 * JavaScript's warts
-  - `"" == 0` should not be true
-  - `"" || 1` should return `""`
+  - equality (== vs ===) (Caf == and != are compiled to === and !==)
+  - truth (only false, null and undefined should be falseish) (TODO - not in Caf yet)
+  - undefined vs null (undefined is an unfortunate concept; CaffeineScript works to reduce its impact)
+  - "#{[1,2,3]}" should be "123" (TODO - Caf can fix this for interpolation without breaking other code)
+  - "#{null}" should be "" (TODO - fix for interpolation; for "#{undefined}", it should either be "" or it could be undefined if we manage to eliminate undefined from everywhere except for where a variable or prop is literally undefined).
 
 #### Syntax
 
