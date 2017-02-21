@@ -3,11 +3,7 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two
 * syntax
 * everything should return a value
 * JavaScript's warts
-  - equality (== vs ===) (Caf == and != are compiled to === and !==)
-  - truth (only false, null and undefined should be falseish) (TODO - not in Caf yet)
-  - undefined vs null (undefined is an unfortunate concept; CaffeineScript works to reduce its impact)
-  - "#{[1,2,3]}" should be "123" (TODO - Caf can fix this for interpolation without breaking other code)
-  - "#{null}" should be "" (TODO - fix for interpolation; for "#{undefined}", it should either be "" or it could be undefined if we manage to eliminate undefined from everywhere except for where a variable or prop is literally undefined).
+
 
 #### Syntax
 
@@ -56,3 +52,10 @@ It's hard to underestimate the impact of a language built on functions when much
 
 IMO, JavaScript should be considered a machine-langauge. It is more machine-friendly than human-friendly. And that's great! Like the JVM, it's a runtime that is available on all platforms. Even better than JVM byte-codes, Javascript is vaguely human-readable. As such, it's easy to inspect the generated code and see what's going on under the CaffeineScript hood.
 
+#### WARTS
+
+- equality (== vs ===) (Caf == and != are compiled to === and !==)
+- truth (only false, null and undefined should be falseish) (TODO - not in Caf yet)
+- undefined vs null (undefined is an unfortunate concept; CaffeineScript works to reduce its impact)
+- "#{[1,2,3]}" should be "123" (TODO - Caf can fix this for interpolation without breaking other code)
+- "#{null}" should be "" (TODO - fix for interpolation; for "#{undefined}", it should either be "" or it could be undefined if we manage to eliminate undefined from everywhere except for where a variable or prop is literally undefined).
