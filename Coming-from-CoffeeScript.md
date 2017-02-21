@@ -384,6 +384,16 @@ value + [1, array value in myArray with value]
 array value in myArray with value + 1
 ```
 
+Return Values
+```coffeescript
+# if without else, upon failure, returns the falseish value, not undefined.
+a = if foo
+  bar
+
+# JavaScript:
+a = foo && bar
+```
+
 ### Syntactic Changes
 
 Won't compile.
