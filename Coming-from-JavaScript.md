@@ -59,3 +59,4 @@ IMO, JavaScript should be considered a machine-langauge. It is more machine-frie
 - undefined vs null (undefined is an unfortunate concept; CaffeineScript works to reduce its impact)
 - "#{[1,2,3]}" should be "123" (TODO - Caf can fix this for interpolation without breaking other code)
 - "#{null}" should be "" (TODO - fix for interpolation; for "#{undefined}", it should either be "" or it could be undefined if we manage to eliminate undefined from everywhere except for where a variable or prop is literally undefined).
+- Certain keywords are statements only - they can't be used in an expression. Ex: foo ? throw new Error : 123. There is absolutely no need for these limitations.
