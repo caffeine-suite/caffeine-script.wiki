@@ -60,3 +60,12 @@ IMO, JavaScript should be considered a machine-langauge. It is more machine-frie
 - "#{[1,2,3]}" should be "123" (TODO - Caf can fix this for interpolation without breaking other code)
 - "#{null}" should be "" (TODO - fix for interpolation; for "#{undefined}", it should either be "" or it could be undefined if we manage to eliminate undefined from everywhere except for where a variable or prop is literally undefined).
 - Certain keywords are statements only - they can't be used in an expression. Ex: foo ? throw new Error : 123. There is absolutely no need for these limitations.
+
+ES6 Specific
+
+- () => {} functions don't have 'arguments' but functions(){} do - inconsistent
+- class limitations don't allow statements or defining value properties
+- You can't declare a class with the same name twice.
+- Class functions cannot be invoked. They are different, and yet the only way to detect that programmatically is to use toString() and look for /^class/.
+- Iterators return an object. My experience is Javascript's most difficult performance challenges is creating too many objects and overloading the GC.
+- [a, b...] = c is OK, but [a..., b] is not
