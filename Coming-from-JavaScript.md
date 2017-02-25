@@ -56,7 +56,7 @@ IMO, JavaScript should be considered a machine-langauge. It is more machine-frie
 
 - equality (== vs ===) (Caf == and != are compiled to === and !==)
 - truth (only false, null and undefined should be falseish) (TODO - not in Caf yet)
-- undefined vs null (undefined is an unfortunate concept; CaffeineScript works to reduce its impact)
+- undefined vs null (undefined is an unfortunate concept; I'd like to reduce the usage of undefined, but since I don't know how to solve problems such as "null >= is true in javascript", CaffeineScript will return undefined in all the places CoffeeScript does)
 - "#{[1,2,3]}" should be "123" (TODO - Caf can fix this for interpolation without breaking other code)
 - "#{null}" should be "" (TODO - fix for interpolation; for "#{undefined}", it should either be "" or it could be undefined if we manage to eliminate undefined from everywhere except for where a variable or prop is literally undefined).
 - Certain keywords are statements only - they can't be used in an expression. Ex: foo ? throw new Error : 123. There is absolutely no need for these limitations.
