@@ -63,7 +63,7 @@ myArray extract []
 
 ## Conditional Extraction
 ```coffeescript
-# CaffeineScript - 4 tokens
+# CaffeineScript - 3 tokens
 Engine extract? Elements
 
 # CoffeeScript - 7 tokens
@@ -72,7 +72,7 @@ Engine extract? Elements
 
 ### Nested Conditional Extraction
 ```coffeescript
-# CaffeineScript - 9 tokens
+# CaffeineScript - 7 tokens
 Engine extract? Elements extract? Base, Bitmap
 
 # CoffeeScript - 15 tokens
@@ -81,7 +81,7 @@ Engine extract? Elements extract? Base, Bitmap
 
 ## Default Extraction
 ```coffeescript
-# CaffeineScript - 12 tokens
+# CaffeineScript - 10 tokens
 Engine extract? Elements extract?
   Base = default1
   Bitmap = default2
@@ -98,7 +98,7 @@ var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
 
 ### Function Argument Extraction with Defaults
 ```coffeescript
-# CaffeineScript - 8 tokens
+# CaffeineScript - 7 tokens
 (extract? a, b) ->
 
 # CoffeeScript - 13 tokens
@@ -124,10 +124,10 @@ A constant frustration of mine with CoffeeScript is I want to extract some value
 
 ## Extract's Return-Value
 
-Used in an expression, extract returns:
+Used in an expression, extract returns all the extracted values &&ed together in order. Effectively:
 
-1. false if any of the extractions returned null or undefined
-2. Otherwise returns the last extracted value
+* if all values could be extracted, it returns the last one
+* else it returns the first falsish value
 
 ```coffeescript
 # CafScript
