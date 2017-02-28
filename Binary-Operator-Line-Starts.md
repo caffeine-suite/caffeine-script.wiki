@@ -16,14 +16,15 @@ CaffeineScript's binary-operator-line-starts are:
   * or, think of it as a binary operator with the highest precedence
 
 ### Dot-Line-Starts
-```coffeescript
-# CoffeeScript
-(new MyClass)
-.foo()
-
+```Coffeescript
 # CaffeineScript
 new MyClass
 .foo()
+```
+
+```javascript
+\\ JavaScript
+new MyClass().foo();
 ```
 
 ### Indented Dot-Line-Starts
@@ -101,12 +102,6 @@ encodedBitmap
 || sourceUrl && RestClient.get sourceUrl
   || defaultUrl
 ```
-```coffeescript
-# CoffeeScript - 19 tokens
-encodedBitmap ||
-(file && readAsBinaryString file) ||
-(sourceUrl && RestClient.get sourceUrl || defaultUrl)
-```
 ```javascript
 // Javascript - 24 tokens
 encodedBitmap ||
@@ -117,4 +112,3 @@ encodedBitmap ||
 ### Beneficial for Refactoring
 
 It's easier to refactor the *order* of a chain of lines *starting* with binary operators (CafScript) rather than lines *ending* with binary operators (CoffeeScript). Usually the first line is 'fixed.' It's the other lines which you may want to change their order of execution. Line-start-binary-operators let you re-order all but the first line easily. Line-end-binary-operators let you re-order all lines by the last-line - which I have found is usually the wrong answer.
-
