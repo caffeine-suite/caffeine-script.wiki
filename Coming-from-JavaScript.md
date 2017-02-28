@@ -45,11 +45,11 @@ It's hard to underestimate the impact of a language built on functions when much
 * It dramatically reduces the number of tokens required to code.
 * It ensures everything returns a value so you can program in a functional way.
 * It avoids JavaScript's pitfalls:
-  * JavaScript's == and != are dangroups. CafScript compiles == and != into ===, and !==.
+  * JavaScript's == and != are dangerous. CafScript compiles == and != into ===, and !==.
 
 #### JavaScript ES6 is a Machine-Language
 
-IMO, JavaScript should be considered a machine-langauge. It is more machine-friendly than human-friendly. And that's great! Like the JVM, it's a runtime that is available on all platforms. Even better than JVM byte-codes, Javascript is vaguely human-readable. As such, it's easy to inspect the generated code and see what's going on under the CaffeineScript hood.
+JavaScript should be considered a machine-langauge. It is more machine-friendly than human-friendly. And that's great! Like the JVM, it's a runtime that is available on all platforms. Even better than JVM byte-codes, Javascript is vaguely human-readable. As such, it's easy to inspect the generated code and see what's going on under the CaffeineScript hood.
 
 #### WARTS
 
