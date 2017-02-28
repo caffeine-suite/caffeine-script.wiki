@@ -19,6 +19,8 @@ ES6 Features coming to CaffeineScript
 * language-level syntax for streamlined ES6 Promises
 * Generate cleaner ES6 code: Much of CoffeeScript is now native in JavaScript. CaffeineScript can generate much cleaner code since it targets ES6. Examples: string-interpolation, classes, default-arg-values, destructuring and more
 
+Update: I see they are building CoffeeScript 2. Also, they've started updating CoffeeScript 1.x again. ES6 compatibility is making its way into CS. That's great! People who aren't ready to do the more radical conversion to CafScript have another option.
+
 ### Better Blocks
 
 I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I consider them a *major* problem that most people overlook:
@@ -382,16 +384,6 @@ value + [1, array value in myArray with value]
 
 # Use instead:
 array value in myArray with value + 1
-```
-
-Return Values
-```coffeescript
-# if without else, upon failure, returns the falseish value, not undefined.
-a = if foo
-  bar
-
-# JavaScript:
-a = foo && bar
 ```
 
 ### Syntactic Changes
