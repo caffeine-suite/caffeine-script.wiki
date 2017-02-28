@@ -1,9 +1,8 @@
-ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's two biggest shortcomings: 
+ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's three biggest shortcomings: 
 
 * syntax
 * everything should return a value
 * JavaScript's warts
-
 
 #### Syntax
 
