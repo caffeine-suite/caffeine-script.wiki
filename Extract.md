@@ -121,14 +121,8 @@ Engine extract? Elements extract?
   Base = default1
   Bitmap = default2
 
-# CoffeeScript - 21 tokens
-{Elements:{Base, Bitmap}} = Engine if Engine?.Elements
-Base ||= default1
-Bitmap ||= default2
-
-# Javascript - 36 tokens
-var Base = (Engine && Engine.Elements && Engine.Elements.Base) || default1;
-var Bitmap = (Engine && Engine.Elements && Engine.Elements.Bitmap) || default2;
+# CoffeeScript - 19 tokens
+{Elements:{Base = default1, Bitmap = default2}} = Engine if Engine?.Elements
 ```
 
 ### Function Argument Extraction with Defaults
@@ -150,11 +144,9 @@ A constant frustration of mine with CoffeeScript is I want to extract some value
 # OR 12 tokens
 (options extract? a = 1, b = 2) ->
 
-# CoffeeScript - 19 tokens
+# CoffeeScript - 17 tokens
 (options = {}) ->
-  {a, b} = options
-  a ||= 1
-  b ||= 2
+  {a = 1, b = 2} = options
 ```
 
 ## Extract's Return-Value
