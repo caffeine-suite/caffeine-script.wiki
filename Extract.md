@@ -106,12 +106,12 @@ Consider two lines of Caf vs CS. Each pair is logically the same before/after of
 
 ```coffeescript
 # CaffeineScript
-Engine.Elements extract Base, Bitmap
-Engine extract Core, Elements extract Base, Bitmap
+Engine.Elements extract Base, Bitmap # before
+Engine extract Core, Elements extract Base, Bitmap # after
 
 # CoffeeScript
-{Base} = Engine.Elements
-{Core, Elements:{Base, Bitmap}} = Engine
+{Base} = Engine.Elements # before
+{Core, Elements:{Base, Bitmap}} = Engine # after
 ```
 
 ### Default Extraction
