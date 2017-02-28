@@ -61,7 +61,7 @@ myArray extract []
 [a, b, c] = myArray
 ```
 
-## Conditional Extraction
+### Conditional Extraction
 ```coffeescript
 # CaffeineScript - 3 tokens
 Engine extract? Elements
@@ -79,7 +79,42 @@ Engine extract? Elements extract? Base, Bitmap
 {Elements:{Base, Bitmap}} = Engine if Engine?.Elements
 ```
 
-## Default Extraction
+### Pathed Extraction
+
+The old way isn't too bad if you are just pathing the input object:
+```coffeescript
+# CaffeineScript - 5 tokens
+Engine.Elements extract Base
+
+# CoffeeScript - 7 tokens
+{Base} = Engine.Elements
+```
+
+But when you get just a little more complex, the extract Syntax remains elegant while CS/ES6 starts to get ugly.
+
+```coffeescript
+# CaffeineScript - 7 tokens
+Engine extract Core, Elements.Base
+
+# CoffeeScript - 10 tokens
+{Core, Elements:{Base}} = Engine
+```
+
+#### Pathing and Refactoring
+
+Consider two lines of Caf vs CS. Each pair is logically the same before/after of a simple refactor. The Caf refactor is trivial while the CS one is complex and error prone.
+
+```coffeescript
+# CaffeineScript
+Engine.Elements extract Base, Bitmap
+Engine extract Core, Elements extract Base, Bitmap
+
+# CoffeeScript
+{Base} = Engine.Elements
+{Core, Elements:{Base, Bitmap}} = Engine
+```
+
+### Default Extraction
 ```coffeescript
 # CaffeineScript - 10 tokens
 Engine extract? Elements extract?
