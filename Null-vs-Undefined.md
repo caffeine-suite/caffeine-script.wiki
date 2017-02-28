@@ -10,7 +10,7 @@ Since we compile to JavaScript, and we want to be able to interoperate with the 
 
 Which implies the following:
 
-* CaffeineScript returns null for all other types of non-values.
+* CaffeineScript returns null for all other types of non-values. UPDATE: since `null >= 0` is true, I'm going to follow CoffeeScripts guide for the time being and return undefined everywhere.
 * Good CaffeineScript code avoids assigning undefined to a variable or property.
 * A property with a undefined value should be considered non-existent.
 
