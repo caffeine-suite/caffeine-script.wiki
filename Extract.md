@@ -110,7 +110,7 @@ Engine.Elements extract Base, Bitmap # before
 Engine extract Core, Elements extract Base, Bitmap # after
 
 # CoffeeScript
-{Base} = Engine.Elements # before
+{Base, Bitmap} = Engine.Elements # before
 {Core, Elements:{Base, Bitmap}} = Engine # after
 ```
 
