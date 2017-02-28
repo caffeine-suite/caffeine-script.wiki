@@ -12,7 +12,7 @@ import &MyFramework
 
 class HelloMessage extends Component
   render: ->
-    Div '' Hello #{@props.name}.
+    Div "" Hello #{@props.name}.
 
 render HelloMessage name: :Bob
 ```
