@@ -5,7 +5,7 @@ Requiring a lot of things? Having to edit your require statements a lot when you
 
 ### Implicit Exports
 
-The return value of the file is the exports for the module. As with any other statements-block, the last statement of the top-level file block is the return value.
+The return value of the file is the exports for the module. As with any other statements-block, the last statement of the top-level-block is its return value.
 
 ### Example
 ```coffeescript
