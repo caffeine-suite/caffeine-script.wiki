@@ -78,7 +78,7 @@ Div
 // JavaScript
 let {Div, A} = require('dom-builder');
 
-Div(
+module.exports = Div(
   'Click this link to learn about an awesome language: ',
   A({href: 'http://CafScript.com'}, 'CafScript')
 );
