@@ -43,7 +43,7 @@ a:
   7 8 9
 ```
 ```javascript
-# JavaScript:
+// JavaScript:
 {a: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]};
 ```
 ```coffeescript
@@ -52,7 +52,7 @@ match:
   pattern: :zoom action: -> :fast
 ```
 ```javascript
-# JavaScript:
+// JavaScript:
 {match: [
   {pattern: 'blah', action: (function() {return 'boring';})}, 
   {pattern: 'zoom', action: (function() {return 'fast';})}
