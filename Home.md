@@ -34,7 +34,9 @@ With respect to JavaScript, CaffeineScript's priorities are:
 
 ### Why CaffeineScript?
 
-It maximizes your productivity, blah, blah. But does it really? (yes) Who cares! It's lean, agile and fun! Plus, you can do cool things like this:
+It maximizes your productivity, blah, blah. But does it really? (yes) 
+
+Who cares! It's lean, agile and fun! And you can do cool things like this:
 
 ```coffeescript
 # CaffeineScript
