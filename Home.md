@@ -13,11 +13,11 @@ With respect to JavaScript, CaffeineScript's priorities are:
 4. generate lean JavaScript
 5. generate human-readable JavaScript
 
-#### Motivation
+### Motivation
 
 I'm making this language for me, much as Matz did with Ruby. If you agree with the philosophy behind the language, maybe it's for you too.
 
-#### Wiki TOC
+### Wiki TOC
 
 * About the Language
   * [[CaffeineScript Design]]
@@ -36,7 +36,7 @@ I'm making this language for me, much as Matz did with Ruby. If you agree with t
   * [[Coming From CoffeeScript]]
   * [[Coming from JavaScript]]
 
-#### Why CaffeineScript?
+### Why CaffeineScript?
 
 It's lean, agile and fun! 
 
