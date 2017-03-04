@@ -1,8 +1,17 @@
-## Programming with Caffeine
+# Programming with Caffeine
 
-CaffeineScript makes programming more wonderful, code more beautiful and programmers more productive.
+CaffeineScript makes programming more wonderful, code more beautiful and programmers more productive. It is a lean, high-level language that empowers you to get the most out of any JavaScript runtime.
 
-CaffeineScript is a lean, high-level programming language that compiles to JavaScript that is inspired by CoffeeScript, Ruby and ES6.
+### Built on JavaScript
+
+CaffeineScript, or CafScript for short, is inspired by CoffeeScript. CaffeineScript starts where CoffeeScript left off. If CoffeeScript's motto is "it's just JavaScript," Caffeine's is 'built on JavaScript.' JavaScript is a powerful, yet low-level assembly language. No-one should hand-code assembly-language. CaffeineScript strives to get the most out of the *ideals* of JavaScript while moving beyond its limitations.
+
+With respect to JavaScript, CaffeineScript's priorities are:
+
+1. maximize programmer productivity
+2. generate fast JavaScript
+4. generate lean JavaScript
+5. generate human-readable JavaScript
 
 #### Motivation
 
