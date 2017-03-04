@@ -10,22 +10,17 @@ The return value of the file is the exports for the module. As with any other st
 ### Example
 ```coffeescript
 # CaffeineScript
-&ArtSuite
-&MyLocalFile
-&MyLocalDir/AnotherFile
 {log} = &ArtSuite
 
 class Foo 
-  # ...
+  bar: -> "foo bar"
 ```
 
-```coffeescript
-# CoffeeScript
-ArtSuite = require 'art-suite'
-MyLocalFile = require './my_local_file'
-AnotherFile = require '../myLocalDir/another-file'
-{log} = ArtFile
+```javascript
+// JavaScript
+let {log} = require('art-suite');
 
-module.exports = class Foo
-  # ...
+module.exports = class Foo {
+  bar() {return "foo bar";}
+};
 ```
