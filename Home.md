@@ -41,18 +41,33 @@ a:
   1 2 3
   4 5 6
   7 8 9
-  
+```
+```javascript
 # JavaScript:
-# {a: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]};
+{a: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]};
 ```
 ```coffeescript
 match:
   pattern: :blah action: -> :boring
   pattern: :zoom action: -> :fast
-
+```
+```javascript
 # JavaScript:
-# {match: [
-#   {pattern: 'blah', action: (function() {return 'boring';})}, 
-#   {pattern: 'zoom', action: (function() {return 'fast';})}
-# ]};
+{match: [
+  {pattern: 'blah', action: (function() {return 'boring';})}, 
+  {pattern: 'zoom', action: (function() {return 'fast';})}
+]};
+```
+```coffeescript
+# CaffeineScript
+Div
+  'Click this link to learn about an awesome language: '
+  A href: 'http://CafScript.com', 'CafScript'
+```
+```javascript
+// JavaScript
+Div(
+  'Click this link to learn about an awesome language: ',
+  A({href: 'http://CafScript.com'}, 'CafScript')
+);
 ```
