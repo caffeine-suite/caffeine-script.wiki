@@ -69,6 +69,7 @@ or this...
 ```coffeescript
 # CaffeineScript
 import &DomBuilder
+
 Div
   'Click this link to learn about an awesome language: '
   A href: 'http://CafScript.com', 'CafScript'
@@ -76,6 +77,7 @@ Div
 ```javascript
 // JavaScript
 let {Div, A} = require('dom-builder');
+
 Div(
   'Click this link to learn about an awesome language: ',
   A({href: 'http://CafScript.com'}, 'CafScript')
