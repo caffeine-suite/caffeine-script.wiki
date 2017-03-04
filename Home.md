@@ -37,6 +37,7 @@ With respect to JavaScript, CaffeineScript's priorities are:
 It maximizes your productivity, blah, blah. But does it really? (yes) Who cares! It's lean, agile and fun! Plus, you can do cool things like this:
 
 ```coffeescript
+# CaffeineScript
 a:
   1 2 3
   4 5 6
@@ -46,10 +47,13 @@ a:
 // JavaScript:
 {a: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]};
 ```
+
+and this...
 ```coffeescript
+# CaffeineScript
 match:
-  pattern: :blah action: -> :boring
-  pattern: :zoom action: -> :fast
+  pattern: :blah   action: -> :boring
+  pattern: :zoom   action: -> :fast
 ```
 ```javascript
 // JavaScript:
@@ -58,6 +62,8 @@ match:
   {pattern: 'zoom', action: (function() {return 'fast';})}
 ]};
 ```
+
+or this...
 ```coffeescript
 # CaffeineScript
 Div
