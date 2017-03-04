@@ -10,17 +10,13 @@ The return value of the file is the exports for the module. As with any other st
 ### Example
 ```coffeescript
 # CaffeineScript
-{log} = &ArtSuite
-
-class Foo 
+class Foo extends &MyBaseClass
   bar: -> "foo bar"
 ```
 
 ```javascript
 // JavaScript
-let {log} = require('art-suite');
-
-module.exports = class Foo {
+module.exports = class Foo extends require('./MyBaseClass') {
   bar() {return "foo bar";}
 };
 ```
