@@ -26,3 +26,7 @@ With CaffeineMC, I thankfully don't have to answer this question. Everyone can c
 #### Philosophy
 
 CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. static typing or const). I'd rather empower the developer to create their own runtime validators and tests.
+
+#### Syntax Errors Suggest Opportunities
+
+While using CoffeeScript for many years I've often found places where I thought my code was logically consistent with the language and yet the compiler reported a syntax error. This suggests to me an opportunity for a more expressive language. You can read about my CoffeeScript specific inspirations [here](Coming from CoffeeScript). I've also found, while writing CaffeineScript, that my own language's syntax errors sometimes suggest an interesting opportunity for increased expressiveness.
