@@ -30,3 +30,13 @@ CaffeineScript is designed for freedom and flexibility. I'm philosophically oppo
 #### Syntax Errors Suggest Opportunities
 
 While using CoffeeScript for many years I've often found places where I thought my code was logically consistent with the language and yet the compiler reported a syntax error. This suggests to me an opportunity for a more expressive language. You can read about my CoffeeScript specific inspirations [here](https://github.com/shanebdavis/caffeine-script/wiki/Coming%20from%20CoffeeScript#should-be-legal-in-coffeescript). I've also found, while writing CaffeineScript, that my own language's syntax errors sometimes suggest an interesting opportunity for increased expressiveness.
+
+#### Common Themes
+
+In practice, to meet my lofty goals, CaffeineScript's improvements fall into common themes:
+
+- streamline NPM & CommonJs support
+- maximize use of indention blocks
+- eliminate 99% of matching-token use: {}, (), [], "", /* */
+- minimize tokens overall
+- minimize Javscript's warts
