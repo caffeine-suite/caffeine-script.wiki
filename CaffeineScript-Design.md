@@ -40,3 +40,12 @@ In practice, to meet my lofty goals, CaffeineScript's improvements fall into com
 - eliminate 99% of matching-token use: {}, (), [], "", /* */
 - minimize tokens overall
 - minimize Javscript's warts
+
+
+## Syntax Matters
+
+I believe syntax matters. In my experience every line of code written gets edited at least 10 times and read at least 100 over the product's lifetime. Therefor, every token costs 10x - 100x more programmer-time overall compared to the initial cost of adding it.
+
+### Code is a Liability
+
+The product of code is an asset. It creates value in the world. However, the code itself is a liability. It requires maintenance, reading, understanding, and editing. All of these things *cost* programmer time. A good way to reduce the cost of code is to reduce its size, as long as you can do so without losing clarity. When in doubt, less code is better code.
