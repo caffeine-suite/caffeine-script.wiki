@@ -1,7 +1,7 @@
-I love CoffeeScript. I wanted CoffeeScript to be more. There are three main classes of things that inspired me to write CaffeineScript while using CoffeeScript:
+I love CoffeeScript. I just wanted CoffeeScript to be more. There are three main things that inspired me to write CaffeineScript:
 
-* [[Full ES6 Support|Inspired by CoffeeScript#full-es6-support]] - You know you want it!
-* [[Better Blocks|Inspired by CoffeeScript#better-blocks|]] - Eliminate almost all token-pair-matching.
+* [[Better Blocks|Inspired by CoffeeScript#better-blocks|]] - Specifically block method invocation and block arrays.
+* [[ES6 Support|Inspired by CoffeeScript#full-es6-support]] 
 * [[Should Be Legal and Consistent|Inspired by CoffeeScript#should-be-legal-and-consistent]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
 
 ### ES6 Support
