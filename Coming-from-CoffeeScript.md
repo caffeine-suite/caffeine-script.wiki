@@ -308,4 +308,7 @@ The main reason I started from scratch rather than contribute or fork CoffeeScri
   * https://github.com/jashkenas/coffeescript/issues/3114
 
 * Array Block Syntax / Implicit Arrays
-  * https://github.com/jashkenas/coffeescript/issues/645#issuecomment-382091
+  * [implicit arrays](https://github.com/jashkenas/coffeescript/issues/645#issuecomment-382091)
+
+* Going beyond 'just javascript'
+  * [operator overloading](https://github.com/jashkenas/coffeescript/issues/727)
