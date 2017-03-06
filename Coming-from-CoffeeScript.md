@@ -1,8 +1,8 @@
 I love CoffeeScript. I just wanted CoffeeScript to be more. There are three main things that inspired me to write CaffeineScript:
 
-* [[Better Blocks|Inspired by CoffeeScript#better-blocks|]] - Specifically block method invocation and block arrays.
+* [Better Blocks](#better-blocks) - Specifically block method invocation and block arrays.
 * [ES6 Support](#es6-support)
-* [[Should Be Legal and Consistent|Inspired by CoffeeScript#should-be-legal-and-consistent]] - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
+* [Should Be Legal and Consistent](#should-be-legal-and-consistent) - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
 
 ### ES6 Support
 
