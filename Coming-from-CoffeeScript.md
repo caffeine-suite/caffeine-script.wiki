@@ -2,7 +2,7 @@ I love CoffeeScript. I just wanted CoffeeScript to be more. There are three main
 
 * [Better Blocks](#better-blocks) - Specifically block method invocation and block arrays.
 * [ES6 Support](#es6-support)
-* [Should Be Legal and Consistent](#should-be-legal-and-consistent) - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejected or generated surprising code. 
+* [Should Be Legal and Consistent](#should-be-legal-and-consistent) - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejects or generates surprising code. 
 
 ### ES6 Support
 
@@ -297,3 +297,15 @@ foo
   -> a
   b
 ```
+
+### CoffeeScript's WontFixs
+
+The main reason I started from scratch rather than contribute or fork CoffeeScript is some of the biggest problems Caf fixes are categorized as 'wontfix' in CoffeeScript:
+
+* Block invocation
+  * https://github.com/jashkenas/coffeescript/issues/575#issuecomment-349631
+  * https://github.com/jashkenas/coffeescript/issues/1549
+  * https://github.com/jashkenas/coffeescript/issues/3114
+
+* Array Block Syntax / Implicit Arrays
+  * https://github.com/jashkenas/coffeescript/issues/645#issuecomment-382091
