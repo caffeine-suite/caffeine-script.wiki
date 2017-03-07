@@ -28,6 +28,9 @@ With respect to JavaScript, CaffeineScript's priorities are:
   * [[Strings]]
   * [[Binary Operator Line Starts]]
 
+* [[Programmer Productivity]]
+  * [[Preventing Bugs]] before they happen
+
 * Comparing with CoffeeScript and JavaScript
   * [[Coming from CoffeeScript]]
   * [[Coming from JavaScript]]
