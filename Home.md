@@ -29,7 +29,7 @@ With respect to JavaScript, CaffeineScript's priorities are:
   * [[Binary Operator Line Starts]]
 
 * Comparing with CoffeeScript and JavaScript
-  * [[Coming From CoffeeScript]]
+  * [[Coming from CoffeeScript]]
   * [[Coming from JavaScript]]
 
 ### Why CaffeineScript?
