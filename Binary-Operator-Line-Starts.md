@@ -23,7 +23,7 @@ new MyClass
 ```
 
 ```javascript
-\\ JavaScript
+// JavaScript
 new MyClass().foo();
 ```
 
