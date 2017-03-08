@@ -1,6 +1,6 @@
 I love CoffeeScript. I just wanted CoffeeScript to be more. Am an a very visual person and two aspects of CoffeeScript bugged me from day one:
 
-1. Inconsistent and incomplete block-method invocation:
+1) Inconsistent and incomplete block-method invocation:
 ```coffeescript
 # OK:
 myFunction 
@@ -20,7 +20,7 @@ myFunction param1,
   param2
 ```
 
-2. Block objects, but no block arrays:
+2) Block objects, but no block arrays:
 ```coffeescript
 # OK
 a =
