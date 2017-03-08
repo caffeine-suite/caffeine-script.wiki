@@ -14,7 +14,7 @@ myFunction
   prop1: 123
   param2
 
-# instead, this ugliness:
+# instead you have to use this ugliness:
 myFunction param1,
   prop1: 123
   param2
