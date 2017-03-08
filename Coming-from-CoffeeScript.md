@@ -39,6 +39,9 @@ b = [
 ]
 ```
 
+### Why a Complete Rewrite?
+
+A little googling and I found both the above problems were marked "wontfix." Reading the discussions it was clear any attempt to fix these problems is problematic in the existing codebase. The more I got into coding CaffeineScript the more I realized I would have to break CoffeeScript significantly to create a consistent 
 
 ### Building a Better CoffeeScript
 
