@@ -1,17 +1,30 @@
+* indent-blocks instead of brackets
+  * indent-blocks reduce the need for escape chars
+    * you can comment a comment-blocks without escapes
+    * you can quote a quote-block without escapes
+  * indent-blocks are faster and less error-prone to refactor
+  * indent-blocks collapse nicely in editors
 * reduce syntax
-  * blocks instead of brackets
-  * blocks reduce the need for escape chars
   * reduce the need for named temp vars 
-  * streamlined literales
+  * streamlined literals
   * block method invocation
-* prevent common bugs
+* prevent common JavaScript bugs
   * JavaScript ==
   * JavaScript truth
   * JavaScript to string
-  * auto import
+* prevent common CoffeeScript bugs
+  * block scoping for comprehensions and loops
+  * auto this-binding
+* reducing friction
+  * auto variable declaration
   * 99% less bracket matching
+  * auto import
 * consistency
   * simple logic for blocks
   * simple logic for binary line starts
 * improved refactorability
   * smart-require 
+
+### Static Typing?
+
+It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. I do think there is a role for type declarations.
