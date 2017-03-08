@@ -1,4 +1,48 @@
-I love CoffeeScript. I just wanted CoffeeScript to be more. There are three main things that inspired me to write CaffeineScript:
+I love CoffeeScript. I just wanted CoffeeScript to be more. Am an a very visual person and two aspects of CoffeeScript bugged me from day one:
+
+1. Inconsistent and incomplete block-method invocation:
+```coffeescript
+# OK:
+myFunction 
+  prop1: 123
+  param1
+  param2
+
+# NOT OK:
+myFunction 
+  param1
+  prop1: 123
+  param2
+
+# instead, this ugliness:
+myFunction param1,
+  prop1: 123
+  param2
+```
+
+2. Block objects, but no block arrays:
+```coffeescript
+# OK
+a =
+  foo: 1
+  bar: 2
+
+# NOT OK:
+b = 
+  "one"
+  "two"
+
+# instead you have to use this ugliness:
+b = [
+  "one"
+  "two"
+]
+```
+
+
+### Building a Better CoffeeScript
+
+There are three main things that inspired me to write CaffeineScript:
 
 * [Better Blocks](#better-blocks) - Specifically block method invocation and block arrays.
 * [ES6 Support](#es6-support)
