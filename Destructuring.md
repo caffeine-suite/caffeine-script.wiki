@@ -7,7 +7,11 @@ CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems
 * requires a lot of {} and [] matching
 * NOTE: The old style of destructuring will continue to be supported. It's the same as ES6, so it will be familiar with JavaScript programmers, and it has slightly different semantics.
 
-## Extraction with `extract`
+## Destructuring with Brackets, JavaScript-Style
+
+CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics.
+
+## Destructuring with `extract`, Caffeine-Script Style
 
 Enter 'extract' - an alternative destructuring assignment syntax. Features:
 
