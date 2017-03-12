@@ -20,12 +20,21 @@ It maximizes your productivity, blah, blah. But does it really? (yes)
 Who cares! It's lean, agile and fun! And you can do cool things like this:
 
 ```coffeescript
-a:
+2d:
   1 2 3
   4 5 6
   7 8 9
 
-# JavaScript: {a: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]};
+1d:
+  1 2 3,
+  4 5 6,
+  7 8 9
+
+# JavaScript: 
+# {
+#   "2d": [[1, 2, 3], [4, 5, 6], [7, 8, 9]],
+#   "1d": [1, 2, 3, 4, 5, 6, 7, 8, 9]
+# };
 ```
 
 and this...
