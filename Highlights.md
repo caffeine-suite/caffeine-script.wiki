@@ -1,7 +1,7 @@
 * [[Blocks Instead of Brackets]]
 * [[Everything Returns a Value]]
 * [[Modules and CommonJs]] 
-* [[Array and Object Literals]]
+* [[Array Literals]] and [[Object Literals]]
 * [[Structuring]] and [[Destructuring]]
 * [[Auto Include]]
 * [[Strings]]
