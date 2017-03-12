@@ -20,7 +20,7 @@
 * [[Regular Expressions]]
 * [[Scopes]]
 * [[Strings]]
-* [[Structuring && Destructuring]]
+* [[Structuring and Destructuring]]
 
 # Migration
 * [[Coming from CoffeeScript]]
