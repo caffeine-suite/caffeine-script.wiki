@@ -20,7 +20,7 @@ a = {
 };
 ```
 
-#### Implicit Key Rules
+### Implicit Key Rules
 
 If it is a pathed reference, the final identifier is used as the key. 
 
@@ -31,6 +31,21 @@ Examples:
 ```coffeescript
 {} @foo     # foo: @foo
 {} foo.bar  # bar: foo.bar
+```
+
+### Note: Doesn't Work with Implicit Objects
+
+```coffeescript
+a = # < implicit 
+  info: 123
+  user
+  post.caption
+  @count
+  foo: 123
+```
+
+```javascript
+a = [{info: 123}, user, post.caption, @count, {foo: 123}];
 ```
 
 # Structuring with Destructuring
