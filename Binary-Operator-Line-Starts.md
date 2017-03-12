@@ -1,3 +1,6 @@
+This is one of CaffeineScript's two primary strategies for [[eliminating bracket-matching]].
+
+###
 The ability to start a line with a binary operator reduces syntax and increases readability.
 
 CaffeineScript's binary-operator-line-starts are:
