@@ -7,7 +7,7 @@
 * [[Array Literals]]
 * [[Blocks and Binary-Line-Starts]]
 * [[Classes]]
-* [[Comments and Documenting Code]]
+* [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
 * [[Control Structures]]
 * [[Destructuring and Structuring]]
