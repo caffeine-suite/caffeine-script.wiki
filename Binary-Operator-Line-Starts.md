@@ -1,6 +1,18 @@
 This is one of CaffeineScript's two primary strategies for [[eliminating bracket-matching]].
 
-###
+### Example
+
+```coffeescript
+turn left || right
+&& dont worry
+# turn(left || right) && dont(worry)
+
+url || defaultUrl
+.split "/"
+# (url || defaultUrl).split("/")
+```
+### Benefits
+
 The ability to start a line with a binary operator reduces syntax and increases readability.
 
 CaffeineScript's binary-operator-line-starts are:
