@@ -31,7 +31,7 @@ NOTE: CoffeeScript destructuring features which are not supported by JavaScript,
 ## Destructuring with `extract` - Caffeine-Script Style
 (COMING SOON)
 
-Enter 'extract' - an alternative destructuring assignment syntax. Features:
+Enter 'extract' - an alternative destructuring syntax. Features:
 
 * Data-flow direction is always the same direction: left-to-right
 * Conditional extraction
