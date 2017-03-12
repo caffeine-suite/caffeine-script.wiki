@@ -2,7 +2,7 @@
 * [[Everything Returns a Value]]
 * [[Modules and CommonJs]] 
 * [[Array and Object Literals]]
-* [[Structuring and Destructuring]]
+* [[Structuring]] and [[Destructuring]]
 * [[Auto Include]]
 * [[Strings]]
 * [[Binary Line Starts]]
