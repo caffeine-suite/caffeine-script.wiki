@@ -11,11 +11,17 @@ CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems
 
 CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference. Ellipsis (...) come *after* not before (CoffeeScript-style, and frankly, common English usage)
 
-Example:
+Examples
 
 ```coffeescript
-[a, b...] = c
-# JavaScript: [a, ...b] = c;
+[a, b] = [10, 20]
+# a == 10, b == 20
+
+[a, b, rest...] = 10, 20, 30, 40, 50
+# a == 10, b == 20, c == 30, 40, 50
+
+{a, b} = a: 10, b: 20
+# a == 10, b == 20
 ```
 
 ## Destructuring with `extract`, Caffeine-Script Style
