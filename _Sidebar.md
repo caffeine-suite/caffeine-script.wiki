@@ -13,5 +13,7 @@
 * [[Regular Expressions]]
 * [[Scopes]]
 * [[Strings]]
-# Changes
-* [[JavaScript Semantic Changes]]
+
+# Migration
+* [[Coming from CoffeeScript]]
+* [[Coming from JavaScript]]
