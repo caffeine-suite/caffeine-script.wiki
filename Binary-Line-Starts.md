@@ -1,4 +1,4 @@
-This is one of CaffeineScript's two primary strategies for [[eliminating bracket-matching]].
+This is one of CaffeineScript's primary strategies for [[eliminating bracket-matching]].
 
 ### Example
 
