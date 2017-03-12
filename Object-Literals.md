@@ -40,11 +40,14 @@ a = [
 Duplicate property names in Object-literals start a new object in the list: (COMING SOON)
 ```coffeescript
 # CaffeineScript - 8 tokens
+# these are equivalent
 a = 
   foo: 1
   foo: 2
   foo: 3
 
-# JavaScript
-# a = [{foo: 1}, {foo: 2}, {foo: 3}];
+a = 
+  {} foo: 1
+  {} foo: 2
+  {} foo: 3
 ```
