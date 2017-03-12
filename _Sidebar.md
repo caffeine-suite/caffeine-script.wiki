@@ -1,5 +1,6 @@
-# Highlights
+* [[Programmer Productivity]]
 * [[Design]]
+* [[Highlights]]
 
 # Documentation
 * [[Array Literals]]
