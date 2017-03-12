@@ -12,14 +12,15 @@
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
 * [[Control Structures]]
-* [[Destructuring and Structuring]]
 * [[Existence Testing]]
 * [[Functions]]
+* [[Keywords]]
 * [[Modules and CommonJS]]
 * [[Object Literals]]
 * [[Regular Expressions]]
 * [[Scopes]]
 * [[Strings]]
+* [[Structuring && Destructuring]]
 
 # Migration
 * [[Coming from CoffeeScript]]
