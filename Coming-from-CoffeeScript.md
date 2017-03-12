@@ -46,24 +46,43 @@ A little searching and I found both the above problems were marked "wontfix." Re
 
 ### Building a Better CoffeeScript
 
-Over time, using CoffeeScript, there were three main things that inspired me to write CaffeineScript:
+CaffeineScript improvements over CoffeeScript:
 
 * [Better Blocks](#better-blocks)
 * [ES6 Support](#es6-support)
-* [Should Be Legal and Consistent](#should-be-legal-and-consistent) - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejects or generates surprising code. 
+* [Should Be Legal and Consistent](#should-be-legal-and-consistent)
+* Better Literals
+  * implicit arrays
+  * unquoted strings
+  * block-strings
+  * explicit block-arrays
+* Using a Runtime
+  * reduces code-generation, increases flexibility
+* Eliminating more JavaScript rough-edges (WIP)
+  * truth: everything but null, undefined and false is true (Ruby-style-truth)
+  * string-interpolation (Ruby-style)
+    * null/undefined > ''
+    * [1,2,3] > '123'
+  * comparison operators: 
+    * null >= 0 should be false
+* operator overloading??? (theoretical)
+  * initial tests suggest we can do this performantly...
+* Streamlined CommonJS (NPM) module support
+* automatic this-binding
+* comprehension-block-scoping
 
 ### ES6 Support
 
-The world is going to ES6, and for good reason. Many of ES6's new features can directly from CoffeeScript. When I started, CoffeeScript was being left behind. Since then, CoffeeScript has had some minor updates and the CoffeeScript v2 project was started. However, the goals appear to be to change the language as little as possible while updating it to work with ES6. I think CoffeeScript needs a major overhaul, but if your only need is CoffeeScript + ES6, take a look at [CoffeeScriptV2](https://rawgit.com/jashkenas/coffeescript/2/docs/v2/index.html#top).
+The world is going to ES6, and for good reason. Many of ES6's new features came directly from CoffeeScript. When I started, CoffeeScript was being left behind. Since then, CoffeeScript has had some minor updates and the CoffeeScript v2 project was started. However, the goals appear to be to change the language as little as possible while updating it to work with ES6. I think CoffeeScript needs a major overhaul, but if your only need is CoffeeScript + ES6, take a look at [CoffeeScriptV2](https://rawgit.com/jashkenas/coffeescript/2/docs/v2/index.html#top).
 
 CaffeineScript generates exclusively ES6 code. CaffeineScript output will not run without ES6 support. BUT, for backward compatibility with ES5, you can run the output through Babel. It turns out Babel does a better job generating ES5 compliant code than CoffeeScript does.
 
 ES6 Features in CaffeineScript vs CoffeeScriptV2
 
 * ES6-style computed object literal keys: `[foo]: 123`
-* ES6, lets and comprehensions: loop variables are automatically scoped to the body of the loop all by eliminating the need for 'do'.
+* ES6, lets and comprehensions: loop variables are automatically scoped to the body of the loop all but eliminating the need for 'do'.
 * super
- * Bare `super` Still invokes the parent method with all arguments, like CoffeeScript v1.
+ * Bare `super` still invokes the parent method with all arguments, like CoffeeScript v1.
  * You can use 'super' anywhere inside a class definition, not just instance-methods. This can be useful for custom declarators.
 * language-level syntax for streamlined ES6 Promises (coming soon)
 
