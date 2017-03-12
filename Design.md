@@ -70,7 +70,9 @@ While using CoffeeScript for many years I've often found places where I thought 
 
 ## Static Typing
 
-It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. I do think there is a role for type declarations: documentation and performance.
+#### For Finding Bugs
+
+It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. 
 
 One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept you want to represent that the language cannot capture. Instead, you start to shoehorn your solutions to fit the language. Over time it corrodes your thinking and prevents you from seeing superior solutions to problems. Runtime checking, on the other hand, is turing-complete-flexible, and it can easily be made performance-acceptable by disabling checking in production except end-points.
 
@@ -79,3 +81,7 @@ Of course, this is my opinion. Everyone should choose the language and tools tha
 #### Static Typing vs Testing
 
 I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/wiki/Test-driven_development). Even in static-land, you need to write tests. If you have a good process, your tests will catch your bugs and communicate your intentions way better than static-typing can. Personally, I write tests and code in alternating order, not necessarily tests-first. What's important is that the testing framework keeps pace with your code and has high, but not necessarily 100% coverage. Getting those last few percent coverage can be very time-costly and it doesn't actually guarantee you've tested everything. 100% coverage often isn't cost-effective. 
+
+#### Type Declarations for Documentation and Performance
+
+I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can provide dramatic performance improvements. In particular, the ability to inline types has huge, untapped potential for JavaScript. I have thoughts on how to evolve CaffeineScript to take advantage of these down the road.
