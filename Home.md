@@ -20,7 +20,6 @@ It maximizes your productivity, blah, blah. But does it really? (yes)
 Who cares! It's lean, agile and fun! And you can do cool things like this:
 
 ```coffeescript
-# CaffeineScript
 a:
   1 2 3
   4 5 6
@@ -31,7 +30,6 @@ a:
 
 and this...
 ```coffeescript
-# CaffeineScript
 match:
   pattern: :blah   action: -> :boring
   pattern: :zoom   action: -> :fast
@@ -45,7 +43,6 @@ match:
 
 or this...
 ```coffeescript
-# CaffeineScript
 import &DomBuilder
 
 Div
