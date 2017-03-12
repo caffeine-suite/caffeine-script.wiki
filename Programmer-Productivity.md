@@ -4,7 +4,7 @@ Improvements in programming productivity have exponential effects. Programming i
 
 ### CaffeineScript is Designed for Productivity
 
-Writing hundreds of CoffeeScript files, I've noticed many little things that grind down my productivity. So, I wrote CaffeineScript. Here are some of the ways CaffeineScript makes me more productive:
+Writing hundreds of CoffeeScript files, I've noticed many little things that grind down my daily productivity. So, I wrote CaffeineScript. Here are some of the ways CaffeineScript makes me more productive:
 
 * indent-blocks instead of brackets
   * indent-blocks reduce the need for escape chars
