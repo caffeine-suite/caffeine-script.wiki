@@ -17,7 +17,6 @@ With respect to JavaScript, CaffeineScript's priorities are:
 
 * About the Language
   * [[CaffeineScript Design]]
-  * [[Documentation]]
 
 * Highlights
   * [[Blocks Instead of Brackets]]
