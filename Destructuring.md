@@ -26,7 +26,7 @@ Examples
 # a == 10, b == 20
 ```
 
-NOTE: CoffeeScript destructuring features which are not supported by JavaScript are not currently supported: `[a..., b] = c` is *not supported*. (yet)
+NOTE: CoffeeScript destructuring features which are not supported by JavaScript, `[a..., b] = c`, are *not supported*. (yet)
 
 ## Destructuring with `extract` - Caffeine-Script Style
 
