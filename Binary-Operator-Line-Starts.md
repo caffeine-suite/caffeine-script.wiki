@@ -109,6 +109,30 @@ encodedBitmap ||
   (sourceUrl && RestClient.get(sourceUrl || defaultUrl));
 ```
 
+### Binary Operator Line Ends
+
+When a line ends with a binary operator, one of two things can follow:
+
+* **an unindented expression** is interpreted as-if there was no new-line
+* **a value-block** returns a single value or, if more than one value is provided, an implicit array
+
+NOTE: You cannot end a line with a dot (.).
+
+```coffeescript
+a || b ||
+c
+# a || (b || c) 
+
+a || b ||
+  c
+# a || (b || c) 
+
+a || b ||
+  c
+  d
+# a || (b || [c, d]) 
+```
+
 ### Beneficial for Refactoring
 
 It's easier to refactor the *order* of a chain of lines *starting* with binary operators (CafScript) rather than lines *ending* with binary operators (CoffeeScript). Usually the first line is 'fixed.' It's the other lines which you may want to change their order of execution. Line-start-binary-operators let you re-order all but the first line easily. Line-end-binary-operators let you re-order all lines but the last-line - which I have found is usually the wrong answer.
