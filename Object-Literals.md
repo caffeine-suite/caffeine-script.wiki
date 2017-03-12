@@ -1,3 +1,24 @@
+### Implicit Object Literals
+
+```coffeescript
+# these are equivalent
+a = foo: 1  bar: 2
+a = foo: 1, bar: 2
+
+a = 
+  foo: 1
+  bar: 2
+
+a = {}
+  foo: 1
+  bar: 2
+
+a = {} foo: 1, bar: 2
+a =   {foo: 1, bar: 2}
+```
+
+### Arrays of Objects
+
 Object literals are still implicit, but inside other lists such as arrays, you may want to specify multiple objects on a row.
 ```coffeescript
 a =
