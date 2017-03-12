@@ -1,3 +1,5 @@
+## Beyond Destructuring Assignment
+
 CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
 
 * anything more than trivial [] and {} CS/ES6-pattern-assignment generally isn't worth it
@@ -7,7 +9,7 @@ CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems
 * requires a lot of {} and [] matching
 * NOTE: The old style of destructuring will continue to be supported. It's the same as ES6, so it will be familiar with JavaScript programmers, and it has slightly different semantics.
 
-## Destructuring with Brackets, JavaScript-Style
+## Destructuring Assignment (with Brackets) - JavaScript-Style and CoffeeScript-Style
 
 CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference. Ellipsis (...) come *after* not before. This is CoffeeScript-style as well as common English usage.
 
@@ -24,7 +26,9 @@ Examples
 # a == 10, b == 20
 ```
 
-## Destructuring with `extract`, Caffeine-Script Style
+NOTE: CoffeeScript destructuring features which are not supported by JavaScript are not currently supported: `[a..., b] = c` is *not supported*. (yet)
+
+## Destructuring with `extract` - Caffeine-Script Style
 
 Enter 'extract' - an alternative destructuring assignment syntax. Features:
 
