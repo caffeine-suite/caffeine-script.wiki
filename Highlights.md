@@ -3,6 +3,6 @@
 * [[Modules and CommonJs]] 
 * [[Array Literals]] and [[Object Literals]]
 * [[Structuring]] and [[Destructuring]]
-* [[Auto Include]]
+* [[Auto Import]]
 * [[Strings]]
 * [[Binary Line Starts]]
