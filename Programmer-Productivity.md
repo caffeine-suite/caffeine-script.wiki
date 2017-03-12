@@ -1,6 +1,8 @@
-Productivity is everything, assuming your language is capable of meeting your projects requirements. Writing hundreds of CoffeeScript files, I've noticed many little things that grind down my productivity. So, I wrote CaffeineScript. 
+> Productivity is everything*.
 
-Here are some of the ways CaffeineScript makes me more productive:
+(*)Assuming your language is capable of meeting your projects requirements. 
+
+Writing hundreds of CoffeeScript files, I've noticed many little things that grind down my productivity. So, I wrote CaffeineScript. Here are some of the ways CaffeineScript makes me more productive:
 
 * indent-blocks instead of brackets
   * indent-blocks reduce the need for escape chars
