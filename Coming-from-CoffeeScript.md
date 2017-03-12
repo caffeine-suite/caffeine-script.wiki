@@ -42,7 +42,7 @@ b = [
 
 ### Why a Complete Rewrite?
 
-A little searching and I found both the above problems were marked "wontfix." Reading the discussions it was clear any attempt to fix these problems is problematic in the existing codebase. The more I got into designing CaffeineScript the more I realized I would have to break CoffeeScript significantly to create the kind of language I wanted.
+A little searching and I found both the above problems were marked "[wontfix](#coffeescripts-wontfixs)." Reading the discussions it was clear any attempt to fix these problems is problematic in the existing codebase. The more I got into designing CaffeineScript the more I realized I would have to break CoffeeScript significantly to create the kind of language I wanted.
 
 ### Building a Better CoffeeScript
 
