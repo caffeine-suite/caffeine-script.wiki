@@ -17,9 +17,9 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * streamlined literals
   * block method invocation
 * prevent common JavaScript bugs
-  * JavaScript ==
-  * JavaScript truth
-  * JavaScript to string
+  * JavaScript == (=== instead of ==)
+  * JavaScript truth (COMING SOON)
+  * JavaScript toString (in interpolations, null and undefined are '', arrays are joined with '')
 * prevent common CoffeeScript bugs
   * block scoping for comprehensions and loops
   * auto this-binding
