@@ -17,6 +17,14 @@ I look forward to the day when there are design awards for programing languages,
 More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
 
 
+## Syntax Matters
+
+I believe syntax matters. In my experience every line of code written gets edited at least 10 times and read at least 100 over the product's lifetime. Therefor, every token costs 10x - 100x more programmer-time overall compared to the initial cost of adding it.
+
+#### Code is a Liability
+
+The product of code is an asset. It creates value in the world. However, the code itself is a liability. It requires maintenance, reading, understanding, and editing. All of these things *cost* programmer time. A good way to reduce the cost of code is to reduce its size, as long as you can do so without losing clarity. When in doubt, less code is better code.
+
 ## CaffeineScript's Primary Design Goal: Minimize total effort over the entire lifecycle of a product
 
 Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
@@ -55,24 +63,6 @@ In practice, to meet my lofty goals, CaffeineScript's improvements fall into com
 - eliminate 99% of matching-token use: {}, (), [], "", /* */
 - minimize tokens overall
 - minimize Javscript's warts
-
-
-## Syntax Matters
-
-I believe syntax matters. In my experience every line of code written gets edited at least 10 times and read at least 100 over the product's lifetime. Therefor, every token costs 10x - 100x more programmer-time overall compared to the initial cost of adding it.
-
-### Code is a Liability
-
-The product of code is an asset. It creates value in the world. However, the code itself is a liability. It requires maintenance, reading, understanding, and editing. All of these things *cost* programmer time. A good way to reduce the cost of code is to reduce its size, as long as you can do so without losing clarity. When in doubt, less code is better code.
-
-
-## Maximizing Programmer Productivity
-
-I'm making this language for me, much as Matz did with Ruby. If you agree with the philosophy behind the language, maybe it's for you too.
-
-All my projects are in CoffeeScript. I am maintaining almost 1700 coffee files. It's a great language, but I want more. I've been accumulating notes on how to make a better high-level language for Javascript since 2013. I now have over 200 notes. Most of them are coming to fruition in CaffeineScript.
-
-All these ideas service one primary goal: maximize my productivity. In order to do that, I've ruthlessly reduced syntax, all but eliminated the need for matching-tokens, eliminated the possibility of certain common bugs, trivialized some common refactors and obsessed over language consistency. The result, to my delight, is something beautiful.
 
 ### Static Typing
 
