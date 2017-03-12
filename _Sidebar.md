@@ -5,7 +5,7 @@
 
 # Documentation
 * [[Array Literals]]
-* [[Auto Include]]
+* [[Auto Import]]
 * [[Blocks Instead of Brackets]]
 * [[Binary Line-Starts]]
 * [[Classes]]
