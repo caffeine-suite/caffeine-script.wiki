@@ -31,13 +31,13 @@ a:
 and this...
 ```coffeescript
 users = 
-  id: 123  username: :shanebdavis  age: 41
-  id: 456  username: :george123    age: 23   
+  id: 123  username: :shanebdavis  age: 41  fullName: "" Shane Brinkman-Davis Delamore
+  id: 456  username: :george123    age: 23  fullName: "" George Washington
 
 # JavaScript:
 # let users = [
-#   {id: 123, username: "shanebdavis", age: 41}, 
-#   {id: 456, username: "george123",   age: 23}
+#   {id: 123, username: "shanebdavis", age: 41, "Shane Brinkman-Davis Delamore"}, 
+#   {id: 456, username: "george123",   age: 23, "George Washington"}
 # ];
 ```
 
