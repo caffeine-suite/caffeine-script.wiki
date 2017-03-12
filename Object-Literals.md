@@ -1,7 +1,7 @@
 Object literals can be implicit, explicit-to-end-of-line, explicit-blocks, or traditional JavaScript-style:
 
 ```coffeescript
-# these are equivalent
+# these are all equivalent
 
 # implicit comma after simple literals
 a = foo: 1  bar: 2
