@@ -2,12 +2,11 @@
 
 CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
 
-* anything more than trivial [] and {} CS/ES6-pattern-assignment generally isn't worth it
+* Anything more than trivial [] and {} CS/ES6-pattern-assignment generally isn't worth it.
   * It isn't any more token-efficient than non-pattern assignment.
   * It is hard to read since data flow is going right-to-left initially and then left-to-right.
 * CoffeeScript/ES6 destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
-* requires a lot of {} and [] matching
-* NOTE: The old style of destructuring will continue to be supported. It's the same as ES6, so it will be familiar with JavaScript programmers, and it has slightly different semantics.
+* It requires a lot of {} and [] bracket-matching.
 
 ## Destructuring-Assignment (with Brackets) - JavaScript-Style and CoffeeScript-Style
 
