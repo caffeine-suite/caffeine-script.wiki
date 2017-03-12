@@ -18,6 +18,7 @@
 * [[Keywords]]
 * [[Modules and CommonJS]]
 * [[Object Literals]]
+* [[Operators]]
 * [[Regular Expressions]]
 * [[Scopes]]
 * [[Strings]]
