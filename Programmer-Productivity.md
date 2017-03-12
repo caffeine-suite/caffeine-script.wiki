@@ -25,8 +25,8 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * auto this-binding
 * reducing friction
   * auto variable declaration
-  * 99% less bracket matching
-  * auto import
+  * [[eliminating bracket-matching]]
+  * [[auto import]]
 * consistency
   * simple logic for blocks
   * simple logic for binary line starts
