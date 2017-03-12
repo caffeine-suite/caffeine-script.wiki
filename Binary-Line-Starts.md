@@ -13,7 +13,7 @@ url || defaultUrl
 ```
 ### Benefits
 
-The ability to start a line with a binary operator reduces syntax and increases readability.
+The ability to start a line with a dot (.) or other binary operator reduces syntax and increases readability.
 
 CaffeineScript's binary-operator-line-starts are:
   * Predictable
