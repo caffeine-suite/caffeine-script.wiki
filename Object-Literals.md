@@ -1,20 +1,29 @@
-### Implicit Object Literals
+Object literals can be implicit, explicit-to-end-of-line, explicit-blocks, or traditional JavaScript-style:
 
 ```coffeescript
 # these are equivalent
+
+# implicit comma after simple literals
 a = foo: 1  bar: 2
+
+# basic implicit form
 a = foo: 1, bar: 2
 
+# basic implicit block form
 a = 
   foo: 1
   bar: 2
 
+# basic explicit block form
 a = {}
   foo: 1
   bar: 2
 
+# basic explicit to-eol form
 a = {} foo: 1, bar: 2
-a =   {foo: 1, bar: 2}
+
+# JavaScript form
+a = {foo: 1, bar: 2}
 ```
 
 ### Arrays of Objects
