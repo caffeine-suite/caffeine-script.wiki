@@ -1,4 +1,5 @@
-# Productivity is *Everything**
+# Productivity is *Everything*
+(as long as you can meet your requirements: performance, compatibility, target platforms, etc...)
 
 Improvements in programming productivity have exponential effects. Programming is the ultimate meta-tool. It is a tool that lets you build tools. Even if you aren't writing compilers or frameworks, you are effectively always building some sort of reusable code - i.e. a tool - that lets you achieve your goals. The faster you can program tools the faster you can program tools. It's the most powerful feedback loop I know.
 
@@ -38,5 +39,3 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
 It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. I do think there is a role for type declarations.
 
 ### Footnotes
-
-(*) Assuming your language is capable of meeting your projects requirements: performance, compatibility, target platforms, etc...
