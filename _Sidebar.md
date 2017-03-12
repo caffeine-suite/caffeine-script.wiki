@@ -13,3 +13,5 @@
 * [[Regular Expressions]]
 * [[Scopes]]
 * [[Strings]]
+# Changes
+* [[JavaScript Semantic Changes]]
