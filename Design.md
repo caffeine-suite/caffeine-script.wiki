@@ -64,7 +64,7 @@ In practice, to meet my lofty goals, CaffeineScript's improvements fall into com
 - minimize tokens overall
 - minimize Javscript's warts
 
-### Static Typing
+## Static Typing
 
 It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. I do think there is a role for type declarations: documentation and performance.
 
@@ -72,6 +72,6 @@ One of the biggest problems with static typing is it is *always* insufficient. T
 
 Of course, this is my opinion. Everyone should choose the language and tools that work best for them. I strongly **do not believe in one-size-fits-all**. It's about brain-tool-fit. To all the static-typing fans, cheers! This language isn't for you.
 
-### Static Typing vs Testing
+#### Static Typing vs Testing
 
 I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/wiki/Test-driven_development). Even in static-land, you need to write tests. If you have a good process, your tests will catch your bugs and communicate your intentions way better than static-typing can. Personally, I write tests and code in alternating order, not necessarily tests-first. What's important is that the testing framework keeps pace with your code and has high, but not necessarily 100% coverage. Getting those last few percent coverage can be very time-costly and it doesn't actually guarantee you've tested everything. 100% coverage often isn't cost-effective. 
