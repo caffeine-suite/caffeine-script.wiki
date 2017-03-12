@@ -1,22 +1,22 @@
-# Install
+### Install
 
 ```bash
 npm install caffeine-script
 ```
-# Use
+### Use
 
-### Command
+##### Command
 ```bash
 > caf --help
 ```
 
 
-### Node
+##### Node
 ```javascript
 require('caffeine-mc/register');
 ```
 
-### Webpack - webpack.config.js
+##### Webpack - webpack.config.js
 ```javascript
 module.exports = {
   module: {
