@@ -75,3 +75,9 @@ Good design in programming, just like in anything else, is important. Sadly, goo
 I look forward to the day when there are design awards for programing languages, editors, IDEs, compilers, debuggers, etc.
 
 More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
+
+
+### Static Typing?
+
+It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. I do think there is a role for type declarations.
+
