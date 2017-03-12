@@ -19,6 +19,7 @@ It maximizes your productivity, blah, blah. But does it really? (yes)
 
 Who cares! It's lean, agile and fun! And you can do cool things like this:
 
+#### Examples of Literals
 ```coffeescript
 2d:
   1 2 3
@@ -53,7 +54,6 @@ colorToName:
 # };
 ```
 
-and this...
 ```coffeescript
 users = 
   id: 123, username: :shanebdavis, age: 41, fullName: "" Shane Brinkman-Davis Delamore
@@ -66,7 +66,7 @@ users =
 # ];
 ```
 
-or this...
+#### Real-world Module and Declarative Syntax Example
 ```coffeescript
 import &DomBuilder
 
