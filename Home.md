@@ -66,7 +66,7 @@ users =
 # ];
 ```
 
-#### Real-world Module and Declarative Syntax Example
+#### Module and Declarative-Style Api Example
 ```coffeescript
 import &DomBuilder
 
