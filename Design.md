@@ -1,12 +1,12 @@
 
 ## Good Design and Programming Languages
 
-Good design in programming, just like in anything else, is important. Sadly, good design principles are rarely applied to programming tools. I'm on a mission to change that. All well-designed things have the following properties. I aim to design CaffeineScript and it's related tools with these in mind:
+Good design in programming, just like in anything else, is important. Sadly, good design principles are rarely applied to programming tools. I'm on a mission to change that with all my tools but especially with CaffeineScript. All well-designed things have the following properties:
 
 * beautiful
 * pleasurable to use
 * discoverable
-* singularly focused on minimizing physical and mental effort
+* singularly focused on minimizing physical and mental
   * less is more
   * hide clutter
   * streamline the most common work flows
@@ -16,7 +16,6 @@ I look forward to the day when there are design awards for programing languages,
 
 More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
 
-
 ## Syntax Matters
 
 I believe syntax matters. In my experience every line of code written gets edited at least 10 times and read at least 100 over the product's lifetime. Therefor, every token costs 10x - 100x more programmer-time overall compared to the initial cost of adding it.
@@ -25,9 +24,11 @@ I believe syntax matters. In my experience every line of code written gets edite
 
 The product of code is an asset. It creates value in the world. However, the code itself is a liability. It requires maintenance, reading, understanding, and editing. All of these things *cost* programmer time. A good way to reduce the cost of code is to reduce its size, as long as you can do so without losing clarity. When in doubt, less code is better code.
 
-## CaffeineScript's Primary Design Goal: Minimize total effort over the entire lifecycle of a product
+## CaffeineScript's Design
 
 Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
+
+> CaffeineScript meta-goal is to minimize the total effort over the entire lifetime of the product for everyone working on it.
 
 #### Primary Design Strategies
 
