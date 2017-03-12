@@ -37,6 +37,22 @@ Who cares! It's lean, agile and fun! And you can do cool things like this:
 # };
 ```
 
+```coffeescript
+nameToColor: 
+  red:   :#f00
+  green: :#0f0
+
+colorToName: 
+  #f00:  :red
+  #0f0:  :green
+
+# JavaScript:
+# {
+#   nameToColor: { red: "#f00", green: "#0f0" },
+#   colorToName: { "#f00": "red", "#0f0": "green" }
+# };
+```
+
 and this...
 ```coffeescript
 users = 
