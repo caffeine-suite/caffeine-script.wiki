@@ -29,7 +29,7 @@ The product of code is an asset. It creates value in the world. However, the cod
 
 Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
 
-### Primary Design Strategies
+#### Primary Design Strategies
 
 * fun & pleasurable to use
 * design for reading (we read 10-100x more code than we write)
@@ -37,22 +37,22 @@ Programming is the ultimate lever. Programming is both a tool and a meta-tool. I
 
 #### Why Minimize Tokens?
 
-Why I think this seemingly over-simplistic goal is powerful:
+This seemingly over-simplistic goal is powerful:
 
 - Refactorability is the *only* code quality metric. If your code will literally never change again, it is 'dead' and can be discarded. What matters is how easy it is to change your code to fix bugs and meet new requirements.
 - Reducing code size is the easiest and often most effective way to improve refactorability.
-- My overriding programming goal is therefore intentionally simple: write less code.
 - Most good programming practices reduce code-size. The rest increase clarity.
-- I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts.
-- "Without sacrificing clarity" is subjective and is often a question of language-brain-fit. That's OK. Choose the language that fits your brain.
+- Simple rules are easier to follow for both novice and expert.
+
+My overriding programming goal is therefore intentionally simple: 
+
+> Write less code.
+
+I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts. It enables us to make objective choices and have objective conversations about code quality. The qualification 'without sacrificing clarity' *is* subjective, though. How much reduction is too much is question of language-brain-fit, and it'll be different for everyone. That's OK. Choose the language that fits your brain.
 
 #### Philosophy
 
 CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. [static typing](#static-typing) or const). I'd rather empower the developer to create their own runtime validators and tests.
-
-#### Syntax Errors Suggest Opportunities
-
-While using CoffeeScript for many years I've often found places where I thought my code was logically consistent with the language and yet the compiler reported a syntax error. This suggests to me an opportunity for a more expressive language. You can read about my CoffeeScript specific inspirations [here](https://github.com/shanebdavis/caffeine-script/wiki/Coming%20from%20CoffeeScript#should-be-legal-in-coffeescript). I've also found, while writing CaffeineScript, that my own language's syntax errors sometimes suggest even more opportunities for increased expressiveness.
 
 #### Common Themes
 
@@ -63,6 +63,10 @@ In practice, to meet my lofty goals, CaffeineScript's improvements fall into com
 - eliminate 99% of matching-token use: {}, (), [], "", /* */
 - minimize tokens overall
 - minimize Javscript's warts
+
+#### Syntax Errors Suggest Opportunities
+
+While using CoffeeScript for many years I've often found places where I thought my code was logically consistent with the language and yet the compiler reported a syntax error. This suggests to me an opportunity for a more expressive language. You can read about my CoffeeScript specific inspirations [here](https://github.com/shanebdavis/caffeine-script/wiki/Coming%20from%20CoffeeScript#should-be-legal-in-coffeescript). I've also found, while writing CaffeineScript, that my own language's syntax errors sometimes suggest even more opportunities for increased expressiveness.
 
 ## Static Typing
 
