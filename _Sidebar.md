@@ -6,7 +6,7 @@
 # Documentation
 * [[Array Literals]]
 * [[Blocks Instead of Brackets]]
-* [[Binary Line Starts]]
+* [[Binary Line-Starts]]
 * [[Classes]]
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
