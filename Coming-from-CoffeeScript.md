@@ -14,7 +14,7 @@ myFunction
   prop1: 123
   param2
 
-# instead you have to use this ugliness:
+# Instead you have to use what I consider a very ugly syntax:
 myFunction param1,
   prop1: 123
   param2
@@ -32,7 +32,8 @@ b =
   "one"
   "two"
 
-# instead you have to use this ugliness:
+# Instead you have to fall back on the ugliness of bracket-matching.
+# This breaks up the beautiful visual blocking otherwise present in CoffeeScript.
 b = [
   "one"
   "two"
@@ -41,46 +42,42 @@ b = [
 
 ### Why a Complete Rewrite?
 
-A little googling and I found both the above problems were marked "wontfix." Reading the discussions it was clear any attempt to fix these problems is problematic in the existing codebase. The more I got into coding CaffeineScript the more I realized I would have to break CoffeeScript significantly to create a consistent 
+A little searching and I found both the above problems were marked "wontfix." Reading the discussions it was clear any attempt to fix these problems is problematic in the existing codebase. The more I got into designing CaffeineScript the more I realized I would have to break CoffeeScript significantly to create the kind of language I wanted.
 
 ### Building a Better CoffeeScript
 
-There are three main things that inspired me to write CaffeineScript:
+Over time, using CoffeeScript, there were three main things that inspired me to write CaffeineScript:
 
-* [Better Blocks](#better-blocks) - Specifically block method invocation and block arrays.
+* [Better Blocks](#better-blocks)
 * [ES6 Support](#es6-support)
 * [Should Be Legal and Consistent](#should-be-legal-and-consistent) - I kept trying to code things that seemed logically consistent with the language that the CoffeeScript compiler rejects or generates surprising code. 
 
 ### ES6 Support
 
-The world is going to ES6, and for good reason. Unfortunately CoffeeScript has been left behind. There is no need for this! We can have awesome CoffeeScript syntax with all the new ES6 features.
+The world is going to ES6, and for good reason. Many of ES6's new features can directly from CoffeeScript. When I started, CoffeeScript was being left behind. Since then, CoffeeScript has had some minor updates and the CoffeeScript v2 project was started. However, the goals appear to be to change the language as little as possible while updating it to work with ES6. I think CoffeeScript needs a major overhaul, but if your only need is CoffeeScript + ES6, take a look at [CoffeeScriptV2](https://rawgit.com/jashkenas/coffeescript/2/docs/v2/index.html#top).
 
 CaffeineScript generates exclusively ES6 code. CaffeineScript output will not run without ES6 support. BUT, for backward compatibility with ES5, you can run the output through Babel. It turns out Babel does a better job generating ES5 compliant code than CoffeeScript does.
 
-ES6 Features coming to CaffeineScript
+ES6 Features in CaffeineScript vs CoffeeScriptV2
 
-* ES6 Classes fix CoffeeScript's static-member inheritance problems
-* ES6 Destructuring defaults and skip-values: `[a,, b = foo] = bar`
-* ES6 computed object literal keys: `[foo]: 123`
-* ES6 `let` allows for a much cleaner for-in-do pattern
+* ES6-style computed object literal keys: `[foo]: 123`
+* ES6, lets and comprehensions: loop variables are automatically scoped to the body of the loop all by eliminating the need for 'do'.
+* Bare `super` Still invokes the parent method with all arguments, like CoffeeScript v1.
 * language-level syntax for streamlined ES6 Promises
-* Generate cleaner ES6 code: Much of CoffeeScript is now native in JavaScript. CaffeineScript can generate much cleaner code since it targets ES6. Examples: string-interpolation, classes, default-arg-values, destructuring and more
-
-Update: I see they are building CoffeeScript 2. Also, they've started updating CoffeeScript 1.x again. ES6 compatibility is making its way into CS. That's great! People who aren't ready to do the more radical conversion to CafScript have another option.
 
 ### Better Blocks
 
-I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I consider them a *major* problem that most people overlook:
+I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I consider them a *major* problem in most languages:
 
 * Visual Clutter: They distract from the critical process of reading and understanding code.
 * Non-Trivial: They are non-trivial to fix when wrong, and they are wrong a lot. (So much of my life has been wasted fixing mis-matched brackets and parenthesis!)
-* Unfriendly to Refactoring: This is huge. I believe how fast you code is 99% proportional to how fast you can refactor code. Re-ordering code, or moving code in and out of sub-blocks are some of the most common refactoring tasks. Having to update matching-token-pairs can cause these trivial refactors to take 10-100x longer than they otherwise should.
+* Unfriendly to Refactoring: How fast you code is 99% proportional to how fast you can refactor code. Re-ordering code, or moving code in and out of sub-blocks are some of the most common refactoring tasks. Having to update matching-token-pairs can cause these trivial refactors to take 10-100x longer than they otherwise should.
 * In an indentation-based language these refactors *are* trivial. You can just change the order of lines or change their indentation level and rarely introduce bugs.
+* Not DRY! - We already indent our code. Indenting *and* bracketing is redundant.
 
-CoffeeScript goes a long way towards eliminating token-pair-matching, but it has glaring omissions like array literals, certain method invocations and comments.
+CoffeeScript goes a long way towards eliminating token-pair-matching, but it has glaring omissions like array literals, certain method invocations, comments and strings.
 
 #### New Indentation-Block Types
-NOTE: Existing github syntax-highlighting kinda mangles these examples, but it's better than nothing.
 ```coffeescript
 # block method invocation
 MyComponent
