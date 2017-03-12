@@ -9,9 +9,9 @@ CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems
 
 ## Destructuring with Brackets, JavaScript-Style
 
-CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with the following changes:
+CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference:
 
-* ...s come *after* not before: `[a, b...] = c` (CoffeeScript-style, and frankly, common English usage)
+> ...s come *after* not before: `[a, b...] = c` (CoffeeScript-style, and frankly, common English usage)
 
 ## Destructuring with `extract`, Caffeine-Script Style
 
