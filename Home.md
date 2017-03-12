@@ -21,20 +21,20 @@ Who cares! It's lean, agile and fun! And you can do cool things like this:
 
 #### Examples of Literals
 ```coffeescript
-2d:
-  1 2 3
-  4 5 6
-  7 8 9
-
 1d:
   1 2 3,
   4 5 6,
   7 8 9
 
+2d:
+  1 2 3
+  4 5 6
+  7 8 9
+
 # JavaScript: 
 # {
-#   "2d": [[1, 2, 3], [4, 5, 6], [7, 8, 9]],
-#   "1d": [1, 2, 3, 4, 5, 6, 7, 8, 9]
+#   "1d": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+#   "2d": [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 # };
 ```
 
