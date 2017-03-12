@@ -12,6 +12,7 @@
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
 * [[Control Structures]]
+* [[Destructuring]]
 * [[Existence Testing]]
 * [[Functions]]
 * [[Keywords]]
@@ -20,7 +21,7 @@
 * [[Regular Expressions]]
 * [[Scopes]]
 * [[Strings]]
-* [[Structuring and Destructuring]]
+* [[Structuring]]
 
 # Migration
 * [[Coming from CoffeeScript]]
