@@ -1,3 +1,6 @@
+# Highlights
+* [[Design]]
+
 # Documentation
 * [[Array Literals]]
 * [[Blocks and Binary-Line-Starts]]
