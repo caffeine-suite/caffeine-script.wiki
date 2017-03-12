@@ -5,7 +5,8 @@
 
 # Documentation
 * [[Array Literals]]
-* [[Blocks and Binary-Line-Starts]]
+* [[Blocks]]
+* [[Binary Operator Line Starts]]
 * [[Classes]]
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
