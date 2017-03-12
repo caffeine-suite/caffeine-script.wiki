@@ -13,19 +13,6 @@ With respect to JavaScript, CaffeineScript's priorities are:
 4. generate lean JavaScript
 5. generate human-readable JavaScript
 
-### Wiki TOC
-
-* Highlights
-  * [[Blocks Instead of Brackets]]
-  * [[Everything Returns a Value]]
-  * [[CommonJs]] 
-  * [[Array and Object Literals]]
-  * [[Extract]]
-  * [[Include]]
-  * [[Strings]]
-  * [[Binary Operator Line Starts]]
-
-
 ### Why CaffeineScript?
 
 It maximizes your productivity, blah, blah. But does it really? (yes) 
