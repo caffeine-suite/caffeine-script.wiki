@@ -62,8 +62,10 @@ ES6 Features in CaffeineScript vs CoffeeScriptV2
 
 * ES6-style computed object literal keys: `[foo]: 123`
 * ES6, lets and comprehensions: loop variables are automatically scoped to the body of the loop all by eliminating the need for 'do'.
-* Bare `super` Still invokes the parent method with all arguments, like CoffeeScript v1.
-* language-level syntax for streamlined ES6 Promises
+* super
+ * Bare `super` Still invokes the parent method with all arguments, like CoffeeScript v1.
+ * You can use 'super' anywhere inside a class definition, not just instance-methods. This can be useful for custom declarators.
+* language-level syntax for streamlined ES6 Promises (coming soon)
 
 ### Better Blocks
 
