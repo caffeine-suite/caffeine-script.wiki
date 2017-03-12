@@ -1,5 +1,6 @@
 # CaffeineScript
 * [[Home]]
+* [[Get Started]]
 * [[Programmer Productivity]]
 * [[Design]]
 * [[Highlights]]
