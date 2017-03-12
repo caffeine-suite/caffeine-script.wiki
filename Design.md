@@ -40,7 +40,7 @@ Why I think this seemingly over-simplistic goal is powerful:
 
 #### Philosophy
 
-CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. static typing or const). I'd rather empower the developer to create their own runtime validators and tests.
+CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. [static typing](#static-typing) or const). I'd rather empower the developer to create their own runtime validators and tests.
 
 #### Syntax Errors Suggest Opportunities
 
