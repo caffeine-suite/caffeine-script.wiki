@@ -49,3 +49,29 @@ I believe syntax matters. In my experience every line of code written gets edite
 ### Code is a Liability
 
 The product of code is an asset. It creates value in the world. However, the code itself is a liability. It requires maintenance, reading, understanding, and editing. All of these things *cost* programmer time. A good way to reduce the cost of code is to reduce its size, as long as you can do so without losing clarity. When in doubt, less code is better code.
+
+
+## Maximizing Programmer Productivity
+
+I'm making this language for me, much as Matz did with Ruby. If you agree with the philosophy behind the language, maybe it's for you too.
+
+All my projects are in CoffeeScript. I am maintaining almost 1700 coffee files. It's a great language, but I want more. I've been accumulating notes on how to make a better high-level language for Javascript since 2013. I now have over 200 notes. Most of them are coming to fruition in CaffeineScript.
+
+All these ideas service one primary goal: maximize my productivity. In order to do that, I've ruthlessly reduced syntax, all but eliminated the need for matching-tokens, eliminated the possibility of certain common bugs, trivialized some common refactors and obsessed over language consistency. The result, to my delight, is something beautiful.
+
+## Good Design and Programming Languages
+
+Good design in programming, just like in anything else, is important. Sadly, good design principles are rarely applied to programming tools. I'm on a mission to change that. All well-designed things have the following properties. I aim to design CaffeineScript and it's related tools with these in mind:
+
+* beautiful
+* pleasurable to use
+* discoverable
+* singularly focused on minimizing physical and mental effort
+  * less is more
+  * hide clutter
+  * streamline the most common work flows
+  * prioritize common work-flows over uncommon
+
+I look forward to the day when there are design awards for programing languages, editors, IDEs, compilers, debuggers, etc.
+
+More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
