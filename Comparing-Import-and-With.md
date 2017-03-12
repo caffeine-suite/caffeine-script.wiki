@@ -1,6 +1,6 @@
 #### JavaScript's `with`
 
-My concept of `import` is similar to JavaScript's built in `with`. I know `with` is maligned, but I think it can be rehabilitated with slightly different semantics:
+My concept of `import` is similar to JavaScript's built-in `with`. I know `with` is maligned, but I think it can be rehabilitated with slightly different semantics:
 
 * [Some arguments against `with`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/with)
 * CaffeineScript's `import` will be implemented as a load-time cost, not a runtime cost. Essentially, there should be little or no practical performance hit.
