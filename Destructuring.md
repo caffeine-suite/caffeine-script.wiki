@@ -29,6 +29,7 @@ Examples
 NOTE: CoffeeScript destructuring features which are not supported by JavaScript, `[a..., b] = c`, are *not supported*. (yet)
 
 ## Destructuring with `extract` - Caffeine-Script Style
+(COMING SOON)
 
 Enter 'extract' - an alternative destructuring assignment syntax. Features:
 
