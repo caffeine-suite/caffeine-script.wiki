@@ -9,9 +9,7 @@ CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems
 
 ## Destructuring with Brackets, JavaScript-Style
 
-CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference.
-
-* Ellipsis (...) come *after* not before (CoffeeScript-style, and frankly, common English usage)
+CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference. Ellipsis (...) come *after* not before (CoffeeScript-style, and frankly, common English usage)
 
 Example:
 
