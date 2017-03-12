@@ -1,4 +1,4 @@
-> Productivity is *everything*.
+> Productivity is *everything**.
 
 Writing hundreds of CoffeeScript files, I've noticed many little things that grind down my productivity. So, I wrote CaffeineScript. Here are some of the ways CaffeineScript makes me more productive:
 
