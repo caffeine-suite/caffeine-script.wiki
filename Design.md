@@ -1,8 +1,27 @@
-### Primary Design Goal: Minimize total effort over the entire lifecycle of a product
 
-Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponetial effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
+## Good Design and Programming Languages
 
-### Primary Design Stragies
+Good design in programming, just like in anything else, is important. Sadly, good design principles are rarely applied to programming tools. I'm on a mission to change that. All well-designed things have the following properties. I aim to design CaffeineScript and it's related tools with these in mind:
+
+* beautiful
+* pleasurable to use
+* discoverable
+* singularly focused on minimizing physical and mental effort
+  * less is more
+  * hide clutter
+  * streamline the most common work flows
+  * prioritize common work-flows over uncommon
+
+I look forward to the day when there are design awards for programing languages, editors, IDEs, compilers, debuggers, etc.
+
+More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
+
+
+## CaffeineScript's Primary Design Goal: Minimize total effort over the entire lifecycle of a product
+
+Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
+
+### Primary Design Strategies
 
 * fun & pleasurable to use
 * design for reading (we read 10-100x more code than we write)
@@ -12,16 +31,12 @@ Programming is the ultimate lever. Programming is both a tool and a meta-tool. I
 
 Why I think this seemingly over-simplistic goal is powerful:
 
-- Refactorability is the ONLY code quality metric
+- Refactorability is the *only* code quality metric. If your code will literally never change again, it is 'dead' and can be discarded. What matters is how easy it is to change your code to fix bugs and meet new requirements.
 - Reducing code size is the easiest and often most effective way to improve refactorability.
-- My overriding programming goal is intentionally simple: write less code.
+- My overriding programming goal is therefore intentionally simple: write less code.
 - Most good programming practices reduce code-size. The rest increase clarity.
 - I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts.
-- "Without sacrificing clarity" is subjective.
-
-#### How small or big should the language be?
-
-With CaffeineMC, I thankfully don't have to answer this question. Everyone can choose for themselves.
+- "Without sacrificing clarity" is subjective and is often a question of language-brain-fit. That's OK. Choose the language that fits your brain.
 
 #### Philosophy
 
@@ -59,25 +74,7 @@ All my projects are in CoffeeScript. I am maintaining almost 1700 coffee files. 
 
 All these ideas service one primary goal: maximize my productivity. In order to do that, I've ruthlessly reduced syntax, all but eliminated the need for matching-tokens, eliminated the possibility of certain common bugs, trivialized some common refactors and obsessed over language consistency. The result, to my delight, is something beautiful.
 
-## Good Design and Programming Languages
-
-Good design in programming, just like in anything else, is important. Sadly, good design principles are rarely applied to programming tools. I'm on a mission to change that. All well-designed things have the following properties. I aim to design CaffeineScript and it's related tools with these in mind:
-
-* beautiful
-* pleasurable to use
-* discoverable
-* singularly focused on minimizing physical and mental effort
-  * less is more
-  * hide clutter
-  * streamline the most common work flows
-  * prioritize common work-flows over uncommon
-
-I look forward to the day when there are design awards for programing languages, editors, IDEs, compilers, debuggers, etc.
-
-More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
-
-
-### Static Typing?
+### Static Typing
 
 It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. I do think there is a role for type declarations: documentation and performance.
 
