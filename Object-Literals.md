@@ -30,6 +30,11 @@ a = []
   {} bar: 2, bad: 4
   {} baz: 3, bud: 4
 
+a = [
+  {foo: 1, fod: 4}
+  {bar: 2, bad: 4}
+  {baz: 3, bud: 4}
+]
 ```
 
 Duplicate property names in Object-literals start a new object in the list: (COMING SOON)
