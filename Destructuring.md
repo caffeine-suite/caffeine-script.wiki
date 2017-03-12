@@ -1,4 +1,4 @@
-## Beyond Destructuring Assignment
+## Beyond Destructuring-Assignment
 
 CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
 
@@ -9,7 +9,7 @@ CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems
 * requires a lot of {} and [] matching
 * NOTE: The old style of destructuring will continue to be supported. It's the same as ES6, so it will be familiar with JavaScript programmers, and it has slightly different semantics.
 
-## Destructuring Assignment (with Brackets) - JavaScript-Style and CoffeeScript-Style
+## Destructuring-Assignment (with Brackets) - JavaScript-Style and CoffeeScript-Style
 
 CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference. Ellipsis (...) come *after* not before. This is CoffeeScript-style as well as common English usage.
 
