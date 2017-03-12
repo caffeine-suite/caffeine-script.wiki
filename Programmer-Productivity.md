@@ -1,6 +1,4 @@
-> Productivity is everything*.
-
-(*)Assuming your language is capable of meeting your projects requirements. 
+> Productivity is *everything*.
 
 Writing hundreds of CoffeeScript files, I've noticed many little things that grind down my productivity. So, I wrote CaffeineScript. Here are some of the ways CaffeineScript makes me more productive:
 
@@ -34,3 +32,7 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
 ### Static Typing?
 
 It may be how my brain works, but static typing has never prevented a bug for me. I just don't seem to make the kinds of bugs that static typing catches. Instead, I find I waste an inordinate amount of time fighting with overly restrictive typing systems. I do think there is a role for type declarations.
+
+### Footnotes
+
+(*) Assuming your language is capable of meeting your projects requirements: performance, compatibility, target platforms, etc...
