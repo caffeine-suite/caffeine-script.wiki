@@ -15,7 +15,7 @@
 * [[Object Literals]]
 * [[Regular Expressions]]
 * [[Scopes]]
-* [[String Literals]]
+* [[Strings]]
 
 ### Changes
 * [[JavaScript Semantic Changes]]
