@@ -8,6 +8,7 @@
 * [[Comments and Documenting Code]]
 * [[Comprehensions and Iterating]]
 * [[Control Structures]]
+* [[Destructuring and Structuring]]
 * [[Existence Testing]]
 * [[Functions]]
 * [[Modules and CommonJS]]
@@ -15,7 +16,6 @@
 * [[Regular Expressions]]
 * [[Scopes]]
 * [[String Literals]]
-* [[Structuring and Destructuring]]
 
 ### Changes
 * [[JavaScript Semantic Changes]]
