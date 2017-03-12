@@ -1,14 +1,12 @@
-## Automatic Library Extraction with Include
-
-The new keyword `include` automatically imports any unassigned variable references from the specified library-objects, and, failing that, from the global namespace:
+CaffeineScript has a different version of `import`. It automatically imports any unassigned variable references from the specified library-objects, and, failing that, from the global namespace:
 
 ### Example
 
-Include allows you to do this (*):
+`import` allows you to do this (*):
 
 ```coffeescript
 # CaffeineScript
-include
+import
   &ArtFoundation
   &ArtAtomic
   &ArtReact
@@ -46,14 +44,14 @@ Manual library extraction has several problems:
 
 * Busy work: It's verbose, and it's something the compiler can do for us.
 * Error prone: I constantly have to fix errors due to not including the right things.
-* Garbage: An included value that is not used causes no errors, but it has a runtime cost as well as cluttering up source files. I regularly find my own files have more than 50% garbage in their includes - and I'm not a lazy coder.
+* Garbage: An imported value that is not used causes no errors, but it has a runtime cost as well as cluttering up source files. I regularly find my own files have more than 50% garbage in their imports - and I'm not a lazy coder.
 
 ### Another, Simpler Example
 
 This example shows exactly equivalent code in CaffeineScript, CoffeeScript and Javascript.
 ```coffeescript
 # CaffeineScript
-include Foundation
+import Foundation
 merge b, c
 ```
 
@@ -76,5 +74,5 @@ merge(a, b);
 
 ### Vs Javascript 'with'
 
-Include looks a bit like the maligned Javascript 'with,' but there are significant differences:
-[[Comparing Include and With]]
+`import` looks a bit like the maligned Javascript 'with,' but there are significant differences:
+[[Comparing Import and With]]
