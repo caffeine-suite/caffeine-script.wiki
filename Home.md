@@ -52,7 +52,7 @@ Div
   'Click this link to learn about an awesome language: '
   A href: 'http://CafScript.com', 'CafScript'
 
-# JavaScript
+# JavaScript:
 # let {Div, A} = require('dom-builder');
 # module.exports = Div(
 #   'Click this link to learn about an awesome language: ',
