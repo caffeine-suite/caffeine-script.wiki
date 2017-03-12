@@ -6,7 +6,7 @@ a =
   {} baz: 3
 ```
 
-Object-literals with two or more object-literal-properties on one line are 'one-liners'.
+Implicit object-literals with two or more object-literal-properties on one line are 'one-liners':
 ```coffeescript
 # these are all equivalent
 a =
