@@ -6,7 +6,7 @@ Improvements in programming productivity have exponential effects. Programming i
 
 Writing hundreds of CoffeeScript files, I've noticed many little things that grind down my daily productivity. So, I wrote CaffeineScript. Here are some of the ways CaffeineScript makes me more productive:
 
-* indent-blocks instead of brackets
+* indent-[[blocks instead of brackets]]
   * indent-blocks reduce the need for escape chars
     * you can comment a comment-blocks without escapes
     * you can quote a quote-block without escapes
