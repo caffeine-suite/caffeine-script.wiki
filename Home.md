@@ -15,9 +15,6 @@ With respect to JavaScript, CaffeineScript's priorities are:
 
 ### Wiki TOC
 
-* About the Language
-  * [[CaffeineScript Design]]
-
 * Highlights
   * [[Blocks Instead of Brackets]]
   * [[Everything Returns a Value]]
@@ -28,12 +25,6 @@ With respect to JavaScript, CaffeineScript's priorities are:
   * [[Strings]]
   * [[Binary Operator Line Starts]]
 
-* [[Programmer Productivity]]
-  * [[Preventing Bugs]] before they happen
-
-* Comparing with CoffeeScript and JavaScript
-  * [[Coming from CoffeeScript]]
-  * [[Coming from JavaScript]]
 
 ### Why CaffeineScript?
 
