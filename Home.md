@@ -25,10 +25,8 @@ a:
   1 2 3
   4 5 6
   7 8 9
-```
-```javascript
-// JavaScript:
-{a: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]};
+
+# JavaScript: {a: [[1, 2, 3], [4, 5, 6], [7, 8, 9]]};
 ```
 
 and this...
@@ -37,13 +35,12 @@ and this...
 match:
   pattern: :blah   action: -> :boring
   pattern: :zoom   action: -> :fast
-```
-```javascript
-// JavaScript:
-{match: [
-  {pattern: 'blah', action: (function() {return 'boring';})}, 
-  {pattern: 'zoom', action: (function() {return 'fast';})}
-]};
+
+# JavaScript:
+# {match: [
+#   {pattern: 'blah', action: (function() {return 'boring';})}, 
+#   {pattern: 'zoom', action: (function() {return 'fast';})}
+# ]};
 ```
 
 or this...
@@ -54,13 +51,11 @@ import &DomBuilder
 Div
   'Click this link to learn about an awesome language: '
   A href: 'http://CafScript.com', 'CafScript'
-```
-```javascript
-// JavaScript
-let {Div, A} = require('dom-builder');
 
-module.exports = Div(
-  'Click this link to learn about an awesome language: ',
-  A({href: 'http://CafScript.com'}, 'CafScript')
-);
+# JavaScript
+# let {Div, A} = require('dom-builder');
+# module.exports = Div(
+#   'Click this link to learn about an awesome language: ',
+#   A({href: 'http://CafScript.com'}, 'CafScript')
+# );
 ```
