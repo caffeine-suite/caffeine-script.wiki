@@ -30,15 +30,15 @@ a:
 
 and this...
 ```coffeescript
-match:
-  pattern: :blah   action: -> :boring
-  pattern: :zoom   action: -> :fast
+users = 
+  id: 123  username: :shanebdavis  age: 41
+  id: 456  username: :george123    age: 23   
 
 # JavaScript:
-# {match: [
-#   {pattern: 'blah', action: (function() {return 'boring';})}, 
-#   {pattern: 'zoom', action: (function() {return 'fast';})}
-# ]};
+# let users = [
+#   {id: 123, username: "shanebdavis", age: 41}, 
+#   {id: 456, username: "george123",   age: 23}
+# ];
 ```
 
 or this...
