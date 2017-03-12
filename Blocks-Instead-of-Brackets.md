@@ -1,6 +1,6 @@
-Parenthesis indicate a failure of communication between the programmer and the compiler. They indicated the programmer had to override the default interpretation because it was wrong.
+This is one of CaffeineScript's two primary strategies for [[eliminating bracket-matching]].
 
-I've wasted too many months (years?!?) of my life searching for mismatched begin/end-blocks, brackets, quotes, etc. CoffeeScript's indention-based blocks help, but there are still lots of places matching delimiters are required. CaffeineScript all but eliminates the need for matching delimiters with consistent, universal application of block indention.
+### Parsing Blocks
 
 Incidentally, I had to invent my own parser to do this. Learn more: [BabelBridge](https://github.com/shanebdavis/babel-bridge-js).
 
