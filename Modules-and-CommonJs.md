@@ -3,6 +3,46 @@
 
 Requiring a lot of things? Having to edit your require statements a lot when you refactor? Smart-require reduces syntax and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. Also, if you reference a require more than once, it only requires it the first time and then access the local variable every other time.
 
+#### Example
+
+Requiring node-modules:
+```coffeescript
+&Path
+# Path = require 'path'
+
+&path
+&pAtH
+# The casing you choose to require with is:
+#  - normalized for searching but,
+#  - it is used exactly for your local variable name
+# path = require 'path'
+# pAtH = require 'path'
+
+&ArtFoundation/Types
+# Types = require 'art-foundation/Types'
+```
+
+Requiring local-modules:
+```coffeescript
+&Path
+# if there is a file or directory with the same normalized name in the same directory:
+# Path = require './path'
+
+# if there is a file/dir with the same normalized name up one directory:
+# Path = require '../path'
+
+# etc...
+# Path = require '../../path'
+
+# Even if there is a file with the same normalized in a parent directory
+# of this package, auto-require defaults to the node-module.
+# Path = require 'path'
+
+&Path/SubDir
+# NOTE: sub-DiR is equal to SubDir under normalization
+# SubDir = require './path/sub-DiR'
+```
+#### Algorithm
 * auto-requiring local modules
   * Compares with normalized names: `(name) -> require('art-standard-lib').upperCamelCase name`
   * Searches in the source-file's directory first for matching files or dirs
