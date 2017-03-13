@@ -13,6 +13,14 @@ With respect to JavaScript, CaffeineScript's priorities are:
 4. generate lean JavaScript
 5. generate human-readable JavaScript
 
+### Install
+
+```bash
+npm install caffeine-script
+```
+
+Where to go next: [[Get Started]]
+
 ### Why CaffeineScript?
 
 It maximizes your productivity, blah, blah. But does it really? (yes) 
