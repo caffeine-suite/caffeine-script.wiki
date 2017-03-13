@@ -35,6 +35,7 @@ Start with a : and every non-space, comma, newline or EOF character after it wil
 ```coffeescript
 :werd == "werd"
 :http://cafscript.com == "http://cafscript.com"
+:80% == "80%"
 ```
 
 #### Hash-Strings starting with Hash (#)
@@ -51,6 +52,8 @@ NOTE: Comments start with a #, too, but they must be followed with a non-identif
 #### Number-With-Units-Strings start with a number
 
 Any decimal number, including signs, decimal-points and exponents which is immediately followed by one or more identifier characters is converted as-is into a string. The only exception is octal, hex and binary literals have priority: 0o123, 0x123 and 0b101 respectively. These JavaScript-style literals are treated as number literals not strings.
+
+Motivation: With these you can express most CSS properties without quotes. The main exception is percentages, for which you'll need to use the word-string method shown above.
 
 ```coffeescript
 10pt == "10pt"
