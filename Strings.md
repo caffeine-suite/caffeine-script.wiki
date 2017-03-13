@@ -30,12 +30,19 @@ There are several forms of strings which do not require quotes:
 
 #### Word-Strings start with Colon (:)
 
-Start with a : and every non-space, comma, newline or EOF character after it will be part of the string. The initial ':' is omitted from the string.
+Start with a : and every non-space, comma, newline or EOF character after it will be part of the string. The initial ':' is omitted from the string. 
+
+These are inspired by Ruby's symbol syntax. Even with the new ES6 symbols it makes more sense for these to just resolve to strings. These are very powerful. They allow many common strings to be expressed without the need for matching quotes: urls, files with paths, dependency-versions
 
 ```coffeescript
-:werd == "werd"
+:word                 == "word"
+:80%                  == "80%"
+:^1.2.3               == "^1.2.3
+:www.foo.com          == "www.foo.com"
+:../bar/foo.jpg       == "../bar/foo.jpg"
 :http://cafscript.com == "http://cafscript.com"
-:80% == "80%"
+:'hi'                 == "'hi'"
+:"hi"                 == '"hi"'
 ```
 
 #### Hash-Strings starting with Hash (#)
@@ -43,8 +50,8 @@ Start with a : and every non-space, comma, newline or EOF character after it wil
 The # symbol followed by 1 or more legal identifier characters. The '#' character is included in the string. Though this clearly allows #hashtags, the primary motivation is to express hex-colors: #fff, #ab45ef, #0007. 
 
 ```coffeescript
-#hashTAG == "#hashTAG"
-#ff0 == "#ff0"
+"#hashTAG" == #hashTAG
+"#ff0"     == #ff0
 ```
 
 NOTE: Comments start with a #, too, but they must be followed with a non-identifier character or EOF. Generally they will be followed by a -, another #, a space or be the last character on the line.
@@ -56,7 +63,7 @@ Any decimal number, including signs, decimal-points and exponents which is immed
 Motivation: With these you can express most CSS properties without quotes. The main exception is percentages, for which you'll need to use the word-string method shown above.
 
 ```coffeescript
-10pt == "10pt"
+10pt       == "10pt"
 0.8percent == "0.8percent"
-10times10 == "10times10"
+10times10  == "10times10"
 ```
