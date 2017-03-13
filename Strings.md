@@ -32,10 +32,11 @@ There are several forms of strings which do not require quotes:
 
 Start with a : and every non-space, comma, newline or EOF character after it will be part of the string. The initial ':' is omitted from the string. 
 
-These are inspired by Ruby's symbol syntax. Even with the new ES6 symbols it makes more sense for these to just resolve to strings. These are very powerful. They allow many common strings to be expressed without the need for matching quotes: urls, files with paths, dependency-versions
+These are inspired by Ruby's symbol syntax. Even with the new ES6 symbols it makes more sense for these to just resolve to strings. These are very powerful. They allow many common strings to be expressed without the need for matching quotes: urls, files with paths, dependency-versions, npm package-names and much more.
 
 ```coffeescript
 :word                 == "word"
+:caffeine-script      == "caffeine-script"
 :80%                  == "80%"
 :^1.2.3               == "^1.2.3
 :www.foo.com          == "www.foo.com"
