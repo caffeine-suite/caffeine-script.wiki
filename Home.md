@@ -71,9 +71,9 @@ users =
 import &DomBuilder
 
 Div
-  'Click this link to learn about an awesome language: '
-  A 
-    href: 'http://CafScript.com'
+  "" Click this link to learn about an awesome language:
+  A
+    href: "" http://CafScript.com
     style: fontSize: 24px
     'CafScript'
 
