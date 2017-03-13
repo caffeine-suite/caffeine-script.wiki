@@ -75,7 +75,7 @@ Div
   A
     href: "" http://CafScript.com
     style: fontSize: 24px
-    'CafScript'
+    :CafScript
 
 # JavaScript:
 # let {Div, A} = require('dom-builder');
