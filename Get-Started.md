@@ -32,4 +32,4 @@ module.exports = {
 
 ### Syntax Highlighting
 
-* **github** The closest option is CoffeeScript. It's OK, but it misses a lot. Github does not allow 3rd party syntax highlighting. We need your help!
+* **github** The closest option is CoffeeScript. It's OK, but it misses a lot. Github does not allow 3rd party syntax highlighting. We need your help! Please contribute to the [conversation](https://github.com/github/linguist/issues/2598#issuecomment-276030036).
