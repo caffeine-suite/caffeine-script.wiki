@@ -28,11 +28,32 @@ d = "This is\nmy multiline\nstring with newlines.";
 
 There are several forms of strings which do not require quotes:
 
-#### Staring with Colon (:)
+#### Word-Strings start with Colon (:)
 
-Start with a : and every non-space, comma, newline or EOF character after it will be part of the string:
+Start with a : and every non-space, comma, newline or EOF character after it will be part of the string. The initial ':' is omitted from the string.
 
 ```coffeescript
 :werd == "werd"
 :http://cafscript.com == "http://cafscript.com"
+```
+
+#### Hash-Strings starting with Hash (#)
+
+The # symbol followed by 1 or more legal identifier characters. The '#' character is included in the string. Though this clearly allows #hashtags, the primary motivation is to express hex-colors: #fff, #ab45ef, #0007. 
+
+```coffeescript
+#hashTAG == "#hashTAG"
+#ff0 == "#ff0"
+```
+
+NOTE: Comments start with a #, too, but they must be followed with a non-identifier character or EOF. Generally they will be followed by a -, another #, a space or be the last character on the line.
+
+#### Number-With-Units-Strings start with a number
+
+Any decimal number, including signs, decimal-points and exponents which is immediately followed by one or more identifier characters is converted as-is into a string. The only exception is octal, hex and binary literals have priority: 0o123, 0x123 and 0b101 respectively. These JavaScript-style literals are treated as number literals not strings.
+
+```coffeescript
+10pt == "10pt"
+0.8percent == "0.8percent"
+10times10 == "10times10"
 ```
