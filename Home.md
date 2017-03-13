@@ -80,9 +80,11 @@ import &DomBuilder
 
 Div
   "" Click this link to learn about an awesome language:
+
   A
-    href: "" http://CafScript.com
+    href:  :http://CafScript.com
     style: fontSize: 24px
+
     :CafScript
 
 # JavaScript:
