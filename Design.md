@@ -24,6 +24,24 @@ I believe syntax matters. In my experience every line of code written gets edite
 
 The product of code is an asset. It creates value in the world. However, the code itself is a liability. It requires maintenance, reading, understanding, and editing. All of these things *cost* programmer time. A good way to reduce the cost of code is to reduce its size, as long as you can do so without losing clarity. When in doubt, less code is better code.
 
+#### Cost of Syntax
+
+How I assess the cost of syntax:
+
+KISS: most of the time, I just count all tokens the same, but what is a "token"? It is something that is conceptually an atomic, semantic unit of code. Here are my guidelines:
+
+  * any operator, identifier, keyword is a token
+  * white space is not a token, even though it has semantic meaning
+  * Exceptions. These are all counted as 1 token:
+    * empty brackets-pairs are one token each: (), {}, []
+    * property names, essentially an indentifier followed by a colon, are one token: "foo: 123" is 2 tokens
+
+But, when designing a language, there are some tokens which are harder to refactor than others. As such, I try harder to eliminate them:
+
+* Non-empty matching brackets: [ 1, 2, 3 ] is technically 6 tokens, but I think the brackets cost *at least* double in terms of mental effort to read and edit. So that sequence is at least an 8 mental-token-cost.
+* Repeated identifiers can trip you up when refactoring and can violate DRY. Ex: {a, b} = c; d = {a, b} - create a new object out of the a and b fields of c. This one is a bit tricky since most indentifiers are used at least twice otherwise you wouldn't need them. I count both uses twice IF the second use really is redundant like the example above. 
+* Temp variables are an especially costly from of the repeated-identifiers. They have additional costs of coming up with their name, and, since temp names are usually aweful, they take extra effort to comprehend while reading.
+
 ## CaffeineScript's Design
 
 Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
