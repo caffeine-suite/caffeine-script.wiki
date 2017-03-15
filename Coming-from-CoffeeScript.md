@@ -63,8 +63,8 @@ CaffeineScript improvements over CoffeeScript:
 * Eliminating more JavaScript rough-edges (WIP)
   * truth: everything but null, undefined and false is true (Ruby-style-truth)
   * string-interpolation (Ruby-style)
-    * null/undefined > ''
-    * [1,2,3] > '123'
+    * null/undefined >> ""
+    * [1,2,3] >> '123'
   * comparison operators: 
     * null >= 0 should be false
 * operator overloading??? (theoretical)
