@@ -97,6 +97,8 @@ There are some tokens which are harder to refactor than others. As such, when de
 
 ## Static Typing
 
+Static typing is all the rage right now in JavaScript land, so I feel it's worth clarifying my position. 
+
 #### For Finding Bugs
 
 It may be how my brain works, but static typing has never prevented a bug for me. Or, more concretely, since I've switched from C++ to first Ruby and the. JAvaScript/CoffeeScript, I've never had a bug in a dynastic language that static typing would have caught. 'Never' may be slightly too strong, but I pay close attention to the patterns of my bugs, and I would have noted if a bug would have been caught by static typing. I just don't seem to make the kinds of bugs that static typing catches. 
