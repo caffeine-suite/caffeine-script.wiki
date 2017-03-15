@@ -40,7 +40,7 @@ But, when designing a language, there are some tokens which are harder to refact
 
 * Non-empty matching brackets: [ 1, 2, 3 ] is technically 7 tokens, but I think the brackets cost *at least* double in terms of mental effort to read and edit. So that sequence is at least an 9 mental-token-cost. I think they cost more than double if they are on separate lines - something CaffeineScript fully eliminates.
 * Repeated identifiers can trip you up when refactoring and can violate DRY. Ex: {a, b} = c; d = {a, b} - create a new object out of the a and b fields of c. This one is a bit tricky since most indentifiers are used at least twice otherwise you wouldn't need them. I count both uses twice IF the second use really is redundant like the example above. A good test if the code is redundant is can you describe the code in plain English without using the indentifier name twice?
-* Temp variables are an especially costly from of repeated-identifiers. They have additional costs of coming up with their name, and, since temp names are usually aweful, they take extra effort to comprehend while reading.
+* Temp variables are an especially costly from of repeated-identifiers. They have additional costs of coming up with their name, and, since temp names are often opaque ("temp"), they take extra effort to comprehend while reading.
 
 ## CaffeineScript's Design
 
