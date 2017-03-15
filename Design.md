@@ -105,4 +105,4 @@ I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/w
 
 #### Type Declarations for Documentation and Performance
 
-I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can provide dramatic performance improvements. In particular, the ability to inline types has huge, untapped potential for JavaScript. I have thoughts on how to evolve CaffeineScript to take advantage of these down the road.
+I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can provide dramatic performance improvements, too. In particular, the ability to inline types has huge, untapped potential for JavaScript. I have thoughts on how to evolve CaffeineScript to take advantage of these down the road.
