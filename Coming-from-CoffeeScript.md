@@ -54,10 +54,8 @@ CaffeineScript improvements over CoffeeScript:
 * [ES6 Support](#es6-support)
 * [Should Be Legal and Consistent](#should-be-legal-and-consistent)
 * Better Literals
-  * implicit arrays
-  * unquoted strings
-  * block-strings
-  * explicit block-arrays
+  * implicit, implicit-block and explicit-block [[array literals]]
+  * block and unquoted [[strings]]
 * Using a Runtime
   * reduces code-generation, increases flexibility
 * Eliminating more JavaScript rough-edges (WIP)
@@ -72,6 +70,7 @@ CaffeineScript improvements over CoffeeScript:
 * Streamlined CommonJS (NPM) module support
 * automatic this-binding
 * comprehension-block-scoping
+* improved object and array [[structuring]] and [[destructuring]]
 
 ### ES6 Support
 
