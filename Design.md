@@ -24,6 +24,21 @@ I believe syntax matters. In my experience every line of code written gets edite
 
 The product of code is an asset. It creates value in the world. However, the code itself is a liability. It requires maintenance, reading, understanding, and editing. All of these things *cost* programmer time. A good way to reduce the cost of code is to reduce its size, as long as you can do so without losing clarity. When in doubt, less code is better code.
 
+#### Minimize Tokens
+
+This seemingly over-simplistic goal is actually quite powerful:
+
+- Refactorability is the *only* code quality metric. If your code will literally never change again, it is 'dead' and can be discarded. What matters is how easy it is to change your code to fix bugs and meet new requirements.
+- Reducing code size is the easiest and often most effective way to improve refactorability.
+- Most good programming practices reduce code-size. The rest increase clarity.
+- Simple rules are easier to follow for both novice and expert.
+
+My overriding programming goal is therefore intentionally simple: 
+
+> Write less code.
+
+I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts. It enables us to make objective choices and have objective conversations about code quality. The qualification 'without sacrificing clarity' *is* subjective, though. How much reduction is too much is question of language-brain-fit, and it'll be different for everyone. That's OK. Choose the language that fits your brain.
+
 #### Cost of Syntax
 
 How I assess the cost of syntax:
@@ -53,21 +68,6 @@ Programming is the ultimate lever. Programming is both a tool and a meta-tool. I
 * fun & pleasurable to use
 * design for reading (we read 10-100x more code than we write)
 * minimize tokens without sacrificing clarity
-
-#### Why Minimize Tokens?
-
-This seemingly over-simplistic goal is powerful:
-
-- Refactorability is the *only* code quality metric. If your code will literally never change again, it is 'dead' and can be discarded. What matters is how easy it is to change your code to fix bugs and meet new requirements.
-- Reducing code size is the easiest and often most effective way to improve refactorability.
-- Most good programming practices reduce code-size. The rest increase clarity.
-- Simple rules are easier to follow for both novice and expert.
-
-My overriding programming goal is therefore intentionally simple: 
-
-> Write less code.
-
-I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts. It enables us to make objective choices and have objective conversations about code quality. The qualification 'without sacrificing clarity' *is* subjective, though. How much reduction is too much is question of language-brain-fit, and it'll be different for everyone. That's OK. Choose the language that fits your brain.
 
 #### Philosophy
 
