@@ -46,7 +46,7 @@ But, when designing a language, there are some tokens which are harder to refact
 
 Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
 
-> CaffeineScript meta-goal is to minimize the total effort over the entire lifetime of the product for everyone working on it.
+> CaffeineScript meta-goal, the goal all other goals serve, is to minimize the total effort over the entire lifetime of the product for everyone working on it.
 
 #### Primary Design Strategies
 
