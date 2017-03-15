@@ -16,6 +16,36 @@ I look forward to the day when there are design awards for programing languages,
 
 More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
 
+## CaffeineScript's Design
+
+Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
+
+> CaffeineScript meta-goal, the goal all other goals serve, is to minimize the total effort over the entire lifetime of the product for everyone working on it.
+
+#### Primary Design Strategies
+
+* fun & pleasurable to use
+* design for reading (we read 10-100x more code than we write)
+* minimize tokens without sacrificing clarity
+
+#### Philosophy
+
+CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. [static typing](#static-typing) or const). I'd rather empower the developer to create their own runtime validators and tests.
+
+#### Common Themes
+
+In practice, to meet my lofty goals, CaffeineScript's improvements fall into common themes:
+
+- streamline NPM & CommonJs support
+- maximize use of indention blocks
+- eliminate 99% of matching-token use: {}, (), [], "", /* */
+- minimize tokens overall
+- minimize Javscript's warts
+
+#### Syntax Errors Suggest Opportunities
+
+While using CoffeeScript for many years I've often found places where I thought my code was logically consistent with the language and yet the compiler reported a syntax error. This suggests to me an opportunity for a more expressive language. You can read about my CoffeeScript specific inspirations [here](https://github.com/shanebdavis/caffeine-script/wiki/Coming%20from%20CoffeeScript#should-be-legal-in-coffeescript). I've also found, while writing CaffeineScript, that my own language's syntax errors sometimes suggest even more opportunities for increased expressiveness.
+
 ## Syntax Matters
 
 I believe syntax matters. In my experience every line of code written gets edited at least 10 times and read at least 100 over the product's lifetime. Therefor, every token costs 10x - 100x more programmer-time overall compared to the initial cost of adding it.
@@ -56,36 +86,6 @@ But, when designing a language, there are some tokens which are harder to refact
 * Non-empty matching brackets: [ 1, 2, 3 ] is technically 7 tokens, but I think the brackets cost *at least* double in terms of mental effort to read and edit. So that sequence is at least an 9 mental-token-cost. I think they cost more than double if they are on separate lines - something CaffeineScript fully eliminates.
 * Repeated identifiers can trip you up when refactoring and can violate DRY. Ex: {a, b} = c; d = {a, b} - create a new object out of the a and b fields of c. This one is a bit tricky since most indentifiers are used at least twice otherwise you wouldn't need them. I count both uses twice IF the second use really is redundant like the example above. A good test if the code is redundant is can you describe the code in plain English without using the indentifier name twice?
 * Temp variables are an especially costly from of repeated-identifiers. They have additional costs of coming up with their name, and, since temp names are often opaque ("temp"), they take extra effort to comprehend while reading.
-
-## CaffeineScript's Design
-
-Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
-
-> CaffeineScript meta-goal, the goal all other goals serve, is to minimize the total effort over the entire lifetime of the product for everyone working on it.
-
-#### Primary Design Strategies
-
-* fun & pleasurable to use
-* design for reading (we read 10-100x more code than we write)
-* minimize tokens without sacrificing clarity
-
-#### Philosophy
-
-CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features who's sole purpose is to create restrictions (e.g. [static typing](#static-typing) or const). I'd rather empower the developer to create their own runtime validators and tests.
-
-#### Common Themes
-
-In practice, to meet my lofty goals, CaffeineScript's improvements fall into common themes:
-
-- streamline NPM & CommonJs support
-- maximize use of indention blocks
-- eliminate 99% of matching-token use: {}, (), [], "", /* */
-- minimize tokens overall
-- minimize Javscript's warts
-
-#### Syntax Errors Suggest Opportunities
-
-While using CoffeeScript for many years I've often found places where I thought my code was logically consistent with the language and yet the compiler reported a syntax error. This suggests to me an opportunity for a more expressive language. You can read about my CoffeeScript specific inspirations [here](https://github.com/shanebdavis/caffeine-script/wiki/Coming%20from%20CoffeeScript#should-be-legal-in-coffeescript). I've also found, while writing CaffeineScript, that my own language's syntax errors sometimes suggest even more opportunities for increased expressiveness.
 
 ## Static Typing
 
