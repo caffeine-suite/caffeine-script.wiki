@@ -75,7 +75,11 @@ Here's how I assess the cost of code:
 
 ##### KISS
 
-Most of the time, I just count all tokens the same, but what is a "token"? It is something that is conceptually an atomic, semantic unit of code. Here are my guidelines:
+Most of the time, I just count all tokens the same, but what is a "token"? 
+
+> A token is an atomic, semantic unit of code. 
+
+Here are my guidelines:
 
   * any operator, identifier, keyword is a token
   * white space is not a token, even though it has semantic meaning
