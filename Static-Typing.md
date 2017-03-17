@@ -1,6 +1,6 @@
 Static typing is all the rage right now in JavaScript land with TypeScript and others, so I feel it's worth clarifying my position: I'm against it :).
 
-#### Static Typing Doesn't Prevent Bugs
+### Static Typing Doesn't Prevent Bugs
 
 It may be how my brain works, but static typing has never prevented a bug for me. Or, more concretely, since I've switched from C++ to first Ruby and then JavaScript/CoffeeScript, I've never had a bug in a dynastic language that static typing would have caught. 'Never' may be slightly too strong, but I pay close attention to the patterns of my bugs, and I would have noted if a bug would have been caught by static typing. I just don't seem to make the kinds of bugs that static typing catches. Is it me, or are the claims of static-typing for bug prevention overblown? I don't know.
 
@@ -10,14 +10,14 @@ One of the biggest problems with static typing is it is *always* insufficient. T
 
 Of course, this is my opinion. Everyone should choose the language and tools that work best for them. I strongly **do not believe in one-size-fits-all**. It's about brain-tool-fit. To all the static-typing fans, cheers! This language probably isn't for you.
 
-#### Static Typing Makes Testing Harder
+### Static Typing Makes Testing Harder
 
 I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/wiki/Test-driven_development). Even in static-land, you need to write tests. Even if static-typing does capture bugs like some claim, its a tiny faction of the kinds of things you need to test for. If you have a good process, your tests will catch your bugs and communicate your intentions way better than static-typing can. Static typing languages are also notoriously hard to write test-suites for. All together, for me, it's a strike-out for statically-typed languages. 
 
-###### My Testing Style, FYI
+##### My Testing Style, FYI
 
 Personally, I write tests and code in alternating order, not necessarily tests-first. What's important is that the testing framework keeps pace with your code and has high, but not necessarily 100% coverage. Getting those last few percent coverage can be very time-costly and it doesn't actually guarantee you've tested everything. 100% coverage often isn't cost-effective. 
 
-#### Type Declarations for Documentation and Performance
+### Type Declarations for Documentation and Performance
 
-I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can provide dramatic performance improvements, too. In particular, the ability to inline types has huge, untapped potential for JavaScript. I have thoughts on how to evolve CaffeineScript to take advantage of these down the road.
+I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can provide dramatic performance improvements, too. I have thoughts on how to evolve CaffeineScript to take advantage of these down the road.
