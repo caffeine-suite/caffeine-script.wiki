@@ -51,22 +51,55 @@ It's hard to underestimate the impact of a language built on functions when much
 
 JavaScript should be considered a machine-langauge. It is more machine-friendly than human-friendly. And that's great! Like the JVM, it's a runtime that is available on all platforms. Even better than JVM byte-codes, Javascript is vaguely human-readable. As such, it's easy to inspect the generated code and see what's going on under the CaffeineScript hood.
 
-#### WARTS
+### JavaScript's Rough Edges
 
-- equality (== vs ===) (Caf == and != are compiled to === and !==)
-- truth (only false, null and undefined should be falseish) (TODO - not in Caf yet)
-- undefined vs null (undefined is an unfortunate concept; I'd like to reduce the usage of undefined, but since I don't know how to solve problems such as "null >= is true in javascript", CaffeineScript will return undefined in all the places CoffeeScript does)
-- "#{[1,2,3]}" should be "123" (TODO - Caf can fix this for interpolation without breaking other code)
-- "#{null}" should be "" (TODO - fix for interpolation; for "#{undefined}", it should either be "" or it could be undefined if we manage to eliminate undefined from everywhere except for where a variable or prop is literally undefined).
-- Certain keywords are statements only - they can't be used in an expression. Ex: foo ? throw new Error : 123. There is absolutely no need for these limitations.
+Does programming JavaScript feel like living a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4)? CaffeineScript follows CoffeeScript's lead and takes it one step further: almost all of JavaScript's nasty little surprises, mostly due to coercion, are prevented with CaffeineScript.
 
-#### ES6 Specific Problems
+Oreilly.com's JavaScript Book:
+  * [Awful-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/awful-parts.html)
+  * [Bad-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/bad-parts.html)
 
-Many of these cannot be solved by CaffeineScript.
+In CaffeineScript:
+- '==' means JavaScript's '===' (and '!=' is '!==')
+- Truth is Ruby-style: only false, null and undefined are falsy (COMING SOON)
+- interpolation converts arrays, null and undefined to useful strings:
+  - "#{[1,2,3]}" == "123"
+  - "#{undefined}" == ""
+  - "#{null}" == ""
+- Throw errors from within expressions.
+  - Certain keywords are statements only - they can't be used in an expression. Ex: foo ? throw new Error : 123. There is absolutely no need for these limitations.
+- No crazy semicolon problems due to semicolon-insertion
+- Automatic block-scoping
+  - No implied globals
+  - Loops, comprehensions as well as functions define scopes.
+  - Variables are automatically declared with "let" in the most-specific scope in which they are assigned.
+- All reserved words can be used as property names just like any other word: (COMING SOON)
+  - foo.case == foo['case']
+- Sane replacement for typeof (COMING SOON)
+- All switch-cases are all automatically terminated with 'break'.
+- No function hoisting; all functions are defined in expression-form, not statement-form.
 
-- () => {} functions don't have 'arguments' but functions(){} do - inconsistent
-- class limitations don't allow statements or defining value properties
-- You can't declare a class with the same name twice.
-- Class functions cannot be invoked. They are different, and yet the only way to detect that programmatically is to use toString() and look for /^class/.
+### Unaddressed JavaScript Problems
+
+#### Potentially Addressable
+
+- undefined vs null 
+ - Undefined is an unfortunate concept. The semantic difference between undefined and null is negligible. Having two values for non-values is confusing and causes subtle bugs.
+ - I'd like to reduce the usage of undefined, but unless we have operator-overloading, using 'null' everywhere may cause as many new bugs as we fix. For example: "null >= 0" is, incorrectly, true in javascript, but "undefined >= 0" is, correctly, false.  Until we can efficiently overload the meaning of >=, CaffeineScript will return undefined in all the places CoffeeScript does.
+- Efficient operator overloading may be possible. If so, we can fix all the surprising, overloaded arithmetic operators and comparison operators:
+  - "2" + 1 == 2 + "1" == "21"
+  - "2" > 1 == true
+  - null >= 0 == true
+
+#### ES6-Specific
+
+Solvable with CaffeineScript:
+- () => {} functions don't have 'arguments' but functions(){} do. I object to this introduction of inconsistencies, but I'm OK with deprecating arguments now that we have ... notation. (COMING SOON: 'arguments' should be illegal)
+- class limitations don't allow statements or defining value properties. CaffeineScript solves this by moving all the class definition except the constructor out of the JavaScript class-definition-block.
+
+Probably not solvable with CaffeineScript:
+- You can't declare a class with the same name twice. I realize this was probably intentional to prevent bugs, but this is inconsistent with other parts of the language, such as function-expression-syntax. Overall, it's probably not a big deal, but I value simplicity and consistency over hacky anti-bug features.
+- Class functions cannot be invoked, but they are still typeof "function". WTF. Really. If they were changing the semantics anyway, either just make them typeof "class" OR, make invoking the class-function trigger a different method than constructor, the problem they were presumably trying to solve. It would be awesome if we could provide a custom method for invoking: MyClass(). This would be an excellent way to implement the factory-pattern popular in frameworks like React.
+- There is no way to detect if an object is a class other than the ridiculously inefficient: toString().match /^class/. 
 - Iterators return a new object for each iteration. My experience is Javascript's most difficult performance challenges is creating too many objects and overloading the GC. Maybe optimizes magically avoid the object creation, but in my experience they don't tend to do a very good job of that. If not, iterators in JavaScript are useless whenever performance matters.
 - [a, b...] = c is OK, but [a..., b] = c is not
