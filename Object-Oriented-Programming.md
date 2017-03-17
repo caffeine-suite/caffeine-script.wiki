@@ -1,4 +1,4 @@
 ### JavaScript Enhancements
 * Powerful [[Class Definition]]
 * [[Automatic This-Binding]]
-* [[Class Post Create]]
+* [[Class Post-Create]]
