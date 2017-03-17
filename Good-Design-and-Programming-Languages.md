@@ -1,4 +1,4 @@
-Design matters.
+### Design Matters
 
 So why is design-thinking rarely applied to programming languages and tools? Apple has finally convinced the world that end-user apps and devices need to be obsessively designed. It matters. A lot. But, the tools we use to write those apps are anything but well designed, even Apple's.
 
