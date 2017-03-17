@@ -1,4 +1,4 @@
-# Productivity is *Everything*...
+# Productivity is *Everything*
 
 Improvements in programming productivity have exponential effects. Programming is the ultimate meta-tool. It is a tool that lets you build tools. Even if you aren't writing compilers or frameworks, you are effectively always building some sort of reusable code - i.e. a tool - that lets you achieve your goals. The faster you can program tools the faster you can program tools. 
 
