@@ -1,6 +1,6 @@
 ### Design Matters
 
-So why is design-thinking rarely applied to programming languages and tools? Apple has finally convinced the world that end-user apps and devices need to be obsessively designed. It matters. A lot. But, the tools we use to write those apps are anything but well designed, even Apple's.
+Design matters, so why is design-thinking rarely applied to programming languages and tools? Apple has finally convinced the world that end-user apps and devices need to be obsessively designed. It matters. A lot. But, the tools we use to write those apps are anything but well designed, even Apple's.
 
 Design thinking is ultimately about productivity. It's about designing the tool to get the job done in the most efficient way possible over all possible metrics. That includes mental effort and physical effort, but it also includes emotional effort and other esthetics.
 
