@@ -1,4 +1,6 @@
-See [[Good Design and Programming Languages]]
+Related: 
+* [[Good Design and Programming Languages]]
+* [[Static Typing]]
 
 ## CaffeineScript's Design
 
@@ -85,27 +87,3 @@ There are some tokens which are harder to refactor than others. As such, when de
 * Non-empty matching brackets: [ 1, 2, 3 ] is technically 7 tokens, but I think the brackets cost *at least* double in terms of mental effort to read and edit. So that sequence is at least an 9 mental-token-cost. I think they cost more than double if they are on separate lines - something CaffeineScript fully eliminates.
 * Repeated identifiers can trip you up when refactoring and can violate DRY. Ex: {a, b} = c; d = {a, b} - create a new object out of the a and b fields of c. This one is a bit tricky since most indentifiers are used at least twice otherwise you wouldn't need them. I count both uses twice IF the second use really is redundant like the example above. A good test if the code is redundant is can you describe the code in plain English without using the indentifier name twice?
 * Temp variables are an especially costly from of repeated-identifiers. They have additional costs of coming up with their name, and, since temp names are often opaque ("temp"), they take extra effort to comprehend while reading.
-
-## Static Typing
-
-Static typing is all the rage right now in JavaScript land, so I feel it's worth clarifying my position. 
-
-#### For Finding Bugs
-
-It may be how my brain works, but static typing has never prevented a bug for me. Or, more concretely, since I've switched from C++ to first Ruby and then JavaScript/CoffeeScript, I've never had a bug in a dynastic language that static typing would have caught. 'Never' may be slightly too strong, but I pay close attention to the patterns of my bugs, and I would have noted if a bug would have been caught by static typing. I just don't seem to make the kinds of bugs that static typing catches. Is it me, or are the claims of static-typing for bug prevention overblown? I don't know.
-
-For me, what I do find is when I'm using statically typed languages (C++, Java and Objective-C), I waste an inordinate amount of time fighting with their overly restrictive type systems. 
-
-One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept I want to represent that the language cannot capture. Instead, I start to shoehorn my solutions to fit the language. Over time it corrodes my thinking and prevents me from seeing superior solutions to problems. Runtime checking, on the other hand, is turing-complete-flexible, and it can easily be made performant by disabling most checking in production.
-
-Of course, this is my opinion. Everyone should choose the language and tools that work best for them. I strongly **do not believe in one-size-fits-all**. It's about brain-tool-fit. To all the static-typing fans, cheers! This language probably isn't for you.
-
-#### Static Typing vs Testing
-
-I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/wiki/Test-driven_development). Even in static-land, you need to write tests. If you have a good process, your tests will catch your bugs and communicate your intentions way better than static-typing can. 
-
-Personally, I write tests and code in alternating order, not necessarily tests-first. What's important is that the testing framework keeps pace with your code and has high, but not necessarily 100% coverage. Getting those last few percent coverage can be very time-costly and it doesn't actually guarantee you've tested everything. 100% coverage often isn't cost-effective. 
-
-#### Type Declarations for Documentation and Performance
-
-I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can provide dramatic performance improvements, too. In particular, the ability to inline types has huge, untapped potential for JavaScript. I have thoughts on how to evolve CaffeineScript to take advantage of these down the road.
