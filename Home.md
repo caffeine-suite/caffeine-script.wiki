@@ -37,9 +37,9 @@ CaffeineScript, or Caf for short, is built on JavaScript. While JavaScript is a 
 ### Key Benefits
 
 * Designed to take maximum advantage of the best parts of JavaScript:
-  * dynamic typing
-  * functional programming
-  * object oriented programming
+  * [[Dynamic Typing]]
+  * [[Functional Programming]]
+  * [[Object Oriented Programming]]
 * Beautiful, visual, expressive, minimal syntax
   * 70-80% JavaScript syntax reduction
   * 10-20% CoffeeScript syntax reduction
