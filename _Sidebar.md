@@ -9,12 +9,17 @@
 * [[Dynamic Typing]]
 * [[Functional Programming]]
 * [[Object Oriented Programming]]
+* [[Declarative Programming]]
 
-# Documentation
-* [[Array Literals]]
-* [[Auto Import]]
+# Concepts
 * [[Blocks Instead of Brackets]]
 * [[Binary Line-Starts]]
+* [[Everything Returns a Value]]
+* [[Scopes]]
+
+# Reference
+* [[Array Literals]]
+* [[Auto Import]]
 * [[Class Definition]]
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
@@ -27,7 +32,6 @@
 * [[Object Literals]]
 * [[Operators]]
 * [[Regular Expressions]]
-* [[Scopes]]
 * [[Strings]]
 * [[Structuring]]
 
