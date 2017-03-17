@@ -96,10 +96,12 @@ In CaffeineScript:
 Solvable with CaffeineScript:
 - () => {} functions don't have 'arguments' but functions(){} do. I object to this introduction of inconsistencies, but I'm OK with deprecating arguments now that we have ... notation. (COMING SOON: 'arguments' should be illegal)
 - class limitations don't allow statements or defining value properties. CaffeineScript solves this by moving all the class definition except the constructor out of the JavaScript class-definition-block.
+- Class-declaration, like function-declaration, has two identical yet semantically different forms: statement-form vs expression-form. In the former, you can't declare a class with the same name twice. In the latter, it's OK. CaffeineScript only generates expression-form.
+- [a, b...] = c is OK, but [a..., b] = c is not. CoffeeScript solves this. CaffeineScript doesn't right now, since it's considerably more work to do the second case - since ES6 doesn't support it.
 
 Probably not solvable with CaffeineScript:
-- You can't declare a class with the same name twice. I realize this was probably intentional to prevent bugs, but this is inconsistent with other parts of the language, such as function-expression-syntax. Overall, it's probably not a big deal, but I value simplicity and consistency over hacky anti-bug features.
+- There is no way to declare a Class with a runtime-generated-name.
 - Class functions cannot be invoked, but they are still typeof "function". WTF. Really. If they were changing the semantics anyway, either just make them typeof "class" OR, make invoking the class-function trigger a different method than constructor, the problem they were presumably trying to solve. It would be awesome if we could provide a custom method for invoking: MyClass(). This would be an excellent way to implement the factory-pattern popular in frameworks like React.
-- There is no way to detect if an object is a class other than the ridiculously inefficient: toString().match /^class/. 
+- There is no way to detect if an object is a class other than the ridiculously inefficient: /^class/.test(). Typeof is 30x faster: [jsperf](https://jsperf.com/es6-isclass).
 - Iterators return a new object for each iteration. My experience is Javascript's most difficult performance challenges is creating too many objects and overloading the GC. Maybe optimizes magically avoid the object creation, but in my experience they don't tend to do a very good job of that. If not, iterators in JavaScript are useless whenever performance matters.
-- [a, b...] = c is OK, but [a..., b] = c is not
+  - Iterators are 10x slower than normal loops: [jsperf](https://jsperf.com/for-vs-iterators-vs-generators/2)
