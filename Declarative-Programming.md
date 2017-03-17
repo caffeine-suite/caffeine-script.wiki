@@ -1,3 +1,5 @@
+* [[Functional Programming]]
+
 ### JavaScript Enhancements
 * [[Class Definition]]
 * [[Blocks Instead of Brackets]]
