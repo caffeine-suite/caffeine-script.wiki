@@ -10,15 +10,12 @@ I believe programming languages and tools should be beautifully designed. I beli
 
 All well-designed things have the following properties:
 
+* focused
 * beautiful
 * pleasurable to use
 * discoverable
-* singularly focused on minimizing physical and mental
-  * less is more
-  * hide clutter
-  * streamline the most common work flows
-  * prioritize common work-flows over uncommon
+* minimal
 
-I look forward to the day when there are design awards for programing languages, editors, IDEs, compilers, debuggers, etc.
+I'm not sure I can name one programming tool I use regularly that has more than one of those traits. I look forward to the day when there are design awards for programing languages, editors, IDEs, compilers, debuggers, and everything else we use in the production of programmed products.
 
 More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
