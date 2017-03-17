@@ -1,3 +1,3 @@
-* Powerful [[Class Declarations]]
+* Powerful [[Class Definition]]
 * [[Automatic This-Binding]]
 * [[Class Post Create]]
