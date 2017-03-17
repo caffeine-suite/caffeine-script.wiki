@@ -1,3 +1,5 @@
+Related: [[Modules and CommonJs]]
+
 CaffeineScript has a different version of `import`. It automatically imports any unassigned variable references from the specified library-objects, and, failing that, from the global namespace:
 
 ### Example
