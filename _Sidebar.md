@@ -5,10 +5,6 @@
 * [[Design]]
 * [[Highlights]]
 
-# Opinion
-* [[Good Design and Programming Languages]]
-* [[Static Typing]]
-
 # Best of JavaScript, Even Better
 * [[Dynamic Typing]]
 * [[Functional Programming]]
@@ -20,6 +16,10 @@
 * [[Binary Line-Starts]]
 * [[Everything Returns a Value]]
 * [[Scopes]]
+
+# Opinion
+* [[Good Design and Programming Languages]]
+* [[Static Typing]]
 
 # Reference
 * [[Array Literals]]
