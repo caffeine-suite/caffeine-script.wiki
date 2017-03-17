@@ -46,6 +46,13 @@ In practice, to meet my lofty goals, CaffeineScript's improvements fall into com
 
 While using CoffeeScript for many years I've often found places where I thought my code was logically consistent with the language and yet the compiler reported a syntax error. This suggests to me an opportunity for a more expressive language. You can read about my CoffeeScript specific inspirations [here](https://github.com/shanebdavis/caffeine-script/wiki/Coming%20from%20CoffeeScript#should-be-legal-in-coffeescript). I've also found, while writing CaffeineScript, that my own language's syntax errors sometimes suggest even more opportunities for increased expressiveness.
 
+## Priorities
+
+1. maximize programmer productivity
+2. generate fast JavaScript
+4. generate lean JavaScript
+5. generate human-readable JavaScript
+
 ## Syntax Matters
 
 I believe syntax matters. In my experience every line of code written gets edited at least 10 times and read at least 100 over the product's lifetime. Therefor, every token costs 10x - 100x more programmer-time overall compared to the initial cost of adding it.
