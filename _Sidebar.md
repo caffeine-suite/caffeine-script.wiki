@@ -5,6 +5,10 @@
 * [[Design]]
 * [[Highlights]]
 
+# Opinion
+* [[Good Design and Programming Languages]]
+* [[Static Typing]]
+
 # Best of JavaScript, Even Better
 * [[Dynamic Typing]]
 * [[Functional Programming]]
