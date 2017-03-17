@@ -1,9 +1,12 @@
 # Productivity is *Everything*...
-> ... as long as you can meet your performance and compatibility requirements.
 
 Improvements in programming productivity have exponential effects. Programming is the ultimate meta-tool. It is a tool that lets you build tools. Even if you aren't writing compilers or frameworks, you are effectively always building some sort of reusable code - i.e. a tool - that lets you achieve your goals. The faster you can program tools the faster you can program tools. 
 
 Programming productivity is the most powerful feedback-loop I know.
+
+#### What about Requirements?
+
+Productivity even supersedes requirements. If a language cannot meet your performance, compatibility or other requirements, then using it is a waste of time. i.e. Using it is negatively productive.
 
 ### CaffeineScript is Designed for Productivity
 
