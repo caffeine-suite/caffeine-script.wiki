@@ -10,7 +10,7 @@
 * [[Auto Import]]
 * [[Blocks Instead of Brackets]]
 * [[Binary Line-Starts]]
-* [[Classes]]
+* [[Class Definition]]
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
 * [[Control Structures]]
