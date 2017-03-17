@@ -1,4 +1,4 @@
-* [[Functional Programming]]
+Related: [[Functional Programming]]
 
 ### JavaScript Enhancements
 * [[Class Definition]]
