@@ -1,5 +1,3 @@
-# Good Design and Programming Languages
-
 Good design in programming, just like in anything else, is important. Sadly, good design principles are rarely applied to programming tools. I'm on a mission to change that with all my tools but especially with CaffeineScript. All well-designed things have the following properties:
 
 * beautiful
