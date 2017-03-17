@@ -94,3 +94,7 @@ Div
 #   A({href: 'http://CafScript.com', style: {fontSize: '24px'}}, 'CafScript')
 # );
 ```
+
+## CaffeineScript and CoffeeScript
+
+I owe a debt of gratitude to Jeremy Ashkenas, the author of CoffeeScript. It is my primary inspiration, and what the CaffeineScript compiler was originally written in. You can read more about how CoffeeScript inspired me to write CaffeineScript in the wiki: [Coming from CoffeeScript](https://github.com/shanebdavis/caffeine-script/wiki/Coming-from-CoffeeScript).
