@@ -1,17 +1,6 @@
 # Programming with Caffeine
 
-CaffeineScript makes programming more wonderful, code more beautiful and programmers more productive. It is a lean, high-level language that empowers you to get the most out of any JavaScript runtime.
-
-### Built on JavaScript
-
-CaffeineScript, or CafScript for short, is inspired by CoffeeScript. CaffeineScript starts where CoffeeScript left off. If CoffeeScript's motto is "it's just JavaScript," Caffeine's is 'built on JavaScript.' JavaScript is a powerful, yet low-level assembly language. No-one should hand-code assembly-language. CaffeineScript strives to get the most out of the *ideals* of JavaScript while moving beyond its limitations.
-
-With respect to JavaScript, CaffeineScript's priorities are:
-
-1. maximize programmer productivity
-2. generate fast JavaScript
-4. generate lean JavaScript
-5. generate human-readable JavaScript
+CaffeineScript makes programming more wonderful, code more beautiful and programmers more productive. It is a lean, high-level language that empowers you to get the most out of JavaScript.
 
 ### Install
 
@@ -19,20 +8,95 @@ With respect to JavaScript, CaffeineScript's priorities are:
 npm install caffeine-script
 ```
 
-Where to go next: [[Get Started]]
+Next: [Get Started](https://github.com/shanebdavis/caffeine-script/wiki/Get-Started)
 
-### Why CaffeineScript?
+### [Productivity is *Everything*](https://github.com/shanebdavis/caffeine-script/wiki/Programmer-Productivity)
 
-It maximizes your productivity, blah, blah. But does it really? (yes) 
+I believe productivity matters more than anything else in programming. Programming is the most powerful tool ever invented. It is the only true meta-tool. It is a tool that allows you to create *any other tool*. With any [Turing-complete](https://en.wikipedia.org/wiki/Turing_completeness) programming-language, you can create any possible program including *any other programming language*, Turing-complete or not. 
+
+The meta-nature of programming means any improvement in productivity creates a virtuous feedback loop. When you can write programs faster, you can write tools faster that in turn help you be even more productive. In other words, productivity improvements are exponential. 
+
+> CaffeineScript's sole goal is to maximize productivity. Every design decision must (a) minimize the total effort (b) over a product's lifetime (c) for everyone working on it.
+
+
+### [CaffeineScript's Design](https://github.com/shanebdavis/caffeine-script/wiki/Design)
+
+If you are visual, value reduced syntax and are looking for every productivity advantage, CaffeineScript may be for you.
+
+CaffeineScript, or Caf for short, is built on JavaScript. While JavaScript is a powerful language, it is also low-level. It is effectively the assembly-language of the web. It is excessively verbose and has many ways to shoot yourself in the foot. No-one should have to hand-code assembly-language. Coding in any assembly-language is error-prone and tedious. There is no reason to limit ourselves to only what our assembly language can express. 
+
+### Key Benefits
+
+* Designed to take maximum advantage of the best parts of JavaScript:
+ * dynamic typing
+ * functional programming
+ * object oriented programming
+* Beautiful, visual, expressive, minimal syntax
+ * 70-80% JavaScript syntax reduction
+ * 10-20% CoffeeScript syntax reduction
+* Eliminates most of [JavaScript's rough edges](https://github.com/shanebdavis/caffeine-script/wiki/Coming-from-JavaScript), so you no longer have to feel like you're in a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4).
+* 90%+ reduction in [CommonJS-specific code](https://github.com/shanebdavis/caffeine-script/wiki/Modules-and-CommonJs) so you can take maximum advantage of modules and NPMs.
+* CaffeineScript, the language itself, is extensible on a per-file or per-project basis with the help of [CaffeineMC](https://github.com/shanebdavis/caffeine-mc).
+
+### Status: Alpha
+
+CaffeineScript is working and usable. The semantics are still shifting as I implement the remaining, planned v1 features.
+
+### Example
+##### CaffeineScript
+
+```coffeescript
+|caffeine-script
+import &ArtSuite
+
+class Login extends Component
+
+  render: ->
+    Element
+      TextElement
+        text: :username
+        size: ww: 1 hch: 1
+
+      TextInput
+        placeholder: "" enter username here
+        size: ww: 1 hch: 1
+```
+##### JavaScript
+
+```javascript
+let {
+  Component,
+  Element,
+  TextElement,
+  TextInput
+} = require('art-suite');
+
+module.exports = class Login extends Component {
+  render() {
+    return Element(
+      TextElement({
+        text: 'username',
+        size: {ww: 1, hch: 1}
+      }),
+
+      TextInput({
+        placeholder: 'enter username here',
+        size: {ww: 1, hch: 1}
+      })
+    );
+  };
+};
+```
+
+### Why Use CaffeineScript?
+
+It maximizes your productivity, blah, blah. But does it really? (yes, I think so) 
 
 Who cares! It's lean, agile and fun! And you can do cool things like this:
 
-#### Examples of Literals
+#### Literals
 ```coffeescript
-1d:
-  1 2 3,
-  4 5 6,
-  7 8 9
+1d: 1 2 3 4 5 6 7 8 9
 
 2d:
   1 2 3
@@ -74,7 +138,7 @@ users =
 # ];
 ```
 
-#### Module and Declarative-Style Api Example
+#### Modules
 ```coffeescript
 import &DomBuilder
 
@@ -97,4 +161,4 @@ Div
 
 ## CaffeineScript and CoffeeScript
 
-I owe a debt of gratitude to Jeremy Ashkenas, the author of CoffeeScript. It is my primary inspiration, and what the CaffeineScript compiler was originally written in. You can read more about how CoffeeScript inspired me to write CaffeineScript in the wiki: [Coming from CoffeeScript](https://github.com/shanebdavis/caffeine-script/wiki/Coming-from-CoffeeScript).
+I owe a debt of gratitude to Jeremy Ashkenas, the author of CoffeeScript. It is my primary inspiration, and what the CaffeineScript compiler was originally written in. More on inspirations from CoffeeScript: [Coming from CoffeeScript](https://github.com/shanebdavis/caffeine-script/wiki/Coming-from-CoffeeScript).
