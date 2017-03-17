@@ -5,6 +5,11 @@
 * [[Design]]
 * [[Highlights]]
 
+# Best of JavaScript, Even Better
+* [[Dynamic Typing]]
+* [[Functional Programming]]
+* [[Object Oriented Programming]]
+
 # Documentation
 * [[Array Literals]]
 * [[Auto Import]]
