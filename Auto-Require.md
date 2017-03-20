@@ -26,8 +26,8 @@ Example: At compile-time, CaffeineScript finds the node-module 'path'.
 When requiring node-modules or local modules you can also append a path to require specific files or subdirectories.
 
 ```coffeescript
-&ArtFoundation/Types
-# Equals: Types = require 'art-foundation/Types'
+&ArtStandardLib/Types
+# Equals: Types = require 'art-standard-lib/Types'
 
 &MyLocalParentDirectory/ASubDir/ASubFile
 # The result is determined by a compile-time search of your directory structure.
