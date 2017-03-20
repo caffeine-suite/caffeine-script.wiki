@@ -1,7 +1,5 @@
 Related: [[Auto Import]], [[Auto Require]], [[Modules and CommonJs]]
 
-## Auto Export
-
 The return value of the file is the exports for the module. As with any other statements-block, the last statement of the file is its return value.
 
 ### Example
