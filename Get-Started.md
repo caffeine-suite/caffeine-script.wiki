@@ -20,7 +20,7 @@ In order to use CaffeineScript files directly in node, first:
 require('caffeine-mc/register');
 ```
 
-And then you can require and `.caf` file just like you would any `.js` file. Note that `.js` files with the same base-name have priority when in the same directory.
+And then you can require any `.caf` file just like you would any `.js` file. Note that `.js` files with the same base-name have priority when in the same directory.
 
 ##### Webpack - webpack.config.js
 ```javascript
