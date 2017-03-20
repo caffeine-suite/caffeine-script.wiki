@@ -4,18 +4,20 @@ Requiring a lot of things? Having to edit your require statements a lot when you
 
 Auto-require reduces syntax and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. Also, if you reference a require more than once, it only requires it the first time and then access the local variable every other time.
 
-#### Requiring Node Modules and NPMs
-```coffeescript
-&Path
-# Equals: Path = require 'path'
-```
 
 #### Requiring Local Modules
 ```coffeescript
 &Path
-# A compile-time, limit search is performed to find the 'path' module.
+# A compile-time, limited search is performed to find the 'path' module.
 # Let's assume it's in the same directory:
 # Equals: Path = require './path'
+```
+
+#### Requiring Node Modules and NPMs
+If a local-module is not found, CaffeineScript looks for a Node Module or NPM.
+```coffeescript
+&Path
+# Equals: Path = require 'path'
 ```
 
 #### Pathing
