@@ -17,8 +17,7 @@ Div
 
 #### Comparison
 ```coffeescript
-# import 
-  &DomBuilder
+import &DomBuilder
 ###
 Div
   "" Click this link to learn about an awesome language:
@@ -32,11 +31,11 @@ Div
 ```
 
 ```javascript
-let {Div, A} = require( /* 'dom-builder' */ );
-module.exports = # Div(
-#   'Click this link to learn about an awesome language: ',
-#  A({href: 'http://CafScript.com', style: {fontSize: '24px'}}, 'CafScript')
-# );
+let {Div, A} = require( 'dom-builder' );
+module.exports = // Div(
+//   'Click this link to learn about an awesome language: ',
+//  A({href: 'http://CafScript.com', style: {fontSize: '24px'}}, 'CafScript')
+// );
 ```
 
 ### Example
