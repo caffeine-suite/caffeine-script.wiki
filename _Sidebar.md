@@ -15,6 +15,7 @@
 * [[Blocks Instead of Brackets]]
 * [[Binary Line-Starts]]
 * [[Everything Returns a Value]]
+* [[Modules and CommonJS]]
 * [[Scopes]]
 
 # Opinion
@@ -34,7 +35,6 @@
 * [[Existence Testing]]
 * [[Functions]]
 * [[Keywords]]
-* [[Modules and CommonJS]]
 * [[Object Literals]]
 * [[Operators]]
 * [[Regular Expressions]]
