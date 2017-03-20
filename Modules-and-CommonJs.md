@@ -51,4 +51,4 @@ The other major problem is duplicate imports violate [[DRY]]. If you need to ref
 
 CaffeineScript's [[auto import]], [[auto require]] and [[auto export]] eliminate 99% of these problems. There is still limited code duplication since each file still needs to list what libraries to import, but imports are much more resilient against breakage due to changes in those libraries. Further, splitting factoring a class into its own module involves no more than one line of copied code, the imports, and a simple cut-copy-paste-deindent of the class.
 
-* *Usually there should only be one class per file. Classes are effectively modules and putting them in separate files promotes code reuse. 
+(*) Usually there should only be one class per file. Classes are effectively modules and putting them in separate files promotes code reuse. 
