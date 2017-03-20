@@ -22,5 +22,12 @@ My answer, when a sequence could be considered one or two tokens, is this:
 
 * Property accessors: '.foo'
 
-### Why `()` is 1 Token and `(a)` is 3
+### Why `()` is 1 Token Instead of 2
 
+I consider `[]`, `{}` and `()` keywords, and count them as such. They each could work just as well replaced with actual keywords:
+
+* `b()` could be `invoke b`
+* `[] 1` could be `array 1`
+* `{} a: 1` could be `object a: 1`
+
+NOTE: `array` and `object` are already used in CaffeineScript to mean something different.
