@@ -1,5 +1,3 @@
-Related: [[Auto Import]]
-
 ### Example
 
 ```coffeescript
@@ -35,7 +33,7 @@ let {Div, A} = require( 'dom-builder' );
 module.exports = // ...
 ```
 
-## Auto Require: `&MyModule`
+## Auto Require: `&Foo`
 
 Requiring a lot of things? Having to edit your require statements a lot when you refactor? 
 
@@ -101,6 +99,10 @@ Though CaffeineScript uses a case-normalizing algorithm when looking for modules
     * This assumes npm modules are dash-case or exactly your specified-case. It does not do a full normalized-case comparison like in the local-module case. Note, you can always use a manual-require: `require "my_module"`
     * When requiring an npm module with a path such as: `$MyNpm/Foo`, `$MyNpm` must resolve without the "/Foo" path. CaffeineScript resolves the root module first and then uses its more powerful file-pathing algorithm with full normalized-case-comparison. It compares normalized names just like auto-local-module requiring above. If your npm doesn't resolve without a path, try adding an empty `index.js` file in the root.
     * Ideally, both these could be fixed with a custom node_module resolver. Anyone want to help with that?
+
+## [[Auto Import]]: `import Foo`
+
+See: [[Auto Import]]
 
 ## Auto Export
 
