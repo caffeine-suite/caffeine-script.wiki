@@ -1,3 +1,4 @@
+Related: [[Auto Import]], [[Auto Export]], [[Modules and CommonJs]]
 ## Auto Require: `&Foo`
 
 Requiring a lot of things? Having to edit your require statements a lot when you refactor? 
