@@ -35,7 +35,7 @@ let {Div, A} = require( 'dom-builder' );
 module.exports = // ...
 ```
 
-## Auto Require
+## Auto Require: `&MyModule`
 
 Requiring a lot of things? Having to edit your require statements a lot when you refactor? 
 
