@@ -23,9 +23,9 @@
 
 # Reference
 * [[Array Literals]]
+* [[Auto Export]]
 * [[Auto Import]]
-* [Auto Require](https://github.com/shanebdavis/caffeine-script/wiki/Modules-and-CommonJs#auto-require)
-* [Auto Export](https://github.com/shanebdavis/caffeine-script/wiki/Modules-and-CommonJs#auto-export)
+* [[Auto Require]]
 * [[Class Definition]]
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
