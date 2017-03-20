@@ -36,7 +36,7 @@ When requiring node-modules or local modules you can also append a path to requi
 
 #### Case Sensitivity
 
-Though CaffeineScript uses a case-normalizing algorithm when looking for modules, the case of your require-string still matters. It is used, exactly as provided, as the local-variable name which is set to module's exports.
+Though CaffeineScript uses a case-normalizing algorithm when looking for modules, the case of your require-string still matters. It is used, exactly as provided, as the local-variable name which is set with the module's exports.
 
 ```coffeescript
 &path
