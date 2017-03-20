@@ -1,0 +1,26 @@
+### Why :Foo is One Token and !Foo is Two
+
+Some source-strings can be reasonably be parsed as one *or more* tokens. It is a somewhat-arbitrary compiler-design decision. However, when counting tokens, we'd like an objective answer for what constitutes a token.
+
+My answer, when a sequence could be considered one or two tokens, is this:
+
+> If the sequence could be interpreted as two tokens, does removing one token substantially change the interpretation of the other? If, so, they are one token.
+
+* With `:Foo`, `Foo` is substantially different with and without the colon:
+  * `Foo` is a variable reference
+  * `:Foo` is a string
+* With `!Foo`, `Foo` is the same with or without the exclamation-mark:
+  * `Foo` is a variable reference in both cases
+
+#### One-Tokens in CaffeineScript
+
+* word-strings: `:foo`
+* hash-strings: `#foo`
+* object-literal property-names: `foo:`
+
+#### Two-Tokens in CaffeineScript
+
+* Property accessors: '.foo'
+
+### Why `()` is One Token and `(a)` is Three
+
