@@ -106,7 +106,7 @@ Requiring local-modules:
 
 ## Auto Export
 
-The return value of the file is the exports for the module. As with any other statements-block, the last statement of the top-level-block is its return value.
+The return value of the file is the exports for the module. As with any other statements-block, the last statement of the file is its return value.
 
 ### Example
 ```coffeescript
