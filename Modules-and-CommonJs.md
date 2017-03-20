@@ -25,8 +25,6 @@ Take the example above. It is a trivial bit of code, and yet there is almost 90%
 
 Take the example above. After removing all the non-module-specific code, CaffeineScript has just 2 tokens. JavaScript has 16!
 
-See: [[Measuring Tokens]]
-
 ```coffeescript
 # CaffeineScript: 2 Tokens
 import &DomBuilder
@@ -39,8 +37,7 @@ let {Div, A} = require( 'dom-builder' );
 module.exports = // ...
 ```
 
-
-
+See: [[Measuring Tokens]]
 
 ## Motivation
 
