@@ -1,4 +1,4 @@
-### Why :Foo is One Token and !Foo is Two
+### Why :Foo is 1 Token and !Foo is 2
 
 Some source-strings can be reasonably be parsed as one *or more* tokens. It is a somewhat-arbitrary compiler-design decision. However, when counting tokens, we'd like an objective answer for what constitutes a token.
 
@@ -22,5 +22,5 @@ My answer, when a sequence could be considered one or two tokens, is this:
 
 * Property accessors: '.foo'
 
-### Why `()` is One Token and `(a)` is Three
+### Why `()` is 1 Token and `(a)` is 3
 
