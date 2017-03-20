@@ -68,26 +68,28 @@ When requiring node-modules or local modules you can also append a path to requi
 # Example result: Types = require '../../myLocalParentDirectory/a-sub-dir/a_sub_file'
 ```
 
-#### More Examples
+#### Case Sensativity
+
+Though CaffeineScript uses a case-normalizing algorithm when looking for modules, the case of your require-string still matters. It is used, exactly as provided, as the local-variable name which is set to module's exports.
 
 ```coffeescript
 &path
 &pAtH
-# The casing you choose to require with is:
-#  - normalized for searching but,
-#  - it is used exactly for your local variable name
 # Equals, respectively: 
 #   path = require 'path'
 #   pAtH = require 'path'
 ```
 
 #### Algorithm
+* normalized-case comparison
+  * The required-string and all tested file-names are normalized before testing for equality.
+  * Normalize: `(name) -> require('art-standard-lib').upperCamelCase name`
 * auto-requiring local modules
-  * Compares with normalized names: `(name) -> require('art-standard-lib').upperCamelCase name`
-  * Searches in the source-file's directory first for matching files or dirs
-  * Then searches each parent directory in turn until the sourceRoot is found. 
+  * Search in the source-file's directory first for matching files or directories.
+  * Then search each parent directory in turn stopping at sourceRoot. 
     * The sourceRoot is detected as the directory with either `package.json` or `caffeine-mc.config.caf`
-  * Search only searches up the directory structure from the source-file. It does NOT search everywhere in the current package. To reference a peer directory: `&CommonRootDirectory/PeerSubDir`.
+    * COMING SOON: ".git/" will also be used to detect sourceRoot
+  * Search only searches up the directory structure from the source-file. It does NOT search everywhere in the current package. To reference a peer directory, reference a common root and then append the appropriate pathing: `&CommonRootDirectory/PeerSubDir`.
     * I have an idea to enable full local-module searching, but I want a concrete use-case where it's a good idea. Please write me!
 * auto-requiring node_modules
   * If a module is not found locally, look for a node-module/npm:
