@@ -24,25 +24,14 @@ See: [[Measuring Tokens]]
 ```coffeescript
 # CaffeineScript: 2 Tokens
 import &DomBuilder
-###
-Div
-  "" Click this link to learn about an awesome language:
-
-  A
-    href:  :http://CafScript.com
-    style: fontSize: 24px
-
-    :CafScript
+# ...
 ###
 ```
 
 ```javascript
 // JavaScript: 16 Tokens
 let {Div, A} = require( 'dom-builder' );
-module.exports = // Div(
-//   'Click this link to learn about an awesome language: ',
-//  A({href: 'http://CafScript.com', style: {fontSize: '24px'}}, 'CafScript')
-// );
+module.exports = // ...
 ```
 
 ## Auto Require
