@@ -6,15 +6,16 @@ Auto-require reduces syntax and does a compile-time-search for the file you are 
 
 
 #### Requiring Local Modules
+Example: At compile-time, limited search is performed to find the 'path' module. Let's assume it's in the same directory.
 ```coffeescript
 &Path
-# A compile-time, limited search is performed to find the 'path' module.
-# Let's assume it's in the same directory:
 # Equals: Path = require './path'
 ```
 
 #### Requiring Node Modules and NPMs
 If a local-module is not found, CaffeineScript looks for a Node Module or NPM.
+
+Example: At compile-time, CaffeineScript finds the node-module 'path'.
 ```coffeescript
 &Path
 # Equals: Path = require 'path'
