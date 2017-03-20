@@ -1,5 +1,58 @@
 Related: [[Auto Import]]
 
+## Example
+
+```coffeescript
+import &DomBuilder
+
+Div
+  "" Click this link to learn about an awesome language:
+
+  A
+    href:  :http://CafScript.com
+    style: fontSize: 24px
+
+    :CafScript
+```
+
+#### Comparison
+```coffeescript
+# import 
+  &DomBuilder
+###
+Div
+  "" Click this link to learn about an awesome language:
+
+  A
+    href:  :http://CafScript.com
+    style: fontSize: 24px
+
+    :CafScript
+###
+```
+
+```javascript
+let {Div, A} = require( /* 'dom-builder' */ );
+module.exports = # Div(
+#   'Click this link to learn about an awesome language: ',
+#  A({href: 'http://CafScript.com', style: {fontSize: '24px'}}, 'CafScript')
+# );
+```
+
+### Example
+```coffeescript
+# CaffeineScript
+class Foo extends &MyBaseClass
+  bar: -> "foo bar"
+```
+
+```javascript
+// JavaScript
+module.exports = class Foo extends require('./MyBaseClass') {
+  bar() {return "foo bar";}
+};
+```
+
 ### Auto Require
 
 Requiring a lot of things? Having to edit your require statements a lot when you refactor? Smart-require reduces syntax and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. Also, if you reference a require more than once, it only requires it the first time and then access the local variable every other time.
