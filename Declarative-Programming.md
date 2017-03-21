@@ -4,7 +4,7 @@ Related: [[Functional Programming]]
 
 > A program that describes what computation should be performed, not how to compute it.
 
-Facebook's React is an example of Declarative programming.
+Facebook's [React](https://facebook.github.io/react/) and Imikimi's [ArtReact](https://github.com/imikimi/art-react) are examples of declarative style programming.
 
 ### Domain Specific Languages 
 
