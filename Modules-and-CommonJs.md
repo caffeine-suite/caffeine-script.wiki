@@ -1,7 +1,7 @@
 Three CaffeineScript features come together to dramatically improve working with CommonJs modules:
 
-* [[Auto Require]]
-* [[Auto Import]]
+* [[Smart Require]]
+* [[Smart Import]]
 * [[Auto Export]]
 
 ### Example
