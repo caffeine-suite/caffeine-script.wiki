@@ -28,7 +28,7 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * JavaScript toString 
 * prevent common CoffeeScript bugs
   * block scoping for comprehensions and loops
-  * auto this-binding
+  * [[smart this-binding]]
 * reducing friction
   * auto variable declaration
   * [[eliminating bracket-matching]]
