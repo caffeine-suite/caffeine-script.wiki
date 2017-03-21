@@ -8,7 +8,7 @@ Facebook's React is an example of Declarative programming.
 
 ### Domain Specific Languages 
 
-* todo: example from BabelBridge
+* todo: example from [BabelBridge](https://github.com/shanebdavis/babel-bridge-js)
 
 ```coffeescript
 import &BabelBridge
