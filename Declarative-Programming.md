@@ -1,8 +1,16 @@
 Related: [[Functional Programming]]
 
+### What is Declarative Programming?
+
 > A program that describes what computation should be performed, not how to compute it.
 
-### JavaScript Enhancements
+Facebook's React is an example of Declarative programming.
+
+### Domain Specific Languages 
+
+* todo: example from BabelBridge
+
+### Enhancements to JavaScript that Support a Declarative Style 
 * [[Class Definition]]
 * [[Blocks Instead of Brackets]]
 * [[Object Literals]]
