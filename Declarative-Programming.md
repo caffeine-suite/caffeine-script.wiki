@@ -15,28 +15,29 @@ import &BabelBridge
 
 class JsonParser extends Parser
 
-  @rule root: :object :array
+  @rule
+    root: :array :object
 
-  @rule array:
-    "" '[' _? ']'
-    "" '[' _? value commaValue* _? ']'
+    array:
+      "" '[' _? ']'
+      "" '[' _? value commaValue* _? ']'
 
-  @rule object:
-    "" '{' _? '}'
-    "" '{' _? pair commaPair* _? '}'
+    object:
+      "" '{' _? '}'
+      "" '{' _? pair commaPair* _? '}'
 
-  @rule commaValue: "" _? ',' _? value
-  @rule commaPair:  "" _? ',' _? pair
-  @rule pair:       "" string _? ':' _? value
+    commaValue: "" _? ',' _? value
+    commaPair:  "" _? ',' _? pair
+    pair:       "" string _? ':' _? value
 
-  @rule value: :object :array :number :string :true :false :null
+    value: :object :array :number :string :true :false :null
 
-  @rule string: /"(?:[^"\\]|\\(?:["\\\/bfnrt]|u[0-9a-fA-F]{4}))*"/
-  @rule number: /-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?/
-  @rule true:   /true/
-  @rule false:  /false/
-  @rule null:   /null/
-  @rule _:      /\ +/
+    string: /"(?:[^"\\]|\\(?:["\\\/bfnrt]|u[0-9a-fA-F]{4}))*"/
+    number: /-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?/
+    true:   /true/
+    false:  /false/
+    null:   /null/
+    _:      /\ +/
 ```
 
 ### Enhancements to JavaScript that Support a Declarative Style 
