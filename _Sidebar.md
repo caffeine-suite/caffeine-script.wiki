@@ -25,8 +25,8 @@
 # Reference
 * [[Array Literals]]
 * [[Auto Export]]
-* [[Auto Import]]
-* [[Auto Require]]
+* [[Smart Import]]
+* [[Smart Require]]
 * [[Class Definition]]
 * [[Comments and Code Doc]]
 * [[Comprehensions and Iterating]]
