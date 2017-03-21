@@ -8,7 +8,7 @@ Facebook's [React](https://facebook.github.io/react/) and Imikimi's [ArtReact](h
 
 ### Domain Specific Languages 
 
-* todo: example from [BabelBridge](https://github.com/shanebdavis/babel-bridge-js)
+Declarative programming in an imperative language like JavaScript typically take the form of embedded DSLs. [BabelBridge](https://github.com/shanebdavis/babel-bridge-js) is a DSL for writing parsers. Below is an example a a complete Json parser.
 
 ```coffeescript
 import &BabelBridge
