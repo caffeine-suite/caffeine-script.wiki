@@ -32,9 +32,9 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
 * reducing friction
   * auto variable declaration
   * [[eliminating bracket-matching]]
-  * [[auto import]]
+  * [[smart import]]
 * consistency
   * simple logic for blocks
   * simple logic for binary line starts
 * improved refactorability
-  * smart-require 
+  * [[smart require]]
