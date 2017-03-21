@@ -1,6 +1,6 @@
 Related: [[Functional Programming]]
 
-> A program that describes what computation should be performed and not how to compute it.
+> A program that describes what computation should be performed, not how to compute it.
 
 ### JavaScript Enhancements
 * [[Class Definition]]
