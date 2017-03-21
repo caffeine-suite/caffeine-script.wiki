@@ -11,7 +11,7 @@ Facebook's React is an example of Declarative programming.
 * todo: example from BabelBridge
 
 ### Enhancements to JavaScript that Support a Declarative Style 
-* [[Class Definition]]
+* [[Class Definition]] which allow method invocation as well as declaration
 * [[Blocks Instead of Brackets]]
 * [[Object Literals]]
 * [[Array Literals]]
