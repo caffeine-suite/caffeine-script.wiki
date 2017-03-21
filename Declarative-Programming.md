@@ -27,8 +27,7 @@ class JsonParser extends Parser
 
   @rule commaValue: "" _? ',' _? value
   @rule commaPair:  "" _? ',' _? pair
-
-  @rule pair:      "" string _? ':' _? value
+  @rule pair:       "" string _? ':' _? value
 
   @rule value: :object :array :number :string :true :false :null
 
