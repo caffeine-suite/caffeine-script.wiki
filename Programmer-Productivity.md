@@ -35,6 +35,6 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * [[smart import]]
 * consistency
   * simple logic for blocks
-  * simple logic for binary line starts
+  * simple logic for [[binary line starts]]
 * improved refactorability
   * [[smart require]]
