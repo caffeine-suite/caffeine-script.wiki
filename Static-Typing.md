@@ -20,4 +20,4 @@ Personally, I write tests and code in alternating order, not necessarily tests-f
 
 ### Type Declarations for Documentation and Performance
 
-I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can provide dramatic performance improvements, too. I have thoughts on how to evolve CaffeineScript to take advantage of these down the road.
+I do think there is a role for type declarations, though. Structured documentation that smart editors and IDEs can use to give contextually relevant information is awesome. Type declarations can also provide dramatic performance improvements, too. I have thoughts on how to evolve CaffeineScript to take advantage of both these down the road.
