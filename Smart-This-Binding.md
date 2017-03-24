@@ -48,6 +48,11 @@ class Foo
 
   getBarPromise: ->
     @whenReadyPromise()
-    .then -> @bar # @ isn't the current instance in CoffeeScript
+    .then -> 
+      @bar 
+      # In CoffeeScript, @ isn't doesn't refer to the same
+      # object as @whenReadyPromise just two lines above.
+      # Instead, it refers to global.bar.
+      # In CaffeineScript they are the same.
 ```
 
