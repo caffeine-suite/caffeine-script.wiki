@@ -1,3 +1,8 @@
+Goals:
+
+* easy to count
+* roughly proportional to effort to read and refactor
+
 ### Why :Foo is 1 Token and !Foo is 2
 
 Some source-strings can be reasonably be parsed as one *or more* tokens. It is a somewhat-arbitrary compiler-design decision. However, when counting tokens, we'd like an objective answer for what constitutes a token.
