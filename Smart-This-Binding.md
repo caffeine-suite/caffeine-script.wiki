@@ -3,7 +3,7 @@
 
 The concept is simple. If `->` is defined inside a `this`-bounded context, its `this` should also be bounded to the same object. Specifically:
 
-* `->` is smart (visual: one string means it could 'snap', or not, based on context)
+* `->` is smart 
   * If `->` is inside a function, it is bound: `=>`
   * If `->` is directly inside a class, it is unbound: `~>`
   * If `->` is not inside a class or function, it is unbound: `~>`
