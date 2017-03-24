@@ -4,9 +4,9 @@
 The concept is simple. If `->` is defined inside a `this`-bounded context, its `this` should also be bounded to the same object. Specifically:
 
 * -> is smart (visual: one string means it could 'snap', or not, based on context)
-  * closest enclosing class-or-function is a function: bound (=>)
-  * closest enclosing class-or-function is a class: unbound (~>)
-  * no enclosing class-or-function: unbound (~>)
+  * when the closest enclosing class-or-function is a function: bound (=>)
+  * when the closest enclosing class-or-function is a class: unbound (~>)
+  * when there is no enclosing class-or-function: unbound (~>)
 * ~> is unbound (visual: the string is cut)
 * => is bound (visual: two strings means it's firmly bound)
 
