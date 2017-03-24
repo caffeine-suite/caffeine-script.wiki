@@ -5,7 +5,7 @@ This is one of CaffeineScript's primary strategies for [[eliminating bracket-mat
 Incidentally, I had to invent my own parser to do this. Learn more: [BabelBridge](https://github.com/shanebdavis/babel-bridge-js).
 
 ### New Block-Types in CaffeineScript
-#### [[Block Method Invocation]]
+#### Block [[Function Invocation]]
 ```coffeescript
 Div
   'Click this link to learn about an awesome language: '
