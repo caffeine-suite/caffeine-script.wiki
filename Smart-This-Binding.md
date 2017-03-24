@@ -7,7 +7,7 @@ The concept is simple. If `->` is defined inside a `this`-bounded context, its `
   * If `->` is inside a function, it is bound: `=>`
   * If `->` is directly inside a class, it is unbound: `~>`
   * If `->` is not inside a class or function, it is unbound: `~>`
-* `~>` is unbound (visual: the string is cut)
+* `~>` is unbound (visual: the string is loose - i.e. not bound to anything)
 * `=>` is bound (visual: two strings means it's firmly bound)
 
 #### Too Confusing? Just Use `->`
