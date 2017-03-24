@@ -33,3 +33,15 @@ I consider `[]`, `{}` and `()` keywords, and count them as such. They each could
 NOTE: `array` and `object` are already used in CaffeineScript to mean something different.
 
 NOTE: `(a)` is 3 tokens because, even replaced with keywords, it would still be 3 tokens: `open a close`
+
+### Strings
+
+I count `"hi"` as two tokens, on for each quote, because it is definitely harder to maintain than `:hi`, which I count as one. Caffeine-script to-eol-strings and block-strings also count as one:
+
+```coffeescript
+"" to eol
+""
+  block
+  of
+  text
+```
