@@ -3,12 +3,12 @@
 
 The concept is simple. If `->` is defined inside a `this`-bounded context, its `this` should also be bounded to the same object. Specifically:
 
-* -> is smart (visual: one string means it could 'snap', or not, based on context)
-  * when the closest enclosing class-or-function is a function: bound (=>)
-  * when the closest enclosing class-or-function is a class: unbound (~>)
-  * when there is no enclosing class-or-function: unbound (~>)
-* ~> is unbound (visual: the string is cut)
-* => is bound (visual: two strings means it's firmly bound)
+* `->` is smart (visual: one string means it could 'snap', or not, based on context)
+  * If `->` is inside a function, it is bound: `=>`
+  * If `->` is directly inside a class, it is unbound: `~>`
+  * If `->` is not inside a class or function, it is unbound: `~>`
+* `~>` is unbound (visual: the string is cut)
+* `=>` is bound (visual: two strings means it's firmly bound)
 
 #### Too Confusing? Just Use `->`
 
@@ -46,6 +46,6 @@ class Foo
 
   getBarPromise: ->
     @whenReadyPromise()
-    .then -> @bar
+    .then -> @bar # @ isn't the current instance in CoffeeScript
 ```
 
