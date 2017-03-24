@@ -1,0 +1,66 @@
+### Explicit Function Invocation
+
+```coffeescript
+Math.round(123.456)
+Math.random()  # functions with no params must be invoked this way
+```
+
+### Implicit, One-Line Function Invocation
+Any value, (b) following a value, (a) is treated as a function invocation where (a) is the function and (b) is the argument.
+
+```coffeescript
+Math.round 123.456
+```
+
+### Implicit Block Function Invocation
+Any value (a) followed by a block is invokes (a) as a function. Each statement in the block is an argument to that function.
+
+```coffeescript
+Math.round 
+  123.456
+```
+
+
+### Block Ambiguities Resolved
+
+Full block-function-invocation has traditionally been hard to implement because of the ambiguities between invocation-blocks and control blocks. 
+
+```
+# is this:
+if foo
+  bar
+
+# (a) this? (javascript)
+if (foo(bar)) {}
+
+# or (b) this? (javascript)
+if (foo) {bar}
+```
+
+To resolve this, CaffeineScript gives `if`, or any other similar control-block priority. The above example resolves to option (b). 
+
+Here are some more complex examples:
+
+```coffeescript
+if foo
+    bar
+  baz
+# == if (foo(bar)) {baz}
+
+foo
+  bar
+    baz
+# == foo(bar(baz))
+```
+
+And the ultimate example:
+
+```coffeescript
+# Not recommended :)
+if a
+      b
+        c
+    d
+  e
+# == if (a(b(c))(d)) {e}
+```
