@@ -5,7 +5,7 @@ This is one of CaffeineScript's primary strategies for [[eliminating bracket-mat
 Incidentally, I had to invent my own parser to do this. Learn more: [BabelBridge](https://github.com/shanebdavis/babel-bridge-js).
 
 ### New Block-Types in CaffeineScript
-#### Block Method Invocation
+#### [[Block Method Invocation]]
 ```coffeescript
 Div
   'Click this link to learn about an awesome language: '
@@ -13,7 +13,7 @@ Div
 ```
 
   
-#### Block Strings
+#### Block [[Strings]]
 ```coffeescript
 log ""
   The rest of this indented area is in the string.
@@ -21,7 +21,7 @@ log ""
   Because it is indented, almost nothing needs to be escaped.
 ```
 
-#### Block Arrays
+#### Block [[Array Literals]]
 ```coffeescript
 log []
   1
