@@ -52,4 +52,4 @@ I count `"hi"` as two tokens, one for each quote, because it is definitely harde
   text
 ```
 
-Interpolated strings follow logically: `'hi #{name}'` is 5 tokens.
+Interpolated strings follow logically: `'hi #{name}'` is 5 tokens. To-eol-interpolatation inside a to-eol-string: `"" hi #{} name` is 3.
