@@ -51,3 +51,5 @@ I count `"hi"` as two tokens, one for each quote, because it is definitely harde
   of
   text
 ```
+
+Interpolated strings follow logically: `'hi #{name}'` is 5 tokens.
