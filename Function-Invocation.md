@@ -53,6 +53,14 @@ foo
 # == foo(bar(baz))
 ```
 
+Tail-ifs followed by a block are no longer tail-ifs:
+
+```coffeescript
+a if b
+  c
+# == a(b ? c : undefined)
+```
+
 And the ultimate example:
 
 ```coffeescript
