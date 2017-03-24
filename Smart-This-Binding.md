@@ -1,4 +1,4 @@
-This fixes an pattern in CoffeeScript that routinely tripped me up. The perfectly reasonable code below doesn't work. It's just one of many scenarios where I'm expecting `->` functions to consistently be bound to the current instance. Instead, in CoffeeScript they are sometimes bound and sometimes not. 
+This fixes a pattern in CoffeeScript that routinely tripped me up. The perfectly reasonable code below doesn't work. It's just one of many scenarios where I'm expecting `->` functions to consistently be bound to the current instance. Instead, in CoffeeScript they are sometimes bound and sometimes not. 
 
 ```coffeescript
 # In CoffeeScript, this doesn't work, but in CaffeineScript it does:
