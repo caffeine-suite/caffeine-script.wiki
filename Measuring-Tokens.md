@@ -44,6 +44,7 @@ NOTE: `(a)` is 3 tokens because, even replaced with keywords, it would still be 
 I count `"hi"` as two tokens, one for each quote, because it is definitely harder to maintain than `:hi`, which I count as one. Caffeine-script to-eol-strings and block-strings also count as one each:
 
 ```coffeescript
+// 2 tokens:
 "" to eol
 ""
   block
