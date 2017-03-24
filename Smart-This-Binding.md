@@ -4,15 +4,17 @@
 The concept is simple. If `->` is defined inside a `this`-bounded context, its `this` should also be bounded to the same object. Specifically:
 
 * `->` is smart 
-  * If `->` is inside a function, it is bound: `=>`
-  * If `->` is directly inside a class, it is unbound: `~>`
-  * If `->` is not inside a class or function, it is unbound: `~>`
+  * If `->` is inside a function, it binds to the same `@` as the enclosing function
+  * If `->` is directly inside a class, it is unbound: `~>` i.e. it will bind to whatever object it is invoked on, which is exactly what you want for both instance and class/static methods.
+  * If `->` is not inside a class or function, it is also unbound: `~>`
 * `~>` is unbound (visual: the string is loose - i.e. not bound to anything)
 * `=>` is bound (visual: two strings means it's firmly bound)
 
 #### Too Confusing? Just Use `->`
 
 The result is you can use `->` virtually everywhere. The only time to use `~>` or `=>` is when you are doing something tricky.
+
+Keep in mind that if your function doesn't contain any `@` references, then it doesn't matter which function-definition 'arrow' you use. 
 
 #### When do I use `=>`?
 
