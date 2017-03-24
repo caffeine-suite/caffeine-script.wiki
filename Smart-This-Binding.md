@@ -1,27 +1,12 @@
-This fixes a pattern in CoffeeScript that routinely tripped me up. The perfectly reasonable code below doesn't work. It's just one of many scenarios where I'm expecting `->` functions to consistently be bound to the current instance. Instead, in CoffeeScript they are sometimes bound and sometimes not. 
-
-```coffeescript
-# In CoffeeScript, this doesn't work, but in CaffeineScript it does:
-class Foo
-  constructor: -> 
-    @bar = 123
-
-  whenReadyPromise: -> 
-    new Promise (resolve, reject) -> ...
-
-  getBarPromise: ->
-    @whenReadyPromise()
-    .then -> @bar
-```
 
 ### CaffeineScript's Smart-Binding Function Declarations: `->`
 
 The concept is simple. If `->` is defined inside a `this`-bounded context, its `this` should also be bounded to the same object. Specifically:
 
 * -> is smart (visual: one string means it could 'snap', or not, based on context)
- * closest enclosing class-or-function is a function: bound (=>)
- * closest enclosing class-or-function is a class: unbound (~>)
- * no enclosing class-or-function: unbound (~>)
+  * closest enclosing class-or-function is a function: bound (=>)
+  * closest enclosing class-or-function is a class: unbound (~>)
+  * no enclosing class-or-function: unbound (~>)
 * ~> is unbound (visual: the string is cut)
 * => is bound (visual: two strings means it's firmly bound)
 
@@ -45,3 +30,22 @@ bar() # == 123
 #### When do I use `~>`?
 
 Only when I'm really pushing the functional envelope. There are examples in the CaffeineScript source under the Rules directory.
+
+### Motifaction
+
+This fixes a pattern in CoffeeScript that routinely tripped me up. The perfectly reasonable code below doesn't work. It's just one of many scenarios where I'm expecting `->` functions to consistently be bound to the current instance. Instead, in CoffeeScript they are sometimes bound and sometimes not. 
+
+```coffeescript
+# In CoffeeScript, this doesn't work, but in CaffeineScript it does:
+class Foo
+  constructor: -> 
+    @bar = 123
+
+  whenReadyPromise: -> 
+    new Promise (resolve, reject) -> ...
+
+  getBarPromise: ->
+    @whenReadyPromise()
+    .then -> @bar
+```
+
