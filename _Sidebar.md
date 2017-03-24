@@ -28,7 +28,7 @@
 * [[Smart Import]]
 * [[Smart Require]]
 * [[Class Definition]]
-* [[Comments and Code Doc]]
+* [[Comments]]
 * [[Comprehensions and Iterating]]
 * [[Control Structures]]
 * [[Destructuring]]
