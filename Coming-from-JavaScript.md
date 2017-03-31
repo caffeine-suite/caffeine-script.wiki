@@ -4,7 +4,18 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's thr
 * everything should return a value
 * JavaScript's sharp edges
 
-#### Syntax
+#### CaffeineScript is a Human-Language
+
+* It dramatically reduces the number of tokens required to code.
+* It ensures everything returns a value so you can program in a functional way.
+* It avoids JavaScript's pitfalls:
+  * JavaScript's == and != are dangerous. CafScript compiles == and != into ===, and !==.
+
+#### JavaScript ES6 is a Machine-Language
+
+JavaScript should be considered a machine-language. It is more machine-friendly than human-friendly. And that's great! Like the JVM, it's a runtime that is available on all platforms. Even better than JVM byte-codes, Javascript is vaguely human-readable. As such, it's easy to inspect the generated code and see what's going on under the CaffeineScript hood.
+
+### Javascript Syntax
 I strongly believe 'less is more.' Given that, it's no surprise I think JavaScript's syntax is horrible. We can do so much better:
 ```coffeescript
 # CaffeineScript - 19 tokens including only 2 must-match-tokens: #{ and }
@@ -30,7 +41,7 @@ render(HelloMessage({
 })); 
 ```
 
-#### Everything Should Return a Value
+### Everything Should Return a Value
 
 It's hard to overestimate the negative impact of language built on first-class-functions that contains so much non-functional syntax, i.e. syntax that doesn't return a value:
 
@@ -41,17 +52,6 @@ It's hard to overestimate the negative impact of language built on first-class-f
   * switch statements
   * while and for loops
   
-#### CaffeineScript is a Human-Language
-
-* It dramatically reduces the number of tokens required to code.
-* It ensures everything returns a value so you can program in a functional way.
-* It avoids JavaScript's pitfalls:
-  * JavaScript's == and != are dangerous. CafScript compiles == and != into ===, and !==.
-
-#### JavaScript ES6 is a Machine-Language
-
-JavaScript should be considered a machine-language. It is more machine-friendly than human-friendly. And that's great! Like the JVM, it's a runtime that is available on all platforms. Even better than JVM byte-codes, Javascript is vaguely human-readable. As such, it's easy to inspect the generated code and see what's going on under the CaffeineScript hood.
-
 ### JavaScript's Sharp Edges
 
 Does programming JavaScript feel like living a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4)? CaffeineScript follows CoffeeScript's lead and takes it one step further: almost all of JavaScript's nasty little surprises, mostly due to coercion, are prevented with CaffeineScript.
