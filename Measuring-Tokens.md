@@ -1,7 +1,7 @@
-Goals:
+### Token-Counting Benefits
 
-* easy to count
-* roughly proportional to effort to read and refactor
+* simple, easy rule to apply
+* the token-count is roughly proportional to the effort it takes to read and refactor the code
 
 ### Why :Foo is 1 Token and !Foo is 2
 
