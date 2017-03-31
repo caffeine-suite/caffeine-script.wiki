@@ -85,8 +85,8 @@ I'm not the only one to notice these ;). Here is a good list from Oreilly.com's 
 #### Potentially Addressable
 
 - undefined vs null 
- - Undefined is an unfortunate concept. The semantic difference between undefined and null is negligible. Having two values for non-values is confusing and causes subtle bugs.
- - I'd like to reduce the usage of undefined, but unless we have operator-overloading, using 'null' everywhere may cause as many new bugs as we fix. For example: "null >= 0" is, incorrectly, true in javascript, but "undefined >= 0" is, correctly, false.  Until we can efficiently overload the meaning of >=, CaffeineScript will return undefined in all the places CoffeeScript does.
+  - Undefined is an unfortunate concept. The semantic difference between undefined and null is negligible. Having two values for non-values is confusing and causes subtle bugs.
+  - I'd like to reduce the usage of undefined, but unless we have operator-overloading, using 'null' everywhere may cause as many new bugs as we fix. For example: "null >= 0" is, incorrectly, true in javascript, but "undefined >= 0" is, correctly, false.  Until we can efficiently overload the meaning of >=, CaffeineScript will return undefined in all the places CoffeeScript does.
 - Efficient operator overloading may be possible. If so, we can fix all the surprising, overloaded arithmetic operators and comparison operators:
   - "2" + 1 == 2 + "1" == "21"
   - "2" > 1 == true
