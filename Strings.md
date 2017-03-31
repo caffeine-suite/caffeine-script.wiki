@@ -28,7 +28,7 @@ d = "This is\nmy multiline\nstring with newlines.";
 
 There are several forms of strings which do not require quotes:
 
-#### Word-Strings start with Colon (:)
+#### :WordStrings
 
 Start with a : and every character after it up to the first space, newline or delimiter character (`/:[^ ,\]\)\n]+/`) will be part of the string. The initial ':' is *not included* in the string. 
 
@@ -46,7 +46,7 @@ These are inspired by Ruby's symbol syntax. Even though JavaScript ES6 has 'symb
 :"hi"                 == '"hi"'
 ```
 
-#### Hash-Strings starting with Hash (#)
+#### #HashStrings
 
 The # symbol followed by 1 or more legal identifier characters. The '#' character is included in the string. Though this clearly allows #hashtags, the primary motivation is to express hex-colors: #fff, #ab45ef, #0007. 
 
@@ -57,7 +57,7 @@ The # symbol followed by 1 or more legal identifier characters. The '#' characte
 
 NOTE: Comments start with a #, too, but they must be followed with a non-identifier character or EOF. Generally they will be followed by a -, another #, a space or be the last character on the line.
 
-#### Number-With-Units-Strings start with a number
+#### 10UnitStrings
 
 Any decimal number, including signs, decimal-points and exponents which is immediately followed by one or more identifier characters is converted as-is into a string. The only exception is octal, hex and binary literals have priority: 0o123, 0x123 and 0b101 respectively. These JavaScript-style literals are treated as number literals not strings.
 
