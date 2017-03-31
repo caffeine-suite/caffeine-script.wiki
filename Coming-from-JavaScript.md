@@ -7,7 +7,7 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's thr
 #### Syntax
 I believe strongly 'less is more.' JavaScript's syntax is horrible. We can do so much better:
 ```coffeescript
-# CaffeineScript - 19 tokens including 2 must-match-tokens: #{ and }
+# CaffeineScript - 19 tokens including only 2 must-match-tokens: #{ and }
 import &MyFramework
 
 class HelloMessage extends Component
