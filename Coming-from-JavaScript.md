@@ -60,7 +60,7 @@ I'm not the only one to notice these ;). Here is a good list from Oreilly.com's 
   * [Awful-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/awful-parts.html)
   * [Bad-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/bad-parts.html)
 
-In CaffeineScript:
+#### Sharp Edges Eliminated In CaffeineScript
 - '==' means JavaScript's '===' (and '!=' is '!==')
 - Truth is Ruby-style: only false, null and undefined are falsy (COMING SOON)
 - interpolation converts arrays, null and undefined to useful strings:
