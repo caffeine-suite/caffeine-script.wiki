@@ -1,8 +1,8 @@
 ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's three biggest shortcomings: 
 
-* syntax
-* everything should return a value
-* JavaScript's sharp edges
+* [syntax](#javascript-syntax)
+* [everything should return a value](#Everything-Should-Return-a-Value)
+* [JavaScript's sharp edges]()
 
 #### CaffeineScript is a Human-Language
 
