@@ -2,7 +2,7 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's thr
 
 * [syntax](#javascript-syntax)
 * [everything should return a value](#Everything-Should-Return-a-Value)
-* [JavaScript's sharp edges]()
+* [JavaScript's sharp edges](#javascripts-sharp-edges)
 
 #### CaffeineScript is a Human-Language
 
