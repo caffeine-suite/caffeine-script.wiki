@@ -4,7 +4,7 @@ Static typing is all the rage right now in JavaScript land with TypeScript and o
 
 It may be how my brain works, but static typing has never prevented a bug for me. Or, more concretely, since I've switched from C++ to first Ruby and then JavaScript/CoffeeScript, I've never had a bug in a dynamic language that static typing would have caught. 'Never' may be slightly too strong, but I pay close attention to the patterns of my bugs, and I would have noted if a bug would have been caught by static typing. I just don't seem to make the kinds of bugs that static typing catches. Is it me, or are the claims of static-typing for bug prevention overblown? I don't know.
 
-For me, what I do find is when I'm using statically typed languages (C++, Java and Objective-C), I waste an inordinate amount of time fighting with their overly restrictive type systems. 
+For me, what I do find is when I'm using statically typed languages (I've written a ton of C++, a decent amount of Objective-C and some Java), I waste an inordinate amount of time fighting with their overly restrictive type systems. 
 
 One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept I want to represent that the language cannot capture. Instead, I start to shoehorn my solutions to fit the language. Over time it corrodes my thinking and prevents me from seeing superior solutions to problems. Runtime checking, on the other hand, is turing-complete-flexible, and it can easily be made performant by disabling most checking in production.
 
