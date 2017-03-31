@@ -56,7 +56,7 @@ It's hard to overestimate the negative impact of language built on first-class-f
 
 Does programming JavaScript feel like living a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4)? CaffeineScript follows CoffeeScript's lead and takes it one step further: almost all of JavaScript's nasty little surprises, mostly due to coercion, are prevented with CaffeineScript.
 
-Oreilly.com's JavaScript Book:
+I'm not the only one to notice these ;). Here is a good list from Oreilly.com's JavaScript Book:
   * [Awful-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/awful-parts.html)
   * [Bad-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/bad-parts.html)
 
