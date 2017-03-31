@@ -5,7 +5,7 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's thr
 * JavaScript's sharp edges
 
 #### Syntax
-I believe strongly 'less is more.' JavaScript's syntax is horrible. We can do so much better:
+I strongly believe 'less is more.' Given that, it's no surprise I think JavaScript's syntax is horrible. We can do so much better:
 ```coffeescript
 # CaffeineScript - 19 tokens including only 2 must-match-tokens: #{ and }
 import &MyFramework
