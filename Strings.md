@@ -30,9 +30,9 @@ There are several forms of strings which do not require quotes:
 
 #### Word-Strings start with Colon (:)
 
-Start with a : and every non-space, comma, newline or EOF character after it will be part of the string. The initial ':' is omitted from the string. 
+Start with a : and every character after it up to the first space, newline or delimiter character (`/:[^ ,\]\)+]/`) will be part of the string. The initial ':' is *not included* in the string. 
 
-These are inspired by Ruby's symbol syntax. Even with the new ES6 symbols it makes more sense for these to just resolve to strings. These are very powerful. They allow many common strings to be expressed without the need for matching quotes: urls, files with paths, dependency-versions, npm package-names and much more.
+These are inspired by Ruby's symbol syntax. Even though JavaScript ES6 has 'symbols,' they are so broken it makes more sense for the colon-syntax to just resolve to strings. Word-strings allow many common strings to be expressed without the need for matching quotes: urls, files with paths, dependency-versions, npm package-names and much more.
 
 ```coffeescript
 :word                 == "word"
