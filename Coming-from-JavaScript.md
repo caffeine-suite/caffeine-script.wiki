@@ -32,13 +32,14 @@ render(HelloMessage({
 
 #### Everything Should Return a Value
 
-It's hard to underestimate the impact of a language built on functions when much of the language is non-functional i.e. doesn't return a value:
+It's hard to overestimate the negative impact of language built on first-class-functions that contains so much non-functional syntax, i.e. syntax that doesn't return a value:
 
 * functions don't return a value unless you manually add 'return'
 * Some of the many constructs that don't return values:
-  * if then
-  * try catch
-  * switch
+  * if statements
+  * try statements
+  * switch statements
+  * while and for loops
   
 #### CaffeineScript is a Human-Language
 
