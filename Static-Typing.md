@@ -6,7 +6,9 @@ It may be how my brain works, but static typing has never prevented a bug for me
 
 For me, what I do find is when I'm using statically typed languages (I've written a ton of C++, a decent amount of Objective-C and some Java), I waste an inordinate amount of time fighting with their overly restrictive type systems. 
 
-One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept I want to represent that the language cannot capture. Instead, I start to shoehorn my solutions to fit the language. Over time it corrodes my thinking and prevents me from seeing superior solutions to problems. Runtime checking, on the other hand, is turing-complete-flexible, and it can easily be made performant by disabling most checking in production.
+One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept I want to represent that the language cannot capture. Instead, I start to shoehorn my solutions to fit the language. Over time it corrodes my thinking and prevents me from seeing superior solutions to problems. The problem is static-type-systems are not turing-complete. 
+
+I do use custom, runtime checking when I write dynamic code. Since the language itself is turing-complete, I am free to express any possible checking. Further, runtime checking isn't generally a performance problem since and it can easily be disabled when running in production.
 
 Of course, this is my opinion. Everyone should choose the language and tools that work best for them. I strongly **do not believe in one-size-fits-all**. It's about brain-tool-fit. To all the static-typing fans, cheers! This language probably isn't for you.
 
