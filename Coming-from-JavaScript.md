@@ -69,7 +69,7 @@ I'm not the only one to notice these ;). Here is a good list from Oreilly.com's 
   - "#{null}" == ""
 - Throw errors from within expressions.
   - Certain keywords are statements only - they can't be used in an expression. Ex: foo ? throw new Error : 123. There is absolutely no need for these limitations.
-- No crazy semicolon problems due to semicolon-insertion
+- No crazy missing-semicolon problems due to semicolon-insertion
 - Automatic block-scoping
   - No implied globals
   - Loops, comprehensions as well as functions define scopes.
