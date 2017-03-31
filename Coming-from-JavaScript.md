@@ -2,7 +2,7 @@ ES6 adds a lot of nice things to JavaScript, but didn't address JavaScript's thr
 
 * syntax
 * everything should return a value
-* JavaScript's warts
+* JavaScript's sharp edges
 
 #### Syntax
 I believe strongly 'less is more.' JavaScript's syntax is horrible. We can do so much better:
@@ -52,7 +52,7 @@ It's hard to overestimate the negative impact of language built on first-class-f
 
 JavaScript should be considered a machine-langauge. It is more machine-friendly than human-friendly. And that's great! Like the JVM, it's a runtime that is available on all platforms. Even better than JVM byte-codes, Javascript is vaguely human-readable. As such, it's easy to inspect the generated code and see what's going on under the CaffeineScript hood.
 
-### JavaScript's Rough Edges
+### JavaScript's Sharp Edges
 
 Does programming JavaScript feel like living a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4)? CaffeineScript follows CoffeeScript's lead and takes it one step further: almost all of JavaScript's nasty little surprises, mostly due to coercion, are prevented with CaffeineScript.
 
