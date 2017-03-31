@@ -23,7 +23,7 @@ Div
 
 Take the example above. It is trivial, yet it has almost 90% less module-specific code than JavaScript. In larger, more real-world examples, CaffeineScript eliminates even more module-specific code relative to JavaScript or CoffeeScript. 
 
-Take the example above. After removing all the non-module-specific code, CaffeineScript has just 2 tokens. JavaScript has 16!
+After removing all the non-module-specific code from the example above, CaffeineScript has just 2 tokens. JavaScript has 16!
 
 ```coffeescript
 # CaffeineScript: 2 Tokens
