@@ -4,6 +4,6 @@ Here are some of the more interesting features of CaffeineScript that set it apa
 * [[Everything Returns a Value]]
 * [[Array Literals]] and [[Object Literals]]
 * [[Structuring]] and [[Destructuring]]
-* [[Smart Import]], [[Auto Export]] and [[Smart Require]]
+* [[Modules and CommonJs]] streamlined integration
 * [[Strings]]
 * [[Binary Line Starts]]
