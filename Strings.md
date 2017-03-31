@@ -59,9 +59,11 @@ NOTE: Comments start with a #, too, but they must be followed with a non-identif
 
 #### 10UnitStrings
 
-Any decimal number, including signs, decimal-points and exponents which is immediately followed by one or more identifier characters is converted as-is into a string. The only exception is octal, hex and binary literals have priority: 0o123, 0x123 and 0b101 respectively. These JavaScript-style literals are treated as number literals not strings.
+Any decimal number-literal, including signs, decimal-points and exponents which is immediately followed by one or more non-digit-identifier-characters is converted as-is into a string. 
 
-Motivation: With these you can express most CSS properties without quotes. The main exception is percentages, for which you'll need to use the word-string method shown above.
+NOT: ES6-style octal, hex and binary literals are interpreted as numbers, not strings: 0o123, 0x123 and 0b101 are 83, 291 and 5, respectively.
+
+Motivation: With these you can express most CSS properties without quotes. The main exception is percentages (i.e. 10%), for which you'll need to use the word-string method shown above (`:10%`) or the `10vh`, `10vw` and `10vmin` css units.
 
 ```coffeescript
 10pt       == "10pt"
