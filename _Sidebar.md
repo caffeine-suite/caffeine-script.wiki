@@ -29,7 +29,7 @@
 * [[Smart Require]]
 * [[Class Definition]]
 * [[Comments]]
-* [[Comprehensions and Iterating]]
+* [[Comprehensions and Iteration]]
 * [[Control Structures]]
 * [[Destructuring]]
 * [[Existence Testing]]
