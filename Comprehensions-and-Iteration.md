@@ -10,5 +10,17 @@ Each iterates through the source container:
 ### Example
 
 ```coffeescript
-array value, index from myArray with value + 1
+myArray = 1 2 3
+
+# shallow-clone of myArray
+array myArray
+# > 1, 2, 3
+
+# new array with every value from myArray doubled
+array value from myArray with value * 2
+# > 2, 4, 6
+
+# new object where they keys and values are the values from myArray
+object myArray
+# > 1: 1, 2: 2, 3: 3
 ```
