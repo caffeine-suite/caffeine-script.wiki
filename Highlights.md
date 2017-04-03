@@ -7,3 +7,4 @@ Here are some of the more interesting features of CaffeineScript that set it apa
 * [[Modules and CommonJs]] streamlined integration
 * [[Strings]]
 * [[Binary Line Starts]]
+* [[Comprehensions and Iteration]]
