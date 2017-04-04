@@ -7,6 +7,28 @@ Each iterates through the source container:
 * find - stops when the desired result is found; returns the result from the last with-block
 * each - returns the source container
 
+### Conical Form
+
+```coffeescript
+# one-liner
+(array|object|each|find) [myV, [myK] from] mySource [into myExpression] [when myExpression] [with myExpression]
+
+# with-block
+(array|object|each|find) [myV, [myK] from] mySource [into myExpression] [when myExpression] 
+  # with-block
+  statements
+```
+
+```coffeescript
+# shallow clone
+array mySource
+array from mySource
+array v from mySource
+array v from mySource with v
+array v from mySource
+  v
+```
+
 ### Examples
 
 #### array
