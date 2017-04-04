@@ -7,6 +7,11 @@ Each iterates through the source container:
 * find - stops when the desired result is found; returns the result from the last with-block
 * each - returns the source container
 
+### array
+### object
+### array
+### array
+
 ### Conical Form
 
 ```coffeescript
@@ -73,18 +78,6 @@ object obj2 into obj1
 # > a: 1, b: 3, c: 3
 ```
 
-### Shallow Clone 
-
-```coffeescript
-# shallow clone
-array mySource
-array from mySource
-array v from mySource
-array v from mySource with v
-array v from mySource
-  v
-```
-
 ### Examples
 
 #### array
@@ -124,4 +117,33 @@ find value from myArray with if value > 2 then value
 # same, but return double the found-value
 find value from myArray when value > 2 with value * 2
 # > 6
+```
+
+#### Shallow Clone 
+
+```coffeescript
+# mySource can be an array or object
+
+# OUT: new array of all the values
+array mySource
+array from mySource
+array v from mySource
+array v from mySource with v
+array v from mySource
+  v
+
+# OUT: new object
+#   if mySource is an object
+#     with all the props from mySource
+#   if mySource is an array
+#     with all the values mapped to themselves
+#     i.e. all the values from the array are
+#     assigned with: out[value] = value
+object mySource
+object from mySource
+object v from mySource
+object v from mySource with v
+object v from mySource
+  v
+
 ```
