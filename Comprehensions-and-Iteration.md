@@ -11,10 +11,10 @@ Each iterates through the source container:
 
 ```coffeescript
 # one-liner
-(array|object|each|find) [myV, [myK] from] mySource [into myExpression] [when myExpression] [with myExpression]
+(array|object|each|find) [myV[, myK] from] mySource [into myExpression] [when myExpression] [with myExpression]
 
 # with-block
-(array|object|each|find) [myV, [myK] from] mySource [into myExpression] [when myExpression] 
+(array|object|each|find) [myV[, myK] from] mySource [into myExpression] [when myExpression] 
   # with-block
   statements
 ```
