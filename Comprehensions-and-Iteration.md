@@ -19,6 +19,29 @@ Each iterates through the source container:
   statements
 ```
 
+### Default with-block
+
+The default with-block always returns the current iteration's value:
+
+```coffeescript
+array user from users 
+# default: with user 
+```
+
+There is one special case, that follows the rule, but may not be expected. You can assign to the value-variable in the `when` expression and that, assigned value is what the default-with-block returns:
+
+```coffeescript
+# returns username for the first value with a username
+find v from users when v = v.username
+
+# returns an array of all usernames, skips values without usernames
+array v from users when v = v.username
+```
+
+### Sources
+
+### Shallow Clone 
+
 ```coffeescript
 # shallow clone
 array mySource
