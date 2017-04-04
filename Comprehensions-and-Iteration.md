@@ -43,6 +43,32 @@ array v from users when v.username
 
 ### Sources
 
+Sources can be `Arrays`, `Objects`, or false-ish. For false-ish values, the when and with blocks will never execute, but the following will be returned for array, object, find, and each, respectively: [], {}, undefined or, for each, the exact source-value passed in.
+
+### Into
+
+For `array`, `object`, or `each`, but not find, the `into` keyword can override the default return value and establish the object values are added to, in the case of `array` or `object`.
+
+```coffeescript
+# shall copy into another array
+arr1 = 1 2
+arr2 = 2 3
+array arr2 into arr1
+# EFFECT: modifies arr1
+# OUT: arr1 
+# > 1 2 2 3
+```
+
+```coffeescript
+# merge one object into another
+obj1 = a: 1, b: 2
+obj2 = b: 3, c: 3
+object obj2 into obj1
+# EFFECT: modifies obj1
+# OUT: obj1 
+# > a: 1, b: 3, c: 3
+```
+
 ### Shallow Clone 
 
 ```coffeescript
