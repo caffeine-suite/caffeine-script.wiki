@@ -9,8 +9,11 @@ Each iterates through the source container:
 
 ### array
 ### object
-### array
-### array
+
+NOTE: If the source is an array, the assigned-to key-values are the values read from the array, not the indices.
+
+### find
+### each
 
 ### Conical Form
 
