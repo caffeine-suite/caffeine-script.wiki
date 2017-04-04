@@ -43,7 +43,11 @@ array v from users when v.username
 
 ### Sources
 
-Sources can be `Arrays`, `Objects`, or false-ish. For false-ish values, the when and with blocks will never execute, but the following will be returned for array, object, find, and each, respectively: [], {}, undefined or, for each, the exact source-value passed in.
+Sources can be `Arrays`, `Objects`, or false-ish. 
+
+* array-source: values are the array entries, keys are the array indicies
+* object-source: keys and values are the object properties' keys and values. Iteration uses the `for (k in b) {}` method, so it includes own-properties and inherited-properties. To only iterate over own-properties, add a when-clause: `when source.hasOwnProperty key` 
+* false-ish values: `when` and `with` are not execute, but the following will be returned for array, object, find, and each, respectively: [], {}, undefined or, for each, the exact source-value passed in.
 
 ### Into
 
