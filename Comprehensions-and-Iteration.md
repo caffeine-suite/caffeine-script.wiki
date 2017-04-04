@@ -15,7 +15,7 @@ Each iterates through the source container:
 
 # with-block
 (array|object|each|find) [myV[, myK] from] mySource [into myExpression] [when myExpression] 
-  # with-block
+  # with-block goes here, last statement is the with-block return-value
   statements
 ```
 
