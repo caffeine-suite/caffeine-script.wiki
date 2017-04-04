@@ -34,8 +34,11 @@ There is one special case, that follows the rule, but may not be expected. You c
 # returns username for the first value with a username
 find v from users when v = v.username
 
-# returns an array of all usernames, skips values without usernames
+# returns all usernames, for values with usernames
 array v from users when v = v.username
+
+# returns all values that have usernames
+array v from users when v.username
 ```
 
 ### Sources
