@@ -7,8 +7,9 @@ Each iterates through the source container:
 * find - stops when the desired result is found; returns the result from the last with-block
 * each - returns the source container
 
-### Example
+### Examples
 
+#### array
 ```coffeescript
 myArray = 1 2 3
 
@@ -16,11 +17,33 @@ myArray = 1 2 3
 array myArray
 # > 1, 2, 3
 
-# new array with every value from myArray doubled
+# with double-values
 array value from myArray with value * 2
 # > 2, 4, 6
+```
 
+#### object
+
+```coffeescript
 # new object where they keys and values are the values from myArray
 object myArray
 # > 1: 1, 2: 2, 3: 3
+
+# with double-values
+object value from myArray with value * 2
+# > 1: 2, 2: 4, 3: 6
+```
+
+#### find
+```coffeescript
+# find the first value > 2
+find value from myArray when value > 2
+
+# same by using 'with'
+find value from myArray with if value > 2 then value
+# > 3
+
+# same, but return double the found-value
+find value from myArray when value > 2 with value * 2
+# > 6
 ```
