@@ -1,11 +1,4 @@
-### Tail `if`, `unless`, `while`, and `until`
-
-```coffeescript
-foo if bar     # if bar then foo
-foo unless bar # if !bar then foo
-foo while bar  # while bar do foo
-foo until bar  # while !bar do foo
-```
+Related: [[Comprehensions and Iteration]]
 
 ### Single Test: `if` and `unless`
 ```coffeescript
@@ -89,4 +82,15 @@ if foo
     1
   2
 # if foo(1) then 2
+```
+
+### Tail Forms: `if`, `unless`, `while`, and `until`
+
+There are four tail-forms available for enhanced code readability:
+
+```coffeescript
+foo if bar     # if bar then foo
+foo unless bar # if !bar then foo
+foo while bar  # while bar do foo
+foo until bar  # while !bar do foo
 ```
