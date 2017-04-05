@@ -150,3 +150,42 @@ object v from mySource
   v
 
 ```
+
+### No Tail-Form
+
+Unlike CoffeeScript, *tail-comprehensions are not supported*. They create too many ambiguities, IMO don't add significantly to readability, and CaffeineScript has an alternative one-liner-comprehension form using the `with` keyword. 
+
+One big problem with tail-comprehensions is this ambiguity:
+
+```coffeescript
+# CoffeeScript
+a = v for v in source
+
+# Q: is this:
+a = for v in source
+  v
+
+# or this?
+for v in source
+  a = v
+
+```
+
+ANSWER: CoffeeScript compiles it to the latter, which, unfortunately, is the least useful option.
+
+CaffeineScript, instead, allows a cleaner and clearer solution:
+
+```coffeescript
+# the two options are clearly different:
+a = array v in source with v
+array v in source with a = v
+```
+
+This is once case where having one extra token really helps. However, CaffeineScript gives you ways to streamline common cases:
+
+```coffeescript
+# all 3 are the same
+a = array v in source with v
+a = array v in source
+a = array source
+```
