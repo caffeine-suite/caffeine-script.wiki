@@ -20,6 +20,44 @@ unless foo then bar else baz
 # if !foo then bar else baz
 ```
 
+#### Return Values
+
+If and Unless return the value returned by their blocks. If there is not else-block and the test is false-for-if or true-for-unless, then `undefined` is returned.
+
+### Switch
+
+```coffeescript
+switch a
+when b then c
+when d
+  e
+else
+  f
+
+switch a
+  when b then c
+  else d
+```
+
+NOTE: unlike coffeescript, indentation is optional.
+
+#### Multi-Test Form
+
+As an alternative to if-then-else chains, you can use the switch-statement this way:
+
+```
+switch
+when testA then doA
+when testB then doB
+else elseC
+```
+
+Where testA and testB are arbitrary expressions.
+
+#### Return Values
+
+Switch statements return the values work just like if-statements: The executed then-statement's return value is returned. Also like if-statements, if there is not else-block and the else-block is what would be executed, `undefined` is returned.
+
 ### Basic Loops: `while` and `until`
 
 These give you direct access to JavaScript's basic looping construct: `while`. 
@@ -34,6 +72,10 @@ while foo
 unless foo do bar
 # while !foo do bar
 ```
+
+#### Return Values
+
+While and Until return the last value returned by their block. (coming soon)
 
 ### Disambiguation with Block Invocation
 
