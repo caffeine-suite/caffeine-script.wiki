@@ -18,12 +18,14 @@ color = #FF0  # <- #FF0 is a string
   Even #, ##, ###, /* and */.
 
   ##    
-    Which means, for the first time in any language I know, 
-    you can block-comment-out another block-comment.
+    Which means you can block-comment-out another block-comment.
 
     Can't do it in:
       C/C++, Java, JavaScript, Ruby, CoffeeScript, 
       Objective-C, Swift, Python, Perl...
+
+    Can kind-of do it Clojure. Clojure doesn't have true block-comments.
+    It's (comment ...) macro is nestable, but it can't contain arbitrary text.
 
 ##Also, this is a comment
 ##      This is a comment
