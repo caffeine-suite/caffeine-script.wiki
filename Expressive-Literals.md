@@ -3,3 +3,5 @@ CaffeineScript's powerful, expressive literal syntax allows you to construct com
 * [[Array Literals]]
 * [[Object Literals]]
 * [[String Literals]]
+* Object [[Structuring]]
+* Object and Array [[Destructuring]] 
