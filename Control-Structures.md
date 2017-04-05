@@ -7,7 +7,7 @@ foo while bar  # while bar do foo
 foo until bar  # while !bar do foo
 ```
 
-### If, Unless
+### Single Test: `if` and `unless`
 ```coffeescript
 if foo then bar
 if foo then bar else baz
@@ -24,7 +24,7 @@ unless foo then bar else baz
 
 If and Unless return the value returned by their blocks. If there is not else-block and the test is false-for-if or true-for-unless, then `undefined` is returned.
 
-### Switch
+### Multi-Test: `switch`
 
 ```coffeescript
 switch a
