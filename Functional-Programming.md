@@ -7,6 +7,5 @@ Pure-functional programming has zero side-effects. Functional Oriented programmi
 ### CaffeineScript Enhancements for Enhanced Functional Programming
 * [[Everything Returns a Value]]
 * [[Smart This-Binding]] helps bridge the Fp-Oo gap
-* [[Comprehensions and Iteration]]
-* [[Structuring]] and [[Destructuring]]
-* [[Expressive Literals]]
+* [[Comprehensions and Iteration]] allows you to express complex 'loops' in a declarative, functional way
+* [[Expressive Literals]], including [[Structuring]] and [[Destructuring]] allow you to construct and disassemble complex data-structures with little or now imperative code
