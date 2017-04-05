@@ -76,13 +76,13 @@ Sources can be `Arrays`, `Objects`, or false-ish.
 * false-ish values: `when` and `with` are not execute, but the following will be returned for array, object, find, and each, respectively: [], {}, undefined or, for each, the exact source-value passed in.
 
 Examples:
-* If mySource is an array like `[57 12 92]`
-  * myValue is the value of each element: `57, 12, 92`
-  * myKey is the index of each element: `0, 1, 2`
-* If mySource is an object like: `a:57, b:12, c:92`
-  * myValue is the value of each property: `57, 12, 92`
-  * myKey is the name of each property: `:a, :b, :c`
-* A false-ish mySource is treated like an empty array: `[]`
+* If `mySource` is an array like `[57 12 92]`
+  * `myValue` is the value of each element: `57, 12, 92`
+  * `myKey` is the index of each element: `0, 1, 2`
+* If `mySource` is an object like: `a:57, b:12, c:92`
+  * `myValue` is the value of each property: `57, 12, 92`
+  * `myKey` is the name of each property: `:a, :b, :c`
+* A false-ish `mySource` is treated like an empty array: `[]`
 
 ### Default with-block
 
