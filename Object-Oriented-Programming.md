@@ -1,4 +1,4 @@
-### CaffeineScript Enhancements for Improved OO
+### CaffeineScript Enhancements for Enhanced Object Oriented Programming
 * Powerful [[Class Definition]]
 * [[Automatic This-Binding]]
 * [[Class Post-Create]]
