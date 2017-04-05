@@ -38,7 +38,7 @@ class JsonParser extends &BabelBridge.Parser
     _:      /\ +/
 ```
 
-### Enhancements to JavaScript that Support a Declarative Style 
+### CaffeineScript Enhancements that Support Declarative Programming 
 * [[Class Definition]] which allow method invocation as well as declaration
 * [[Blocks Instead of Brackets]]
 * [[Object Literals]]
