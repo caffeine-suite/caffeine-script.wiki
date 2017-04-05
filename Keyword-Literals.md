@@ -4,5 +4,4 @@ They are:
 * undefined
 * true
 * false
-* NaN
 * global
