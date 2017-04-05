@@ -9,3 +9,4 @@ Pure-functional programming has zero side-effects. Functional Oriented programmi
 * [[Smart This-Binding]] helps bridge the Fp-Oo gap
 * [[Comprehensions and Iteration]]
 * [[Structuring]] and [[Destructuring]]
+* [[Expressive Literals]]
