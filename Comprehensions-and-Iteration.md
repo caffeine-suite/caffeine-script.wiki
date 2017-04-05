@@ -9,22 +9,34 @@ Each iterates through the source container:
 * `find` - stops when the desired result is found; returns the result from the last with-block
 * `each` - returns the source container
 
-### array
-### object
+### Basic Examples
 
-NOTE: If the source is an array, the assigned-to key-values are the values read from the array, not the indices.
+```
+# new array with everything doubled
+array v from 1 2 3   with v * 2 # > [2, 4, 6]
+array v from a:1 b:2 with v * 2 # > [2, 4]
 
-### find
-### each
+# new object with every property-value doubled
+object v from 1 2 3   with v * 2  # > 0: 2, 1: 4, 2: 6
+object v from a:1 b:2 with v * 2  # > a: 2, b: 4
+
+# find and return the first value in source > 2
+find v in 1 2 3 2      when v > 2 # > 3
+find v in a:1 b:4, c:1 when v > 2 # > 4
+
+# each
+each v in 1 2 3 do console.log v  # > [1, 2, 3]
+# and logs each number to the console
+```
 
 ### Conical Form
 
 ```coffeescript
 # one-liner
-(array|object|each|find) [myV[, myK] from] mySource [into myExpression] [when myExpression] [with myExpression]
+(array|object|each|find) [myValue[, myKey] from] mySource [into myExpression] [when myExpression] [with myExpression]
 
 # with-block
-(array|object|each|find) [myV[, myK] from] mySource [into myExpression] [when myExpression] 
+(array|object|each|find) [myValue[, myKey] from] mySource [into myExpression] [when myExpression] 
   # with-block goes here, last statement is the with-block return-value
   statements
 ```
