@@ -4,8 +4,8 @@ Related: [[Declarative Programming]]
 
 Pure-functional programming has zero side-effects. Functional Oriented programming attempts to minimize side-effects, but uses them where it makes sense. In other words, in an imperative language, it's programming in a mostly-functional style.
 
-### CaffeineScript Enhancements for Enhanced Functional Programming
+### CaffeineScript Enhancements for Functional Oriented Programming
 * [[Everything Returns a Value]]
-* [[Smart This-Binding]] helps bridge the Fp-Oo gap
+* [[Smart This-Binding]] helps bridge the FOP-OOP gap
 * [[Comprehensions and Iteration]] allows you to express complex 'loops' in a declarative, functional way
 * [[Expressive Literals]], including [[Structuring]] and [[Destructuring]] allow you to construct and disassemble complex data-structures with little or now imperative code
