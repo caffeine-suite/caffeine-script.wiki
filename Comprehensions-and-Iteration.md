@@ -193,16 +193,16 @@ CaffeineScript, instead, allows a cleaner and clearer solution:
 
 ```coffeescript
 # the two options are clearly different:
-a = array v in source with v
-array v in source with a = v
+a = array v from source with v
+array v from source with a = v
 ```
 
 This is once case where having one extra token really helps. However, CaffeineScript gives you ways to streamline common cases:
 
 ```coffeescript
 # all 3 are the same
-a = array v in source with v
-a = array v in source
+a = array v from source with v
+a = array v from source
 a = array source
 ```
 
@@ -212,3 +212,18 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 
 * `with` is semantically identical to `do`
 * `from` is semantically identical to `in`
+
+The preferred usages are:
+
+```coffeescript
+# declarative language:
+array ... from ... with
+object ... from ... with
+
+# each isn't declarative anyway
+each ... in ... do 
+
+# find-in is better english (can a grammar expert tell me why???)
+find ... in ... when ... do  # using 'when'
+find ... in ... with         # not using 'when'
+```
