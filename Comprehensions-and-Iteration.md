@@ -224,6 +224,5 @@ object ... from ... with
 each ... in ... do 
 
 # find-in is better english (can a grammar expert tell me why???)
-find ... in ... when ... do  # using 'when'
-find ... in ... with         # not using 'when'
+find ... in ... with
 ```
