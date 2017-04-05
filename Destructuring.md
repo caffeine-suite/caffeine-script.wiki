@@ -123,11 +123,11 @@ Engine extract Core, Elements.Base
 
 #### Pathing and Refactoring
 
-Consider two lines of Caf vs CS. Each pair is logically the same before/after of a simple refactor. The Caf refactor is trivial while the CS one is complex and error prone.
+Consider two lines of Caf vs CS. Each pair is logically the same before/after of a simple refactor. The Caf refactor is trivial while the CS one is complex and error prone. The goal of the refactor is to extract Core from Engine in addition to the Elements.
 
 ```coffeescript
 # CaffeineScript
-Engine .             Elements extract Base, Bitmap # before
+Engine.Elements               extract Base, Bitmap # before
 Engine extract Core, Elements extract Base, Bitmap # after
 
 # CoffeeScript
