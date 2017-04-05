@@ -205,3 +205,10 @@ a = array v in source with v
 a = array v in source
 a = array source
 ```
+
+### Aliases: `with/do` and `in/from`
+
+Solely for the purpose of readability, two of the keywords have semantically-identical aliases:
+
+* `with` is semantically identical to `do`
+* `from` is semantically identical to `in`
