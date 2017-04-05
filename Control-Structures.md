@@ -22,7 +22,9 @@ unless foo then bar else baz
 
 ### Basic Loops: `while` and `until`
 
-These give you direct access to JavaScript's basic looping construct: `while`.
+These give you direct access to JavaScript's basic looping construct: `while`. 
+
+COMING SOON: These blocks will define scopes, just like the Caffeine-Specific [[Comprehensions and Iteration]]. See also: [[Scoping]].
 
 ```coffeescript
 while foo do bar
