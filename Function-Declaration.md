@@ -1,3 +1,0 @@
-Related: [[Function Definition]]
-
-### TODO
