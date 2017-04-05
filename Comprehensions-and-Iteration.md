@@ -216,11 +216,21 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 
 ### English and Preferred Keywords
 
-* When using `array value, index from source with ...`, think:
-  * return a new `array`
+* `array value, index from source with ...` is short for the following English:
+  * Return a new `array`
   * using each `value` and `index`
   * `from source` 
   * to compute each new element `with ...`
+* `object value, key from source with ...` is short for the following English:
+  * Return a new `object`
+  * using each `value` and `key`
+  * `from source` 
+  * to compute each new property-value `with ...`
+* `each value, index in source do ...` is short for the following English:
+  * for `each value` and `index in source`, `do ...`
+
+* `find value in source when ...` is short for the following English:
+  * `find` the first `value` `in source` `when ...` is true
 
 ```coffeescript
 # declarative language:
