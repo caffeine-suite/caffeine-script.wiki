@@ -45,5 +45,6 @@ This is github's CoffeeScript syntax highlighting. It's close enough to help, I 
 * [[String Literals]]
 * [[Object Literals]]
 * [[Array Literals]]
+* [[Comments]]
 
 
