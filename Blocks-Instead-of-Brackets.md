@@ -1,5 +1,12 @@
 This is one of CaffeineScript's primary strategies for [[eliminating bracket-matching]].
 
+## Features Using Blocks
+* [[String Literals]]
+* [[Object Literals]]
+* [[Array Literals]]
+* [[Comments]]
+* [[Function Invocation]]
+
 ### Parsing Blocks
 
 Incidentally, I had to invent my own parser to do this. Learn more: [BabelBridge](https://github.com/shanebdavis/babel-bridge-js).
@@ -40,11 +47,5 @@ log []
 #### Syntax Highlighting Note
 
 This is github's CoffeeScript syntax highlighting. It's close enough to help, I think, but please excuse when it is wrong for CaffeineScript. I look forward to github syntax highlighting support for CaffeineScript! If you, like me, want to see custom syntax highlighting supported on GitHub, contribute to this [GitHub conversation](https://github.com/github/linguist/issues/2598).
-
-## Features Using Blocks
-* [[String Literals]]
-* [[Object Literals]]
-* [[Array Literals]]
-* [[Comments]]
 
 
