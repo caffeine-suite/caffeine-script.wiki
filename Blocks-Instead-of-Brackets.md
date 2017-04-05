@@ -13,7 +13,7 @@ Div
 ```
 
   
-#### Block [[Strings]]
+#### Block [[String Literals]]
 ```coffeescript
 log ""
   The rest of this indented area is in the string.
