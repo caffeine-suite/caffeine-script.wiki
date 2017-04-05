@@ -1,4 +1,4 @@
-Related: [[Function Declaration]]
+Related: [[Function Definition]]
 
 ### Explicit Function Invocation
 
