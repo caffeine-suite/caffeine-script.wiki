@@ -24,9 +24,8 @@ object v from a:1 b:2    with v * 2           # > a: 2, b: 4
 find v   in 1 2 3 2      when v > 2           # > 3
 find v   in a:1 b:4 c:1  when v > 2           # > 4
 
-# each
+# logs each number to the console
 each v   in 1 2 3        do console.log v     # > [1, 2, 3]
-# and logs each number to the console
 ```
 
 ### Conical Form
