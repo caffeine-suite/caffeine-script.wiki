@@ -42,7 +42,8 @@ log []
 This is github's CoffeeScript syntax highlighting. It's close enough to help, I think, but please excuse when it is wrong for CaffeineScript. I look forward to github syntax highlighting support for CaffeineScript! If you, like me, want to see custom syntax highlighting supported on GitHub, contribute to this [GitHub conversation](https://github.com/github/linguist/issues/2598).
 
 ## Features Using Blocks
-* [[Strings]]
-* [[Array and Object Literals]]
+* [[String Literals]]
+* [[Object Literals]]
+* [[Array Literals]]
 
 
