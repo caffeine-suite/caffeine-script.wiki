@@ -15,14 +15,18 @@ color = #FF0  # <- #FF0 is a string
 ##
   Everything indented after a double ## is a comment.
   
-  Even #, ##, ###.
+  Even #, ##, ###, /* and */.
 
   ##    
     Which means, for the first time in any language I know, 
     you can block-comment-out another block-comment.
 
-##This is a comment
-## This is a comment
+    Can't do it in:
+      C/C++, Java, JavaScript, Ruby, CoffeeScript, 
+      Objective-C, Swift, Python, Perl...
+
+##Also, this is a comment
+##      This is a comment
 ##This
   and this
   are comments.
