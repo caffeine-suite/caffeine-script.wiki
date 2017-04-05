@@ -2,7 +2,7 @@ They are:
 
 * null
 * undefined
-* true, yes, on
-* false, no, off
+* true
+* false
 * NaN
 * global
