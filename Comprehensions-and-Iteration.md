@@ -30,6 +30,24 @@ find   v in a:1 b:4 c:1  when v > 2           # > 4
 each   v in 1 2 3        do console.log v     # > [1, 2, 3]
 ```
 
+### Comprehensions Translated to English
+
+* `array value, index from source with ...` is short for the following English:
+  * Return a new `array`
+  * using each `value` and `index`
+  * `from source` 
+  * to compute each new element `with ...`
+* `object value, key from source with ...` is short for the following English:
+  * Return a new `object`
+  * using each `value` and `key`
+  * `from source` 
+  * to compute each new property-value `with ...`
+* `each value, index in source do ...` is short for the following English:
+  * for `each value` and `index in source`, `do ...`
+
+* `find value in source when ...` is short for the following English:
+  * `find` the first `value` `in source` `when ...` is true
+
 ### Conical Form
 
 ```coffeescript
@@ -213,24 +231,7 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 * `with` is semantically identical to `do`
 * `from` is semantically identical to `in`
 
-
-### English and Preferred Keywords
-
-* `array value, index from source with ...` is short for the following English:
-  * Return a new `array`
-  * using each `value` and `index`
-  * `from source` 
-  * to compute each new element `with ...`
-* `object value, key from source with ...` is short for the following English:
-  * Return a new `object`
-  * using each `value` and `key`
-  * `from source` 
-  * to compute each new property-value `with ...`
-* `each value, index in source do ...` is short for the following English:
-  * for `each value` and `index in source`, `do ...`
-
-* `find value in source when ...` is short for the following English:
-  * `find` the first `value` `in source` `when ...` is true
+### Preferred Keywords
 
 ```coffeescript
 # declarative language:
