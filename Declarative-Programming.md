@@ -43,3 +43,4 @@ class JsonParser extends &BabelBridge.Parser
 * [[Blocks Instead of Brackets]]
 * [[Object Literals]]
 * [[Array Literals]]
+* [[String Literals]]
