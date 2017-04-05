@@ -38,7 +38,7 @@
 * [[Object Literals]]
 * [[Operators]]
 * [[Regular Expressions]]
-* [[Strings]]
+* [[String Literals]]
 * [[Structuring]]
 
 # Migration
