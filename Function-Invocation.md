@@ -1,3 +1,5 @@
+Related: [[Function Declaration]]
+
 ### Explicit Function Invocation
 
 ```coffeescript
