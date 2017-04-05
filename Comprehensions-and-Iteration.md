@@ -67,7 +67,15 @@ CaffeineScript's comprehensions are designed to be streamlined versions of Engli
   statements
 ```
 
-#### mySource
+### Sources
+
+Sources can be `Arrays`, `Objects`, or false-ish. 
+
+* array-source: values are the array entries, keys are the array indicies
+* object-source: keys and values are the object properties' keys and values. Iteration uses the `for (k in b) {}` method, so it includes own-properties and inherited-properties. To only iterate over own-properties, add a when-clause: `when source.hasOwnProperty key` 
+* false-ish values: `when` and `with` are not execute, but the following will be returned for array, object, find, and each, respectively: [], {}, undefined or, for each, the exact source-value passed in.
+
+Examples:
 * If mySource is an array like `[57 12 92]`
   * myValue is the value of each element: `57, 12, 92`
   * myKey is the index of each element: `0, 1, 2`
@@ -97,14 +105,6 @@ array v from users when v = v.username
 # returns all values that have usernames
 array v from users when v.username
 ```
-
-### Sources
-
-Sources can be `Arrays`, `Objects`, or false-ish. 
-
-* array-source: values are the array entries, keys are the array indicies
-* object-source: keys and values are the object properties' keys and values. Iteration uses the `for (k in b) {}` method, so it includes own-properties and inherited-properties. To only iterate over own-properties, add a when-clause: `when source.hasOwnProperty key` 
-* false-ish values: `when` and `with` are not execute, but the following will be returned for array, object, find, and each, respectively: [], {}, undefined or, for each, the exact source-value passed in.
 
 ### Into
 
