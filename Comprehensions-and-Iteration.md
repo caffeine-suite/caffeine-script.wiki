@@ -32,20 +32,24 @@ each   v in 1 2 3        do console.log v     # > [1, 2, 3]
 
 ### Comprehensions Translated to English
 
-* `array value, index from source with ...` is short for the following English:
-  * Return a new `array`
+CaffeineScript's comprehensions are designed to be streamlined versions of English-language sentences.
+
+* `array value, index from source with ...`
+  * create a new `array`
   * using each `value` and `index`
   * `from source` 
   * to compute each new element `with ...`
-* `object value, key from source with ...` is short for the following English:
-  * Return a new `object`
+
+* `object value, key from source with ...`
+  * create a new `object`
   * using each `value` and `key`
   * `from source` 
   * to compute each new property-value `with ...`
-* `each value, index in source do ...` is short for the following English:
+
+* `each value, index in source do ...`
   * for `each value` and `index in source`, `do ...`
 
-* `find value in source when ...` is short for the following English:
+* `find value in source when ...`
   * `find` the first `value` `in source` `when ...` is true
 
 ### Conical Form
