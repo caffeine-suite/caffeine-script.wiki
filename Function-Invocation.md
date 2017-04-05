@@ -8,10 +8,24 @@ Math.random()  # functions with no params must be invoked this way
 ```
 
 ### Implicit, One-Line Function Invocation
-Any value, (b) following a value, (a) is treated as a function invocation where (a) is the function and (b) is the argument.
+Any value, A, followed by a value, B, after it on the same line is treated as a function invocation: A(B).
 
 ```coffeescript
 Math.round 123.456
+```
+
+Any value, A, can also be followed by a Value-List, to pass more than one parameter to the function invocation:
+
+```coffeescript
+# explicit value list
+Math.round 123.456, 0.1
+```
+
+Last, commas are optional after [[atomic literals]] (strings, numbers, ...):
+
+```coffeescript
+# implicit value list
+Math.round 123.456  0.1
 ```
 
 ### Implicit Block Function Invocation
