@@ -24,7 +24,7 @@ unless foo then bar else baz
 
 These give you direct access to JavaScript's basic looping construct: `while`. 
 
-COMING SOON: These blocks will define scopes, just like the Caffeine-Specific [[Comprehensions and Iteration]]. See also: [[Scoping]].
+COMING SOON: These blocks will define scopes, just like the Caffeine-Specific [[Comprehensions and Iteration]]. See also: [[Scopes]].
 
 ```coffeescript
 while foo do bar
