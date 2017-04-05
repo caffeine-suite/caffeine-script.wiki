@@ -17,6 +17,7 @@
 * [[Everything Returns a Value]]
 * [[Modules and CommonJS]]
 * [[Scopes]]
+* [[Optional Commas]]
 
 # Opinion
 * [[Good Design and Programming Languages]]
