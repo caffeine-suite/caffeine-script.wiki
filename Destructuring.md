@@ -25,7 +25,7 @@ Examples
 # a == 10, b == 20
 ```
 
-NOTE: CoffeeScript destructuring features which are not supported by JavaScript, `[a..., b] = c`, are *not supported*. (yet)
+NOTE: CoffeeScript destructuring features which are not supported by JavaScript, e.g. ellipsis on a non-last array element: `[a..., b] = c`, are *not supported* in CaffeineScript either... yet.
 
 ## Destructuring with `extract` - Caffeine-Script Style
 (COMING SOON)
