@@ -10,6 +10,6 @@ Value-Lists primarily show up in [[Array Literals]], [[Object Literals]], and [[
 
 ```
 a = 1 2 3
-b = red: #f00  green: :#0f0
+b = red: #f00  green: #0f0  blue: #00f
 c = functionTaking4Strings :the :quick :brown :fox
 ```
