@@ -1,6 +1,6 @@
-These defined scopes:
+These define scopes:
 
-* [[Function Declaration]]
-* [[Class Declaration]]
+* [[Function Definition]]
+* [[Class Definition]]
 * [[Comprehensions and Iteration]]
-* `while` and `until` loops - see: [[Control Structures]]
+* `while` and `until` loops - see: [[Control Structures]] (coming soon)
