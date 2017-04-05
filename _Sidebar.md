@@ -36,6 +36,8 @@
 * [[Function Declaration]]
 * [[Function Invocation]]
 * [[Keywords]]
+* [[Keyword Literals]]
+* [[Number Literals]]
 * [[Object Literals]]
 * [[Operators]]
 * [[Regular Expressions]]
