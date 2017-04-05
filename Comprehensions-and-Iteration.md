@@ -213,15 +213,23 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 * `with` is semantically identical to `do`
 * `from` is semantically identical to `in`
 
-The preferred usages are:
+
+### English and Preferred Keywords
+
+* When using `array value, index from source with ...`, think:
+  * return a new `array`
+  * using each `value` and `index`
+  * `from source` 
+  * to compute each new element `with ...`
 
 ```coffeescript
 # declarative language:
 array ... from ... with
 object ... from ... with
 
-# each isn't declarative anyway
-each ... in ... do 
+# 'do' suggests there is a side-effect 
+# (otherwise, each is probably the wrong choice)
+each ... in/from ... do 
 
 # find-in is better english (can a grammar expert tell me why???)
 find ... in ... with
