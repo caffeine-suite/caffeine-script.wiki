@@ -67,6 +67,14 @@ CaffeineScript's comprehensions are designed to be streamlined versions of Engli
   statements
 ```
 
+* If mySource is an array like `[57 12 92]`
+  * myValue is the value of each element: `57, 12, 92`
+  * myKey is the index of each element: `0, 1, 2`
+* If mySource is an object like: `a:57, b:12, c:92`
+  * myValue is the value of each property: `57, 12, 92`
+  * myKey is the name of each property: `:a, :b, :c`
+* A false-ish mySource is treated like an empty array: `[]`
+
 ### Default with-block
 
 The default with-block always returns the current iteration's value:
