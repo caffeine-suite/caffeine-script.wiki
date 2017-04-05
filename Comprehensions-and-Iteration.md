@@ -235,6 +235,9 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 
 ```coffeescript
 # declarative language:
+# 'from' is preferred because it suggests the values and keys are 
+#   coming 'from' somewhere and going 'to' somewhere
+# 'with' is preferred because it suggests, ideally, it should be side-effect-free
 array ... from ... with
 object ... from ... with
 
@@ -244,4 +247,5 @@ each ... in/from ... do
 
 # find-in is better english (can a grammar expert tell me why???)
 find ... in ... with
+find ... in ... when ... do
 ```
