@@ -1,3 +1,3 @@
-Related: [[Function Invocation]]
+Related: [[Function Definition]]
 
 ### TODO
