@@ -24,9 +24,9 @@ color = #FF0  # <- #FF0 is a string
       C/C++, Java, JavaScript, Ruby, CoffeeScript, 
       Objective-C, Swift, Python, Perl...
 
-    Can kind-of do it Clojure, but it doesn't have true block-comments.
-    Clojure's (comment ...) macro is nestable, but it can't contain arbitrary text.
-    Still, macros are cool. Kudos to Clojure for a cleaver combination of macros and comments.
+    Can kind-of do it Clojure, but it doesn't have true block-comments. Clojure's 
+    (comment ...) macro is nestable, but it can't contain arbitrary text. Still, 
+    macros are cool. Kudos to Clojure for a cleaver combination of macros and comments.
 
 ##Also, this is a comment
 ##      This is a comment
