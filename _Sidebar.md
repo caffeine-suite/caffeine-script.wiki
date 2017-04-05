@@ -7,7 +7,7 @@
 
 # Best of JavaScript, Even Better
 * [[Dynamic Typing]]
-* [[Functional Programming]]
+* [[Functional Oriented Programming]]
 * [[Object Oriented Programming]]
 * [[Declarative Programming]]
 
