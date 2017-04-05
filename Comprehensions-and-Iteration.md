@@ -67,6 +67,7 @@ CaffeineScript's comprehensions are designed to be streamlined versions of Engli
   statements
 ```
 
+#### mySource
 * If mySource is an array like `[57 12 92]`
   * myValue is the value of each element: `57, 12, 92`
   * myKey is the index of each element: `0, 1, 2`
