@@ -7,7 +7,5 @@ Here are some of the more interesting features of CaffeineScript that set it apa
 * [[Structuring]] and [[Destructuring]]
 * Elegant and streamlined [[Modules and CommonJs]] support
 * Powerful [[Comprehensions and Iteration]]
-* Expressive Literals
-  * [[Array Literals]]
-  * [[Object Literals]]
-  * [[String Literals]]
+* [[Expressive Literals]]
+
