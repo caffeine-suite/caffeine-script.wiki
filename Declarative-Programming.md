@@ -11,9 +11,7 @@ Facebook's [React](https://facebook.github.io/react/) and Imikimi's [ArtReact](h
 Declarative programming in an imperative language like JavaScript typically take the form of embedded DSLs. [BabelBridge](https://github.com/shanebdavis/babel-bridge-js) is a DSL for writing parsers. Below is an example of a complete Json parser using BabelBridge, written in CaffeineScript.
 
 ```coffeescript
-import &BabelBridge
-
-class JsonParser extends Parser
+class JsonParser extends &BabelBridge.Parser
 
   @rule
     root: :array :object
