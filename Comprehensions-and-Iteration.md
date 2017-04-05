@@ -52,6 +52,9 @@ CaffeineScript's comprehensions are designed to be streamlined versions of Engli
 * `find value in source when ...`
   * `find` the first `value` `in source` `when ...` is true
 
+* `find value in source when ... do ...`
+  * `find` the first `value` `in source` `when ...` is true and `do ...`
+
 ### Conical Form
 
 ```coffeescript
