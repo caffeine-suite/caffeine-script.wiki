@@ -161,7 +161,8 @@ One big problem with tail-comprehensions is this ambiguity:
 # CoffeeScript
 a = v for v in source
 
-# Q: is this:
+# QUESTION: Does CoffeeScript compile the previous line
+# to this:
 a = for v in source
   v
 
