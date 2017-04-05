@@ -11,7 +11,7 @@ Each iterates through the source container:
 
 ### Basic Examples
 
-```
+```coffeescript
 # new array with everything doubled
 array v from 1 2 3   with v * 2 # > [2, 4, 6]
 array v from a:1 b:2 with v * 2 # > [2, 4]
