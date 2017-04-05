@@ -25,7 +25,7 @@ color = #FF0  # <- #FF0 is a string
 ## This is a comment
 ##This
   and this
-  is a comment.
+  are comments.
 ```
 
 ###
