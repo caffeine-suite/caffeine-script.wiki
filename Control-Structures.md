@@ -45,10 +45,15 @@ NOTE: unlike coffeescript, indentation is optional.
 
 As an alternative to if-then-else chains, you can use the switch-statement this way:
 
-```
+```coffeescript
 switch
 when testA then doA
 when testB then doB
+else elseC
+
+# same as
+if testA then doA
+else if testB then doB
 else elseC
 ```
 
