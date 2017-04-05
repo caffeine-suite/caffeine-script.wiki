@@ -34,7 +34,7 @@
 * [[Control Structures]]
 * [[Destructuring]]
 * [[Existence Testing]]
-* [[Function Declaration]]
+* [[Function Definition]]
 * [[Function Invocation]]
 * [[Keywords]]
 * [[Keyword Literals]]
