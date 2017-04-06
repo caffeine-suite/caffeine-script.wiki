@@ -65,6 +65,24 @@ It maximizes your productivity, blah, blah. But does it really? (yes, I think so
 
 Who cares! It's lean, agile and fun! And you can do cool things like this:
 
+##### powerful comprehensions & iteration
+
+```coffeescript
+foundValue = find v in myNumberArray when v > 2
+```
+
+```javascript
+let i, foundValue = undefined;
+
+for (i = 0; i < myNumberArray.length; i++) {
+  let v = myNumberArray[i];
+  if (v > 2) {
+    foundValue = v;
+    break;
+  }
+}
+```
+
 ##### streamlined modules
 
 ```coffeescript
