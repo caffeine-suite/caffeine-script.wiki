@@ -1,3 +1,5 @@
+TODO: merge with [[Measuring Tokens]]
+
 I'm still refining what I consider a token. Strictly, it's what the tokenizer of a parser recognizes, but depending on how you write your tokenizer, you can alter the count.
 
 The edge cases below could be parsed by a tokenizer either way.
