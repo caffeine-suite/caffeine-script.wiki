@@ -1,5 +1,5 @@
 
-### Token-Counting Benefits
+### Counting Tokens instead of Lines for Code-Size
 
 * simple, easy rule to apply
 * the token-count is roughly proportional to the effort it takes to read and refactor the code
