@@ -1,3 +1,5 @@
+TODO: merge with [[Counting Tokens]]
+
 ### Token-Counting Benefits
 
 * simple, easy rule to apply
