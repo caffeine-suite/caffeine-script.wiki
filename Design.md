@@ -62,7 +62,7 @@ My overriding programming goal is therefore intentionally simple:
 
 #### Token-Cost Accounting
 
-TODO: merge with [[Measuring Tokens]]
+TODO: merge with [[Counting Tokens]]
 
 I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts. It enables us to make objective choices and have objective conversations about code quality. The qualification 'without sacrificing clarity' *is* subjective, though. How much reduction is too much is question of language-brain-fit, and it'll be different for everyone. That's OK. Choose the language that fits your brain.
 
