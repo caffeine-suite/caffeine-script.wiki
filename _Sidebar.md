@@ -22,6 +22,7 @@
 # Opinion
 * [[Good Design and Programming Languages]]
 * [[Static Typing]]
+* [[Counting Tokens]]
 
 # Reference
 * [[Array Literals]]
