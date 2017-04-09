@@ -5,6 +5,9 @@
 * [[Design]]
 * [[Highlights]]
 
+# CaffeineMC
+* [CaffineMC Wiki](https://github.com/shanebdavis/caffeine-mc/wiki)
+
 # Best of JavaScript, Even Better
 * [[Dynamic Typing]]
 * [[Functional Oriented Programming]]
