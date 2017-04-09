@@ -6,7 +6,11 @@
 * [[Highlights]]
 
 # CaffeineMC
-* [CaffineMC Wiki](https://github.com/shanebdavis/caffeine-mc/wiki)
+* [Caffeine Metacompiler](https://github.com/shanebdavis/caffeine-mc/wiki)
+* [caf commandline tool](https://github.com/shanebdavis/caffeine-mc/wiki/caf-commandline-tool)
+* [webpack loader](https://github.com/shanebdavis/caffeine-mc/wiki/webpack-loader)
+* [NODEjs loader](https://github.com/shanebdavis/caffeine-mc/wiki/nodejs-loader)
+* [Interactive Shell](https://github.com/shanebdavis/caffeine-mc/wiki/interactive-shell)
 
 # Best of JavaScript, Even Better
 * [[Dynamic Typing]]
