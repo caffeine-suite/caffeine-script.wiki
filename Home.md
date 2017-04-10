@@ -1,5 +1,5 @@
 ![logo](https://raw.githubusercontent.com/wiki/shanebdavis/caffeine-script/CaffeineScriptLogo.png)
-# Programming with Caffeine
+# Programming with Caffeine [![Build Status](https://travis-ci.org/shanebdavis/caffeine-script.svg?branch=master)](https://travis-ci.org/shanebdavis/caffeine-script)
 
 CaffeineScript is designed to make programming more wonderful, code more beautiful and programmers more productive. It is a lean, high-level language that empowers you to get the most out of JavaScript.
 
@@ -64,24 +64,6 @@ CaffeineScript is working and usable. The semantics are still shifting as I impl
 It maximizes your productivity, blah, blah. But does it really? (yes, I think so)
 
 Who cares! It's lean, agile and fun! And you can do cool things like this:
-
-##### powerful comprehensions & iteration
-
-```coffeescript
-foundValue = find v in myNumberArray when v > 2
-```
-
-```javascript
-let i, foundValue = undefined;
-
-for (i = 0; i < myNumberArray.length; i++) {
-  let v = myNumberArray[i];
-  if (v > 2) {
-    foundValue = v;
-    break;
-  }
-}
-```
 
 ##### streamlined modules
 
