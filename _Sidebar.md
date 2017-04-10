@@ -7,7 +7,7 @@
 
 # CaffeineMC
 * [Caffeine Metacompiler](https://github.com/shanebdavis/caffeine-mc/wiki)
-* [caf commandline tool](https://github.com/shanebdavis/caffeine-mc/wiki/caf-commandline-tool)
+* [caf command-line tool](https://github.com/shanebdavis/caffeine-mc/wiki/caf-command-line-tool)
 * [webpack loader](https://github.com/shanebdavis/caffeine-mc/wiki/webpack-loader)
 * [NODEjs loader](https://github.com/shanebdavis/caffeine-mc/wiki/nodejs-loader)
 * [Interactive Shell](https://github.com/shanebdavis/caffeine-mc/wiki/interactive-shell)
