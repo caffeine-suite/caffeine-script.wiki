@@ -1,5 +1,5 @@
 ### CaffeineScript Enhancements for Object Oriented Programming
 * Powerful [[Class Definition]]
-* [[Automatic This-Binding]]
+* [[Smart This-Binding]]
 * [[Class Post-Create]]
 * [[Mixins]]
