@@ -1,4 +1,4 @@
-Related: [[Functional Programming]]
+Related: [[Functional Oriented Programming]]
 
 ### What is Declarative Programming?
 
