@@ -22,6 +22,12 @@ I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/w
 
 Personally, I write tests and code in alternating order, not necessarily tests-first. What's important is that the testing framework keeps pace with my code and has high, but not necessarily 100% coverage. Getting those last few percent coverage can be very time-costly and it doesn't actually guarantee I've tested everything. Therefor, 100% coverage isn't cost-effective, and can actually be dangerous: high cost, little value, and a false sense of security, much like static typing actually.
 
+### But Dynamic Typing Doesn't Scale, Right?
+
+Projects at scale need structure. Dynamically typed languages don't enforce a structure and therefor big projects can run amok. However, just because the language doesn't enforce a structure doesn't mean you can't use structure. I'm currently maintaining two massive, fully dynamically typed projects: The [ArtSuite](https://github.com/imikimi/art-suite/wiki) and all the libraries to build CaffeineScript itself. With classes, modules, directory structures, NPMs and tools like [Neptune Namespaces](https://github.com/imikimi/neptune-namespaces), I actually find large dynamic projects easier to manage than previous large static projects I've maintained.
+
+One of the huge advantages is dynamic languages are much easier to refactor, for me anyway. As such, it's much easier to pay down code-debt and keep the overall project running smoothly.
+
 ### Type Declarations for Documentation and Performance
 
 Given all that, you may be surprised that I do think there are useful roles for type declarations. Static type-checking just isn't one of them. One useful role is to provide structured documentation that smart editors and IDEs can use to give contextually relevant information. Another is type declarations can provide the type-hints optimizers need to dramatic improve performance. I have thoughts on how to evolve CaffeineScript to take advantage of both these down the road.
