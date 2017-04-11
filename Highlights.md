@@ -4,9 +4,9 @@ Here are some of the more interesting features of CaffeineScript that set it apa
   * [[Blocks Instead of Brackets]]
   * [[Binary Line Starts]]
   * [[Optional Commas]]
-* Functions are oh-so-much-more... functional when [[Everything Returns a Value]]
+* Functional Programming friendly: [[Everything Returns a Value]]
 * Streamlined Object [[Structuring]] and [[Destructuring]]
-* Elegant [[Modules and CommonJs]] support
+* Seamless [[Modules and CommonJs]] support
 * Powerful [[Comprehensions and Iteration]]
 * [[Expressive Literals]] make everything easier
 
