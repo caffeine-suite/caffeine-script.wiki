@@ -9,9 +9,8 @@ I'm a very visual person. My first attempt at writing a programming language was
 > source: [
 5 Basic Principles Of Graphic Design You Take For Granted Everyday](http://www.makeuseof.com/tag/5-basic-principles-graphic-design-take-granted-everyday/)
 
-### Alignment
+### Example
 
-Alignment-oriented features enhance both reading and editing. Together with editors that let you do column-based editing (like SublimeText), CaffeineScript's [[optional-commas]] make it trivial to add the extra "index" field to the end of every item in the `fields` object.
 
 ```coffeescript
 # JavaScript
@@ -46,7 +45,30 @@ fields =
   mediaColorInfo:     type: :object     index: false
   mediaDimensions:    type: :object     index: false
 ```
+#### Alignment
 
-### Repetition
+Alignment-oriented features enhance both reading and editing. Together with editors that let you do column-based editing (like SublimeText), CaffeineScript's [[optional-commas]] make it trivial to add the extra "index" field to the end of every item in the `fields` object.
 
-Inconsistent Repetition Example: From the *Alignment* example above: In JavaScript, arrays, object literals and function arguments require *inner-commas*. When place one per line, this means the last line must not have an end-comma. This makes reading slightly harder because it's more information for the brain to process, but more significantly, it makes edits like changing the order of a list significantly more difficult and error-prone.
+#### Contrast and Noise
+
+In a programming language, I think of contrast as being the signal-to-noise ratio. How much information content does a line of code convey for a given set of symbols? JavaScript has a considerably lower signal-to-noise ratio. There is a great deal of information redundancy. 
+
+#### Proximity
+
+TODO - thoughts:
+
+* &StreamlinedRequires are so elegant they can often be used directly in the exact place they are used, improving proximity
+* Auto-variable-definition tends to favor proximity - no need to place declarations somewhere up above in the source-code
+
+#### Repetition
+
+Inconsistent Repetition Example: From the Alignment example above: In JavaScript, arrays, object literals and function arguments require *inner-commas*. When place one per line, this means the last line must not have an end-comma. This makes reading slightly harder because it's more information for the brain to process, but more significantly, it makes edits like changing the order of a list significantly more difficult and error-prone.
+
+#### Whitespace
+
+TODO - thoughts:
+
+* Caf white-space has meaning, but it is designed to be structured, simple and consistent
+  * [[Blocks instead of Brackets]]
+  * [[Binary Line Starts]]
+* Less symbol-noise, means white-space has more gravity - by contrast. Therefor, a few extra spaces can go much further to contrast two parts of code by creating some separation - via whitespace.
