@@ -1,3 +1,5 @@
+Related: [[Graphic Design for Languages]]
+
 ### Design Matters
 
 We have an unparalleled opportunity. Apple has finally convinced the world that end-user apps and devices need to be obsessively designed. However, the tools we use to write those apps are anything but well designed, even Apple's. By applying good design to programming we stand to reap massive rewards.
