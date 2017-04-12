@@ -46,3 +46,7 @@ fields =
   mediaColorInfo:     type: :object     index: false
   mediaDimensions:    type: :object     index: false
 ```
+
+### Repetition
+
+Inconsistent Repetition Example: From the *Alignment* example above: In JavaScript, arrays, object literals and function arguments require *inner-commas*. When place one per line, this means the last line must not have an end-comma. This makes reading slightly harder because it's more information for the brain to process, but more significantly, it makes edits like changing the order of a list significantly more difficult and error-prone.
