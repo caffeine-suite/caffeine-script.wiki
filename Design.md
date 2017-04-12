@@ -1,6 +1,7 @@
 Related: 
 * [[Good Design and Programming Languages]]
 * [[Static Typing]]
+* [[Graphic Design for Languages]]
 
 ## CaffeineScript's Design
 
