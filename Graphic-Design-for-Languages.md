@@ -11,32 +11,34 @@ I'm a very visual person. My first attempt at writing a programming language was
 
 ### Alignment
 
+Alignment-oriented features enhance both reading and editing. Together with editors that let you do column-based editing (like SublimeText), CaffeineScript's [[optional-commas]] make it trivial to add the extra "index" field to the end of every item in the `fields` object.
+
 ```coffeescript
-# JavaScript
+# JavaScript - poor opportunities for alignment
 fields = {
-  mediaAspectRatio:   {type: "short"},
-  mediaUrl:           {type: "keyword"},
-  mediaByteLength:    {type: "integer"},
-  mediaFocus:         {type: "object"},
-  mediaColorInfo:     {type: "object"},
-  mediaDimensions:    {type: "object"}
+  mediaAspectRatio:   {type: "short",   index: true  },
+  mediaUrl:           {type: "keyword", index: false },
+  mediaByteLength:    {type: "integer", index: false },
+  mediaFocus:         {type: "object",  index: false },
+  mediaColorInfo:     {type: "object",  index: false },
+  mediaDimensions:    {type: "object",  index: false }
 };
 
-# CoffeeScript
-fields = 
-  mediaAspectRatio:   type: "short"          
-  mediaUrl:           type: "keyword",  index: false      
-  mediaByteLength:    type: "integer",  index: false      
-  mediaFocus:         type: "object",   index: false     
-  mediaColorInfo:     type: "object",   index: false     
-  mediaDimensions:    type: "object",   index: false     
+# CoffeeScript - better opportunities for alignment
+fields =
+  mediaAspectRatio:   type: "short",    index: true
+  mediaUrl:           type: "keyword",  index: false
+  mediaByteLength:    type: "integer",  index: false
+  mediaFocus:         type: "object",   index: false
+  mediaColorInfo:     type: "object",   index: false
+  mediaDimensions:    type: "object",   index: false
 
-# CaffeineScript
-fields = 
-  mediaAspectRatio:   type: :short          
-  mediaUrl:           type: :keyword    index: false      
-  mediaByteLength:    type: :integer    index: false      
-  mediaFocus:         type: :object     index: false     
-  mediaColorInfo:     type: :object     index: false     
-  mediaDimensions:    type: :object     index: false     
+# CaffeineScript - great opportunities for alignment
+fields =
+  mediaAspectRatio:   type: :short      index: true
+  mediaUrl:           type: :keyword    index: false
+  mediaByteLength:    type: :integer    index: false
+  mediaFocus:         type: :object     index: false
+  mediaColorInfo:     type: :object     index: false
+  mediaDimensions:    type: :object     index: false
 ```
