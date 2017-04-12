@@ -14,7 +14,9 @@ I'm a very visual person. My first attempt at writing a programming language was
 Alignment-oriented features enhance both reading and editing. Together with editors that let you do column-based editing (like SublimeText), CaffeineScript's [[optional-commas]] make it trivial to add the extra "index" field to the end of every item in the `fields` object.
 
 ```coffeescript
-# JavaScript - poor opportunities for alignment
+# JavaScript
+#  not aligned: some brackets ({}), colons (:), close-quotes("), some commas (,)
+#  inconsistent repetition: trailing comma (,)
 fields = {
   mediaAspectRatio:   {type: "short",   index: true  },
   mediaUrl:           {type: "keyword", index: false },
@@ -25,6 +27,7 @@ fields = {
 };
 
 # CoffeeScript - better opportunities for alignment
+#  not aligned: colons (:), close-quotes("), commas (,)
 fields =
   mediaAspectRatio:   type: "short",    index: true
   mediaUrl:           type: "keyword",  index: false
@@ -34,6 +37,7 @@ fields =
   mediaDimensions:    type: "object",   index: false
 
 # CaffeineScript - great opportunities for alignment
+#  not aligned: colons (:)
 fields =
   mediaAspectRatio:   type: :short      index: true
   mediaUrl:           type: :keyword    index: false
