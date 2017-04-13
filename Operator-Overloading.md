@@ -25,7 +25,8 @@ a = point 1, 2
 b = point 3, 4
 
 # no operator overloading
-a.add(b).mul 3   # > point 12, 18
+a.add(b).mul 3   
+# > point 12, 18
 
 # operator overloading
 (a + b) * 3
@@ -36,7 +37,8 @@ And mathish-code-reuse across built-in and custom types is cumbersome to the poi
 ```coffeescript
 addTimes3 = (a, b) -> a + b * 2
 
-addTimes3 3, 5 # > 24
+addTimes3 3, 5 
+# > 24
 
 addTimes3
   point 1, 2
