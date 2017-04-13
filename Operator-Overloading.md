@@ -51,8 +51,8 @@ addTimes3
 
 For these operators: `+ - * / < <= > >=`, using `+` as an example:
 
-* Only `number + number` and `string + string` are allowed for built-in types, checked with 0 overhead at runtime.
-* For `a + b`, if the `a` is not a `number` or `string`, `a.add b` will be invoked.
+* Only `number + number` and `string + string` are allowed for built-in types, checked with no runtime overhead.
+* For `a + b`, if `a` is not a `number` or `string`, `a.add b` will be invoked.
 
 ### Operator Overload API
 
