@@ -17,18 +17,19 @@ I know some people don't like operator overloading. The common objection is that
 * Massive improvement in code reuse: Libraries can be reused across both built-in and custom types with ease as long as the custom times use the same basic semantics as the built-in types. This can be a huge boon to math libraries. The reason is because both the built-in types and custom types use the same API.
 * Cleaner code. Without operator overloading, custom math libraries are subject to second-class usability. 
 
-For example, the Point class from my [ArtAtomic](https://github.com/imikimi/art-atomic) library currently has this API:
+Example: Take the Point class from my [ArtAtomic](https://github.com/imikimi/art-atomic) library:
 
 ```coffeescript
 &ArtAtomic
 a = point 1, 2
 b = point 3, 4
 
-# no operator overloading
+# no operator overloading (current API)
 a.add(b).mul 3   
 # > point 12, 18
 
-# operator overloading
+# operator overloading 
+# (works without change to the ArtAtomic library with proposed overloading)
 (a + b) * 3
 ```
 
