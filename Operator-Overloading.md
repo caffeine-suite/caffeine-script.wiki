@@ -65,10 +65,10 @@ Arithmetic:
 
 Comparison:
 
-* <, .lt()
-* <=, lte()
-* &gt, gt()
-* &gt=, gte()
+* &lt;, .lt()
+* &lt;=, lte()
+* &gt;, gt()
+* &gt;=, gte()
 
 ### Performance
 
