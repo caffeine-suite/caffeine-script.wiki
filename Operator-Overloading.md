@@ -67,8 +67,8 @@ Comparison:
 
 * <, .lt()
 * <=, lte()
-* >, gt()
-* >=, gte()
+* &gt, gt()
+* &gt=, gte()
 
 ### Performance
 
