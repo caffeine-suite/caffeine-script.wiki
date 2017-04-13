@@ -2,6 +2,8 @@ Related: [[Static Typing]]
 
 ### Strongly, Dynamically Typed
 
+
+
 * Better polymorphism
   * use the same code for logically identical situations with different types
 * more concise
@@ -12,6 +14,8 @@ Related: [[Static Typing]]
 
 ### No more Weak Typing
 
-CaffeineScript strives to eliminate JavaScript's weak typing.
+CaffeineScript strives to eliminate JavaScript's weak typing with [[Semantic Changes]]:
 
-
+* [[Caffeine Truth]] (coming soon)
+* [[Operator Overloading]] (coming soon - if it's performant)
+* [[String Interpolation]]
