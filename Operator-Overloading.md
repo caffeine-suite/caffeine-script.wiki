@@ -31,7 +31,7 @@ a.add(b).mul 3   # > point 12, 18
 (a + b) * 3
 ```
 
-And this kind of code-reuse is cumbersome to the point of being impractical w/o overloading, but with, it's easy:
+And mathish-code-reuse across built-in and custom types is cumbersome to the point of being impractical w/o overloading, but with, it's easy:
 
 ```coffeescript
 addTimes3 = (a, b) -> a + b * 2
