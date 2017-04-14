@@ -25,6 +25,7 @@
 * [[Modules and CommonJS]]
 * [[Scopes]]
 * [[Optional Commas]]
+* [[Semantic Changes]]
 
 # Opinion
 * [[Good Design and Programming Languages]]
