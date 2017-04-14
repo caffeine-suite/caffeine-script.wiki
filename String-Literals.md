@@ -1,3 +1,5 @@
+Related: [[String Interpolation]]
+
 CaffeineScript has lots of nice, streamlined ways to express strings:
 
 ```coffeescript
