@@ -21,3 +21,11 @@ All well-designed things have the following properties:
 I'm not sure I can name one programming tool I use regularly that has more than one of those traits. I look forward to the day when there are design awards for programing languages, editors, IDEs, compilers, debuggers, and everything else we use in the production of programmed products.
 
 More on my design philosophy: [Amazingly Great Design @ EssenceAndArtifact.com](http://www.essenceandartifact.com/2014/07/amazingly-great-design-howto.html)
+
+### Ratcheting Design
+
+Design is often a ratcheting process. Each little improvement appears trivial or even frivolous. However, after dozens or hundreds of such improvements the whole experience can be radically transformed and improved. Only then can we reach new heights previously unimaginable.
+
+There is a Japanese saying which captures the idea nicely:
+
+> Chiri mo, tsukureba, yama to naru. (Even dust, if piled up long enough, can make a mountain.)
