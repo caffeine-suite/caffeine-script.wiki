@@ -28,4 +28,6 @@ Design is often a ratcheting process. Each little improvement appears trivial or
 
 There is a Japanese saying which captures the idea nicely:
 
-> Chiri mo, tsukureba, yama to naru. (Even dust, if piled up long enough, can make a mountain.)
+> Chiri mo, tsukureba, yama to naru. 
+
+(Even dust, if piled up long enough, can make a mountain.)
