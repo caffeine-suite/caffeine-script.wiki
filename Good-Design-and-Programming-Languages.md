@@ -30,4 +30,4 @@ There is a Japanese saying which captures the idea nicely:
 
 > Chiri mo, tsumoreba, yama to naru. 
 
-(Even dust, if piled up long enough, can make a mountain.)
+Even dust, if piled up, can become a mountain.
