@@ -39,3 +39,17 @@ module.exports = {
 * **github**: The closest option is CoffeeScript. It's OK, but it misses a lot. Github does not allow 3rd party syntax highlighting. We need your help! Please contribute to the [this conversation](https://github.com/github/linguist/issues/2598) or [this one](https://github.com/github/linguist/issues/1792).
 * **sublimetext 3**: 99% complete highlighting is included in the caffeing-script npm, but not yet bundled for SublimeText. You can get the files [here](https://github.com/shanebdavis/caffeine-script/tree/master/editors). On mac, copy them into `~/Library/Application\ Support/Sublime\ Text\ 3/Packages/User/`.
 * **textmate**: Nothing yet. How hard is it to translate the SublimeText file?
+
+Note, syntax highlighters aren't used to this new everything-is-block-based approach. As such, I haven't figured out how to get *all* legal CaffeineScript string and regexp blocks to highlight correctly.
+
+Examples of legal string blocks that may not get syntax highlighted:
+```
+# probably doesn't get highlighted correctly
+hi ""
+  this is in a comment
+
+# does get highlighted correctly
+hi
+  ""
+    this is in a comment
+```
