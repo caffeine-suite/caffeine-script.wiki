@@ -20,3 +20,5 @@ TODO - fill in a more detailed description
 # NOTE: like CoffeeScript, whitespace is ignored except for "\ "
 # Therefor, above, we are really matching: /MatchTHISwiththeEXACTCASE/
 ```
+
+See: [CoffeeScript: Block Regular Expressions](http://coffeescript.org/) for more info. Note, when they say 'block' they mean 'bracketed'
