@@ -16,4 +16,7 @@ TODO - fill in a more detailed description
 ///
   Match THIS with the EXACT CASE
   # oh, and, like CoffeeScript, we you can add comments!
+
+# NOTE: like CoffeeScript, whitespace is ignored except for "\ "
+# Therefor, above, we are really matching: /MatchTHISwiththeEXACTCASE/
 ```
