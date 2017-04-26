@@ -18,7 +18,7 @@ foo =
 
 # If-Blocks and Method Invocation
 
-```
+```coffeescript
 if foo
     bar
   baz
