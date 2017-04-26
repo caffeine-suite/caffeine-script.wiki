@@ -26,6 +26,7 @@
 * [[Scopes]]
 * [[Optional Commas]]
 * [[Semantic Changes]]
+* [[Ambiguities]]
 
 # Opinion
 * [[Good Design and Programming Languages]]
