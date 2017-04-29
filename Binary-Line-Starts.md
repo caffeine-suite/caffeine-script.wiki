@@ -1,6 +1,6 @@
 This is one of CaffeineScript's primary strategies for [[eliminating bracket-matching]].
 
-### Example
+### Examples
 
 ```coffeescript
 turn left || right
@@ -11,6 +11,18 @@ url || defaultUrl
 .split "/"
 # (url || defaultUrl).split("/")
 ```
+
+```coffeescript
+ageInDays = (epochSeconds) ->
+  Date.now() / 1000 - epochSeconds
+  / 60 * 60 * 24
+
+# JavaScript:
+# let ageInDays = function(epochSeconds) {
+#   return (Date.now() / 1000 - epochSeconds) / (60 * 60 * 24);
+# };
+```
+
 ### Benefits
 
 The ability to start a line with a dot (.) or other binary operator reduces syntax and increases readability.
