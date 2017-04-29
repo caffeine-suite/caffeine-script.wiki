@@ -117,25 +117,24 @@ else
 
 ### With Assignment
 ```coffeescript
-# CaffeineScript
 foo = bar
   .fud()
-```
-
-```javascript
-// JavaScript
-foo = bar.fud();
+# foo = bar.fud();
 ```
 
 And the other way around:
 ```coffeescript
-# CaffeineScript
 foo = bar
 .fud()
+# (foo = bar).fud();
 ```
-```javascript
-// Javascript
-(foo = bar).fud();
+
+To capture the result of a more complex computation, leverage the fact that '=' can take a block for its right-hand-side (r-value):
+```coffeescript
+foo = 
+  bar + baz
+  .bud()
+# foo = (bar + baz).bud();
 ```
 
 ### Other Binary Operators
