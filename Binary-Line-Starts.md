@@ -37,12 +37,28 @@ CaffeineScript's binary-operator-line-starts are:
 
 ### Two Simple Rules
 
-1. starting a line with '.' applies the '.' operator to the return result of the previous line
-  * think of it as-if the previous line had ()s around the whole line
-  * or, think of it as a binary operator with the lowest precedence
-2. indenting and starting a line with '.' acts as-if there was no newline
-  * it directly apples to the last token on the previous line
-  * or, think of it as a binary operator with the highest precedence
+#### 1. Start a line with a Binary or Dot Operator
+
+Starting a line with a binary operator applies the operator to the result of the previous line. Think of it as-if the previous line had ()s around the whole line.
+
+```coffeescript
+a + b
+* c + d
+# (a + b) * (c + d)
+```
+
+#### 2: Indenting AND Starting a line with a Binary or Dot Operator
+When you start an indented line with a binary operator, it acts as-if there was no newline. Example:
+
+```coffeescript
+a + b
+* c + d
+# a + (b) * (c + d)
+```
+
+#### Note
+
+In both cases, if the line-start-operator is Binary, everything to the right of the line-start-operator is considered to be wrapped in parenthesis.
 
 ### Dot-Line-Starts
 ```Coffeescript
