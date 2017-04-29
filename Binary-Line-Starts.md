@@ -8,7 +8,7 @@ turn left || right
 # turn(left || right) && dont(worry)
 
 url || defaultUrl
-.split "/"
+.split :/
 # (url || defaultUrl).split("/")
 ```
 
