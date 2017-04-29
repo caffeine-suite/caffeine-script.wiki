@@ -53,7 +53,7 @@ When you start an indented line with a binary operator, it acts as-if there was 
 ```coffeescript
 a + b
 * c + d
-# a + (b) * (c + d)
+# a + (b * (c + d))
 ```
 
 #### Note
