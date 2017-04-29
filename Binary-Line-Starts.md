@@ -6,7 +6,9 @@ This is one of CaffeineScript's primary strategies for [[eliminating bracket-mat
 turn left || right
 && dont worry
 # turn(left || right) && dont(worry)
+```
 
+```coffeescript
 url || defaultUrl
 .split :/
 # (url || defaultUrl).split("/")
