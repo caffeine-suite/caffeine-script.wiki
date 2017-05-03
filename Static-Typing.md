@@ -1,6 +1,6 @@
 Related: [[Dynamic Typing]], [[One Size Fits All Fallacy]]
 
-Static typing is all the rage right now in JavaScript land with TypeScript and others, so I feel it's worth clarifying my position: I'm against it :).
+Static typing is all the rage right now in JavaScript land with TypeScript and others, so I feel it's worth clarifying my position.
 
 # CaffeineScript
 
