@@ -32,9 +32,20 @@ For me, what I do find is when I'm using statically typed languages (I've writte
 
 One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept I want to represent that the language cannot capture. Instead, I start to shoehorn my solutions to fit the language. Over time it corrodes my thinking and prevents me from seeing superior solutions to problems. The problem is static-type-systems cannot perform Turing-complete, arbitrary validity checks. 
 
-> Some language's type systems are 'Turing-complete' in the distorted sense that they can perform arbitrary computation, but that's neither useful nor the the same as saying you can provide an arbitrary function to test for type validity.
+> Some language's type systems are 'Turing-complete' in the distorted sense that they can perform arbitrary computation, but that's neither useful nor the same thing as saying you can provide an arbitrary function to test for type validity.
 
-I do use custom, runtime checking when I write dynamic code. Since the language itself is Turing-complete, I am free to express any possible checking. Further, I find runtime checking isn't generally a performance problem since, if need be, it can easily be disabled when running in production.
+Imagine the following pseudo-code-type-system:
+
+```coffeescript
+def type::email
+  validate: (str) -> /[0-9a-z]+@[0-9a-z]\.[a-z]+/.test str
+
+sendPasswordReset: (email::userEmail, string::resetKey) -> ...
+```
+
+It simply doesn't make sense to have a static-type-system be that powerful because you cannot, in general, statically analyze such types. Therefor I find static type analysis uninteresting; it can only catch the most trivial bugs. All the interesting stuff requires runtime checks and testing. It's a bit like differential equations: only trivial diffEqs can be solved symbolically. All the interesting stuff requires numerical methods (i.e. 'runtime checks').
+
+Unsurprisingly, I like runtime checking. Since the language itself is Turing-complete, I am free to express any possible checking. Further, I find runtime checking isn't generally a performance problem since, if need be, it can easily be disabled when running in production.
 
 ### Static Typing Makes Testing Harder
 
@@ -43,6 +54,25 @@ I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/w
 ##### My Testing Style, FYI, Isn't Strict TDD nor Has 100% Coverage
 
 Personally, I write tests and code in alternating order, not necessarily tests-first. What's important is that the testing framework keeps pace with my code and has high, but not necessarily 100% coverage. Getting those last few percent coverage can be very time-costly and it doesn't actually guarantee I've tested everything. Therefor, 100% coverage isn't cost-effective, and can actually be dangerous: high cost, little value, and a false sense of security, much like static typing actually.
+
+### Philosophy of Failure
+
+When should a program fail? At first glance this seems trivial, but upon deeper reflection, it's a complex question. I like to think of this in reverse. A program failed if its output is invalid. This could be for many reasons. It could be due to bugs, it could be due to bad input (and a failure to detect it), or it could even cosmic rays. 
+
+If a program detects that it cannot produce valid output, what should it do? The general answer is an 'error channel' should be defined as one form of valid output. Then the program can report the error in a well-formatted way, thus producing valid output.
+
+Now, consider a program that always reports valid errors, even when it receives valid inputs. Clearly this program is a failure, but it doesn't fit in our paradigm so far: it is producing valid output. We need to add the concept of "a program is only succeeds if it produces input-specific-valid-output for a specific, valid input." 
+
+Next, consider a program that can produce valid output, but it is unsure if the output will be invalid. It therefor returns a well-formatted-error, just to be safe. I consider this a failure. The programs validation-code failed to correctly detect if it could output valid output.
+
+#### Ideal Program Failure 
+
+* a program should only report failure if it cannot succeed
+* a program should report failure as early as possible *as long as it is certain it cannot succeed*
+
+#### Program Failure and Static Typing
+
+This is the fundamental problem with static type checkers. They *must* reject some valid programs, "to be safe." There is no such thing as a complete theorem prover. Gödel's incompleteness theorem states that within any formal logic system there exists statements which can not be determined to be true or false from within the system.
 
 ### But Dynamic Typing Doesn't Scale, Right?
 
