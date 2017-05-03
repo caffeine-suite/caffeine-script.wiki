@@ -4,7 +4,7 @@ Static typing is all the rage right now in JavaScript land with TypeScript and o
 
 # CaffeineScript
 
-CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any static typing support. However, CaffeineScript is designed to go beyond a one-side-fits-all language. It's designed to be a platform. It is possible that typing extensions, comparable to TypeScript, could be added in the future if there is interest.
+CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any static typing support. However, CaffeineScript is designed to go beyond a one-size-fits-all language. It's designed to be a platform. Therefor, it's possible that typing extensions, comparable to TypeScript, could be added in the future if there is interest.
 
 # SBD's Interests
 
