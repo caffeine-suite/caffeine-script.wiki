@@ -16,7 +16,11 @@ Next: [Get Started](https://github.com/shanebdavis/caffeine-script/wiki/Get-Star
 
 Related: [CaffeineMC Wiki](https://github.com/shanebdavis/caffeine-mc/wiki)
 
-### Demo
+### Example
+
+![logo](https://raw.githubusercontent.com/wiki/shanebdavis/caffeine-script/CaffeineScriptDemo.png)
+
+### Live Demo
 
 A brief, interactive slideshow written in CaffeineScript
 
