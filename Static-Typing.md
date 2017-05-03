@@ -2,6 +2,26 @@ Related: [[Dynamic Typing]], [[One Size Fits All Fallacy]]
 
 Static typing is all the rage right now in JavaScript land with TypeScript and others, so I feel it's worth clarifying my position: I'm against it :).
 
+# CaffeineScript
+
+CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any static typing support. However, CaffeineScript is designed to go beyond a one-side-fits-all language. It's designed to be a platform. It is possible that typing extensions, comparable to TypeScript, could be added in the future if there is interest.
+
+# SBD's Interests
+
+I am interested in type-declarations for:
+
+* documentation / intelisense-like-featuers
+* performance
+* runtime-validation
+  * as long as the system is Turing-complete
+  * i.e. validations can be expressed in arbitrary CaffeineScript code
+
+I'm not interested in:
+
+* static type analysis / validation
+
+# SBD's Opinion
+
 ### Static Typing Doesn't Prevent Bugs
 
 It may be how my brain works, but static typing has never prevented a bug for me. Or, more concretely, since I've switched from C++ to first Ruby and then JavaScript/CoffeeScript, I've never had a bug in a dynamic language that static typing would have caught. 'Never' may be slightly too strong, but I pay close attention to the patterns of my bugs, and I would have noted if a bug would have been caught by static typing. I just don't seem to make the kinds of bugs that static typing catches. Is it me, or are the claims of static-typing for bug prevention overblown? I don't know.
