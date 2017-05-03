@@ -13,7 +13,7 @@ I am interested in type-declarations for:
 * documentation / intelisense-like-featuers
 * performance
 * runtime-validation
-  * as long as the system is Turing-complete
+  * as long as the system's validation expressiveness is Turing-complete
   * i.e. validations can be expressed in arbitrary CaffeineScript code
 
 I'm not interested in:
@@ -22,7 +22,7 @@ I'm not interested in:
 
 # SBD's Opinion
 
-I don't believe in one-size-fits-all anything. CaffeineScript is for people who love dynamic typing. For different people with different brains, static typing may work great. Below are my personal opinions on static typing. Take them with a grain of salt.
+I don't believe in one-size-fits-all anything. CaffeineScript is for people who love dynamic typing. For different people with different brains, static typing may work great. It's about brain-tool-fit. To all the static-typing fans, cheers! This language probably isn't for you. Below are my personal opinions on static typing. 
 
 ### Static Typing Doesn't Prevent Anything but Trivial Bugs
 
@@ -30,11 +30,11 @@ Static typing has never prevented a bug for me. Or, more concretely, since I've 
 
 For me, what I do find is when I'm using statically typed languages (I've written a ton of C++, a decent amount of Objective-C and some Java), I waste an inordinate amount of time fighting with their overly restrictive type systems. 
 
-One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept I want to represent that the language cannot capture. Instead, I start to shoehorn my solutions to fit the language. Over time it corrodes my thinking and prevents me from seeing superior solutions to problems. The problem is static-type-systems are not turing-complete. 
+One of the biggest problems with static typing is it is *always* insufficient. There is always some sort of type-concept I want to represent that the language cannot capture. Instead, I start to shoehorn my solutions to fit the language. Over time it corrodes my thinking and prevents me from seeing superior solutions to problems. The problem is static-type-systems cannot perform Turing-complete, arbitrary validity checks. 
 
-I do use custom, runtime checking when I write dynamic code. Since the language itself is turing-complete, I am free to express any possible checking. Further, runtime checking isn't generally a performance problem since and it can easily be disabled when running in production.
+> Some language's type systems are 'Turing-complete' in the distorted sense that they can perform arbitrary computation, but that's neither useful nor the the same as saying you can provide an arbitrary function to test for type validity.
 
-Of course, this is my opinion. Everyone should choose the language and tools that work best for them. I strongly **do not believe in one-size-fits-all**. It's about brain-tool-fit. To all the static-typing fans, cheers! This language probably isn't for you.
+I do use custom, runtime checking when I write dynamic code. Since the language itself is Turing-complete, I am free to express any possible checking. Further, I find runtime checking isn't generally a performance problem since, if need be, it can easily be disabled when running in production.
 
 ### Static Typing Makes Testing Harder
 
