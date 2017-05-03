@@ -65,10 +65,12 @@ Now, consider a program that always reports valid errors, even when it receives 
 
 Next, consider a program that can produce valid output, but it is unsure if the output will be invalid. It therefor returns a well-formatted-error, just to be safe. I consider this a failure. The programs validation-code failed to correctly detect if it could output valid output.
 
-#### Ideal Program Failure 
+#### Program Failure Done Right
 
-* a program should only report failure if it cannot succeed
-* a program should report failure as early as possible *as long as it is certain it cannot succeed*
+I have come up with the following criteria for 'ideal' program failure modes:
+
+* Programs should only report failure if they cannot succeed.
+* Programs should report failure early as possible *as long as it is certain they cannot succeed*.
 
 #### Program Failure and Static Typing
 
