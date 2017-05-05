@@ -6,20 +6,13 @@ Related:
 
 TODO: Lots of redundancy in this section; clean it up!
 
-### [CaffeineScript's Design](https://github.com/shanebdavis/caffeine-script/wiki/Design)
+### CaffeineScript's Design
 
-> CaffeineScript's sole goal is to maximize productivity. Every design decision must (a) minimize the total effort (b) over a product's lifetime (c) for everyone working on it.
+I consider JavaScript to be a language written more for computers than for humans. It is effectively the assembly-language of the web. It is excessively verbose and has many ways to shoot yourself in the foot. No-one should have to hand-code assembly-language. Coding in any assembly-language is error-prone and tedious. There is no reason to limit ourselves to only what our assembly language can express.
 
 If you are visual, value reduced syntax and are looking for every productivity advantage, CaffeineScript may be for you.
 
-CaffeineScript, or Caf for short, is built on JavaScript. While JavaScript is a powerful language, it is also low-level. It is effectively the assembly-language of the web. It is excessively verbose and has many ways to shoot yourself in the foot. No-one should have to hand-code assembly-language. Coding in any assembly-language is error-prone and tedious. There is no reason to limit ourselves to only what our assembly language can express.
-
-
-## CaffeineScript's Design
-
-Programming is the ultimate lever. Programming is both a tool and a meta-tool. Improving programming has an exponential effect on productivity. My goal is to minimize the effort (mental, physical, and time) it takes to build, test, and maintain programming products.
-
-> CaffeineScript meta-goal, the goal all other goals serve, is to minimize the total effort over the entire lifetime of the product for everyone working on it.
+> CaffeineScript's design goal is to minimize total effort, over a product's lifetime, for the entire team.
 
 #### Primary Design Strategies
 
