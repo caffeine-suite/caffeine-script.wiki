@@ -1,6 +1,6 @@
 ![GLOBALS ARE BAD, M'KAY?](https://cdn.meme.am/cache/instances/folder984/500x/76823984/mr-mackey-globals-are-bad-mkay.jpg)
 
-### CaffeineScript Handles Globals Differently from JavaScript
+### CaffeineScript Handles Globals Differently than JavaScript
 
 * Values read, but not assigned, are imported from the global namespace once, at module load-time.
   * Accessing a global that is not defined returns an `undefined` value. It doesn't raise an exception. Reason: consistency
