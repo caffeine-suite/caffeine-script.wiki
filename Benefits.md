@@ -4,6 +4,7 @@
   * [[Dynamic Typing]]
   * [[Functional Programming]]
   * [[Object Oriented Programming]]
+  * [[Declarative Programming]]
 * Beautiful, visual, expressive, minimal syntax
   * **90% less** [Module-specific code](Modules and CommonJs)
   * **60% less** syntax than JavaScript
