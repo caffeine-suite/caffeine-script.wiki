@@ -16,7 +16,7 @@ Mocha.js uses globals extensively. This is generally bad practice, so I recommen
 ```coffeescript
 # start of a test module
 import &chai
-test = (a...) -> global.test
+test = (a...) -> global.test a...
 
 suite "foo" ->
   test "bar" -> assert.equal 1, 2
