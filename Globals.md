@@ -1,0 +1,1 @@
+![GLOBALS ARE BAD, M'KAY?](https://cdn.meme.am/cache/instances/folder984/500x/76823984/mr-mackey-globals-are-bad-mkay.jpg)
