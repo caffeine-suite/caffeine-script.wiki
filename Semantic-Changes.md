@@ -5,5 +5,5 @@ CaffeineScript basically acts like JavaScript with new syntax, but there are sev
 * [[String Interpolation]] (done!)
 * [[Caffeine Truth]] (coming soon)
 * [[Operator Overloading]] (coming soon - if it's performant)
-* [[De-Global]]
+* [[Globals]]
 * [[Equality]]
