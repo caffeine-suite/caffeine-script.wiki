@@ -1,6 +1,6 @@
 ![GLOBALS ARE BAD, M'KAY?](https://cdn.meme.am/cache/instances/folder984/500x/76823984/mr-mackey-globals-are-bad-mkay.jpg)
 
-CaffeineScript handles globals a bit different from JavaScript:
+### CaffeineScript Handles Globals Differently from JavaScript
 
 * Values read, but not assigned, are imported from the global namespace once, at module load-time.
   * Accessing a global that is not defined returns an `undefined` value. It doesn't raise an exception. Reason: consistency
@@ -8,3 +8,16 @@ CaffeineScript handles globals a bit different from JavaScript:
   * CaffeineScript's runtime defines 'global' for all JavaScript environments - NODE.Js and Browsers.
   * Browsers: `global == window == self`
   * NODE.js: `global` is already defined
+
+### Note for Libs like [Mocha.Js](https://mochajs.org/) Which Define Globals
+
+Mocha.js uses globals extensively. This is generally bad practice, so I recommend finding a library that doesn't use globals. However, I'm still using Mocha.js. Here is how I use it:
+
+```coffeescript
+# start of a test module
+import &chai
+test = (a...) -> global.test
+
+suite "foo" ->
+  test "bar" -> assert.equal 1, 2
+```
