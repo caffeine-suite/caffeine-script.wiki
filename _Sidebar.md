@@ -34,6 +34,9 @@
 * [[Static Typing]]
 * [[Counting Tokens]]
 
+# Applications
+* [[React]]
+
 # Reference
 * [[Array Literals]]
 * [[Auto Export]]
