@@ -70,6 +70,8 @@ ReactDOM.render(<Timer />, mountNode);
 
 It should come as no surprize that if you are using my ArtSuite with ArtReact, this same component is even leaner. Note that this a standard Facebook-React example chosen at random, not one that is especially great in ArtReact.
 
+This is a complete, runnable example. I don't know where the 'mountNode' is defined in the Facebook-react example, so I assume there is more boilerplate code to get to first base.
+
 ```coffeescript
 import &ArtSuite
 
@@ -85,5 +87,9 @@ class Timer extends ArtReact.Component
     clearInterval @interval
 
   render: ->
-    TextElement text: "" Seconds Elapsed: #{@secondsElapsed}
+    CanvasElement
+      RectangleElement color: #eee
+      TextElement text: "" Seconds Elapsed: #{@secondsElapsed}
+
+initArtSuiteApp MainComponent: Time
 ```
