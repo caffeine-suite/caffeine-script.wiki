@@ -33,7 +33,7 @@ render Timer, mountNode
 ```
 
 ```jsx
-# JSX
+// JSX
 class Timer extends React.Component {
   constructor(props) {
     super(props);
