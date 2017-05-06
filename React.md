@@ -3,10 +3,13 @@
 CaffeineScript is ideal for React-style programming.
 
 ```coffeescript
+# Actually import the libraries
+# and create Factories instead of using JSX.
 import &react, &reactdom, &ArtStandardLib.createObjectTreeFactories
   [] :div
   React.createElement
 
+# Main
 class Timer extends Component
   constructor: ->
     @state = secondsElapsed: 0
