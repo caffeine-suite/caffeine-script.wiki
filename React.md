@@ -1,8 +1,6 @@
-# Facebook-React and Art-React
-
 CaffeineScript is ideal for React-style programming.
 
-### Facebook React
+## Facebook React
 
 Writing React code is cleaner in CaffeineScript. Here is a samle example from the [Facebook React Examples](https://facebook.github.io/react/).
 
@@ -72,7 +70,7 @@ import &react, &reactdom, &ArtStandardLib.createObjectTreeFactories
 
 I'm not sure how they define mountNode, so we'd need another line or two for that.
 
-### Art React
+## Art React
 
 It should come as no surprise that if you are using my [ArtSuite](https://github.com/imikimi/art-suite/wiki) with [ArtReact](https://github.com/imikimi/art-react/wiki), this same component is even leaner. 
 
