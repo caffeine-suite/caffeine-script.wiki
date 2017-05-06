@@ -8,8 +8,10 @@ CaffeineScript is ideal for React-style programming.
 import &react, &reactdom, &ArtStandardLib.createObjectTreeFactories
   [] :div
   React.createElement
+```
 
-# Main
+```coffeescript
+# CaffeineScript
 class Timer extends Component
   constructor: ->
     @state = secondsElapsed: 0
@@ -31,6 +33,7 @@ render Timer, mountNode
 ```
 
 ```jsx
+# JSX
 class Timer extends React.Component {
   constructor(props) {
     super(props);
