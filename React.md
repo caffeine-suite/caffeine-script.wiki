@@ -14,13 +14,11 @@ class Timer extends Component
   constructor: ->
     @state = secondsElapsed: 0
 
-  tick: ->
-    @setState (prevState) -> 
-      secondsElapsed: prevState.secondsElapsed + 1
-
   componentDidMount: ->
     @interval = setInterval 
-      -> @tick()
+      -> 
+        @setState (prevState) -> 
+          secondsElapsed: prevState.secondsElapsed + 1      
       1000
 
   componentWillUnmount: ->
