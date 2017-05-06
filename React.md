@@ -27,7 +27,7 @@ class Timer extends Component
 
 render Timer, mountNode
 ```
-
+versus
 ```jsx
 // JSX
 class Timer extends React.Component {
