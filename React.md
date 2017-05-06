@@ -74,7 +74,9 @@ I'm not sure how they define mountNode, so we'd need another line or two for tha
 
 It should come as no surprise that if you are using my [ArtSuite](https://github.com/imikimi/art-suite/wiki) with [ArtReact](https://github.com/imikimi/art-react/wiki), this same component is even leaner. 
 
-This is a complete, runnable example. All you need is to bundle it up with webpack and run it in a browser.
+Notes:
+* This is a complete, stand alone, runnable example, unlike the incomplete Facebook example. All you need is to bundle it with webpack and run it in a browser.
+* ArtSuite is a Canvas-App system. It does not use the DOM.
 
 ```coffeescript
 import &ArtSuite
