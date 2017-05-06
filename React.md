@@ -2,6 +2,8 @@
 
 CaffeineScript is ideal for React-style programming.
 
+### Facebook React
+
 ```coffeescript
 # Actually import the libraries
 # and create Factories instead of using JSX.
@@ -62,4 +64,26 @@ class Timer extends React.Component {
 }
 
 ReactDOM.render(<Timer />, mountNode);
+```
+
+### Art React
+
+It should come as no surprize that if you are using my ArtSuite with ArtReact, this same component is even leaner. Note that this a standard Facebook-React example chosen at random, not one that is especially great in ArtReact.
+
+```coffeescript
+import &ArtSuite
+
+class Timer extends ArtReact.Component
+  @stateFields secondsElapsed: 0
+
+  componentDidMount: ->
+    @interval = setInterval 
+      -> @secondsElapsed += 1
+      1000
+
+  componentWillUnmount: ->
+    clearInterval @interval
+
+  render: ->
+    TextElement text: "" Seconds Elapsed: #{@secondsElapsed}
 ```
