@@ -8,7 +8,7 @@ Related: [[Language Comparison]]
 	* and more...
 2. [[Modules and CommonJS]]
   * 90% reduction in module-related code completely changes how you use them.
-3. Implicit and Block [[Arrays Literals]] eliminate the need for []-matching, reduce syntax and improve readability.
+3. Implicit and Block [[Array Literals]] eliminate the need for []-matching, reduce syntax and improve readability.
 4. Readability
 5. Refactorability
 6. Streamlined syntax (60% < JavaScript, 10% < CoffeeScript)
