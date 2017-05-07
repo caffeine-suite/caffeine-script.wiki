@@ -67,7 +67,7 @@ The Facebook example above isn't complete. It doesn't include any import stateme
 ```coffeescript
 import &react, &reactdom, &ArtStandardLib.createObjectTreeFactories
   [] :div
-  React.createElement
+  &react.createElement
 ```
 
 I'm not sure how they define mountNode, so we'd need another line or two for that.
