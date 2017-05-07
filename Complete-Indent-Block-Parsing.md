@@ -1,6 +1,6 @@
 Related: [[Blocks-Instead-of-Brackets]]
 
-CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing consistently and universally throughout the language. Other indent-based languages (Python, CoffeeScript) resort to hacks to parse indent-blocks, which are inherently *context sensitive*, with LALR parsers which can only parse *contex-free* syntax. Essentially, they do a pre-pass and insert "{" and "}" brackets any detected block. This approach is fundamentally incompatible with indent-based comments, indent-based-strings and other constructs which change how the contents of a given block is parsed. It wouldn't work to insert "{" and "}" around a string-block.
+CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing consistently and universally throughout the language. Other indent-based languages (Python, CoffeeScript) do a pre-pass (in the lexer) where they essentially insert "{" and "}" brackets around any detected block. I found this approach complex and error-prone, particularly for grammars such as string-blocks with interpolation.
 
 * [Parsing Python](http://blog.nullspace.io/obvious-python-parser.html)
 * [CoffeeScript's Lexer](https://github.com/jashkenas/coffeescript/blob/master/src/lexer.coffee) (search for 'INDENT' and 'OUTDENT')
