@@ -2,7 +2,7 @@ Related:
 * [[Good Design and Programming Languages]]
 * [[Static Typing]]
 * [[Graphic Design for Languages]]
-* [[Productivity is Everything]]
+* [[Productivity by Design]]
 
 TODO: Lots of redundancy in this section; clean it up!
 
