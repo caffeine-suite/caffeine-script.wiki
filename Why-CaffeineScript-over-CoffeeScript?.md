@@ -1,5 +1,7 @@
 Related: [[Language Comparison]], [[Coming from CoffeeScript]]
 
+CoffeeScript has the right ideas: everything should return a value, minimize syntax while improving readability, fix JavaScript's bad semantics. It just didn't go far enough. There is a lot of inconsistency in CoffeeScript where those ideals have only been partially achieved. 
+
 1. CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing *consistently* and *universally* throughout the language. [[Complete Indent-Block Parsing]] enables: 
 	* unrestricted block [[Function Invocation]]
 	* array-blocks
