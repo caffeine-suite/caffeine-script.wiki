@@ -7,7 +7,7 @@ Related: [[Language Comparison]]
   * [[Functional Programming]]
   * [[Object Oriented Programming]]
   * [[Declarative Programming]]
-* Beautiful, visual, expressive, minimal syntax
+* Beautiful, visual, expressive, minimal syntax means increased Readability and Refactorability
   * **90% less** [[Modules and CommonJs]]-specific code
   * **60% less** syntax than JavaScript
   * **10% less** syntax than CoffeeScript
