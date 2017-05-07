@@ -1,3 +1,5 @@
+Related: [[Language Comparison]]
+
 ### Key Benefits
 
 * Designed to take maximum advantage of the best parts of JavaScript:
