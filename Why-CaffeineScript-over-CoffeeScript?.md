@@ -2,14 +2,12 @@ Related: [[Language Comparison]], [[Coming from CoffeeScript]]
 
 CoffeeScript has the right ideas: everything should return a value, minimize syntax while improving readability, fix JavaScript's bad semantics. It just didn't go far enough. There is a lot of inconsistency in CoffeeScript where those ideals have only been partially achieved. 
 
-1. CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing *consistently* and *universally* throughout the language. [[Complete Indent-Block Parsing]] enables: 
+1. CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing *consistently* and *universally* throughout the language. [Complete Indent-Block Parsing](Blocks-Instead-of-Brackets) enables: 
 	* unrestricted block [[Function Invocation]]
 	* block [[array literals]]
 	* block [[comments]]
 	* block [[string literals]]
 	* and [more](Blocks-Instead-of-Brackets)...
 2. [[Streamlined Modules]] reduce module-related code *by over 90%*. It completely changes how modules are used, unleashing their true potential for code organization and refactorability.
-3. Implicit and Block [[Array Literals]] eliminate the need for []-matching, reduce syntax and improve readability.
-4. Improved readability - You be the judge, but I think CaffeineScript is considerably more readable than even CoffeeScript - which is way better than JavaScript.
-5. Improved refactorability - increased use of blocks, decreased syntax and refactor-friendly constructs such as [[smart import]], [[smart require]] and [[smart this-binding]].
-6. Streamlined syntax (60% < JavaScript, 10% < CoffeeScript)
+4. Improved Readability - You be the judge, but I think CaffeineScript is considerably more readable than even CoffeeScript - which is way better than JavaScript. Approximately 10% less tokens than CoffeeScript overall, consistent use of [[blocks instead of brackets]], more [[string literals]], [[optional commas]]
+5. Improved Refactorability - increased use of blocks, decreased syntax and refactor-friendly constructs such as [[smart import]], [[smart require]] and [[smart this-binding]].
