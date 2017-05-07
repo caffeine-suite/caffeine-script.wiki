@@ -6,6 +6,7 @@
 * [[Productivity is Everything]]
 * [[CaffeineScript Design]]
 * [[What is CaffeineScript Good For?]]
+* [[Language Comparison]]
 
 # CaffeineMC
 * [Caffeine Metacompiler](https://github.com/shanebdavis/caffeine-mc/wiki)
@@ -61,6 +62,5 @@
 * [[Structuring]]
 
 # Migration
-* [[Language Comparison]]
 * [[Coming from CoffeeScript]]
 * [[Coming from JavaScript]]
