@@ -4,7 +4,7 @@ Below is the short list of why use CaffeineScript over CoffeeScript. For a more 
 
 CoffeeScript has the right ideas: everything should return a value, minimize syntax while improving readability, fix JavaScript's bad semantics. It just didn't go far enough. There is a lot of inconsistency in CoffeeScript where those ideals have only been partially achieved. 
 
-1. CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing *consistently* and *universally* throughout the language. [Complete Indent-Block Parsing](Blocks-Instead-of-Brackets) enables: 
+1. CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing *consistently* and *universally* throughout the language. [[Complete Indent-Block Parsing]] enables: 
 	* unrestricted block [[Function Invocation]]
 	* block [[array literals]]
 	* block [[comments]]
