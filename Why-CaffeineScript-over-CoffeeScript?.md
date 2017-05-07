@@ -7,7 +7,7 @@ CoffeeScript has the right ideas: everything should return a value, minimize syn
 	* block [[array literals]]
 	* block [[comments]]
 	* block [[string literals]]
-	* and [more](https://github.com/shanebdavis/caffeine-script/wiki/Blocks-Instead-of-Brackets)...
+	* and [more](Blocks-Instead-of-Brackets)...
 2. [[Modules and CommonJS]]
     * 90% reduction in module-related code completely changes how you use them.
 3. Implicit and Block [[Array Literals]] eliminate the need for []-matching, reduce syntax and improve readability.
