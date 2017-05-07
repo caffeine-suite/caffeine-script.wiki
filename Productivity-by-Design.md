@@ -29,7 +29,7 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * JavaScript truth (COMING SOON)
   * JavaScript toString 
 * prevent common CoffeeScript bugs
-  * block scoping for comprehensions and loops
+  * block [[scopes]] for comprehensions and loops
   * [[smart this-binding]]
 * reduced friction 
   * auto variable declaration
