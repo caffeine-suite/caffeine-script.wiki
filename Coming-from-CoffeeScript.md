@@ -1,3 +1,5 @@
+Related: [[Why CaffeineScript over CoffeeScript?]]
+
 I love CoffeeScript. I just want CoffeeScript to be more. I am a very visual person, and two aspects of CoffeeScript bugged me from day one:
 
 1) Inconsistent and incomplete block-method invocation:
