@@ -38,6 +38,6 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * simple logic for [[binary line starts]]
 * improved refactorability
   * [[smart require]]
-  * [[auto import]]
+  * [[smart import]]
   * [[blocks instead of brackets]]
   * [[binary line starts]]
