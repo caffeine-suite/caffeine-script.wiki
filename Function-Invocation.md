@@ -41,7 +41,7 @@ Math.round
 
 Full block-function-invocation has traditionally been hard to implement because of the ambiguities between invocation-blocks and control blocks. 
 
-```
+```coffeescript
 # is this:
 if foo
   bar
