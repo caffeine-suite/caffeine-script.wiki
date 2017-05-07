@@ -2,3 +2,29 @@ Related: [[Language Comparison]]
 
 I must admit I had trouble groking the advantages of LiveScript from their documentation, so I'm going off of this:
 [Ten Reasons to Switch from CoffeeScript to LiveScript](http://livescript.net/blog/ten-reasons-to-switch-from-coffeescript.html)
+
+1. Improved Readability
+  * dash-case
+    * Is dash-case easier to read than lowerCamelCase? I'm a big fan of consistency and the fact that `a.query-selector = 123` means `Object.keys(a) == [querySelector]` and `a.foo-bar != a['foo-bar']` sucks - IMHO. The problem is my code inevitably will need to deal with both the compile-time and runtime names for things. This kind of inconsistency creates endless headaches.
+    * Dash-case (and snake_case) are easier to refactor, as I found in Ruby. The reason is because search-and-replace refactors have to be done carefully so as not to break the right upper-case-lower-case sequence for lowerCamelCase. With dash and snake-case, it's all lower-case! BUT, LiveScript must run on top of JavaScript, and since the JavaScript runtime names are going to be lowerCamelCase and the source code will be dash-case, search and replace is going to be even harder to do -- assuming there is any reference to the runtime names.
+    * lowerCamelCase and UpperCamelCase are the JavaScript standard. For the best interop, it's just best to stick with the standards.
+  * Numbers with underscores - Ruby has that too, but I, frankly, don't find it any more readable than without
+  * Numbers with suffixes - This choice seems odd to me. The suffix of `64000km` is just ignored - which makes them effectively comments. In CaffeineScript `64000km` is treated as a string. This works awesome when working with CSS: `10pt`. 
+2. Pipe Operator
+  * This is perhaps the most interesting feature of LiveScript, but it's not compelling enough for a whole new language. In fact, it's something we could easily add to CaffeineScript as a module of there is demand.
+3. Standard Library
+  * Prelude looks pretty good for programming in a pure-functional style.
+4. Partially Applied Operators and Member Access
+  * This... is actually super cool :). 
+5. Constants
+  * I've thought a lot about declaring constants - for about 25 years - and I still don't find it a good idea. It's the same problem with the rest of [[static typing]] - it's overly restrictive for little real benefit.
+6. Improved Scoping
+  * I'm not thrilled with the syntax, but the ability to shadow variables is nice.
+7. Improved operators associativity
+  * This is comparable in effect to [[binary line starts]]. I think both are nice.
+8. Flatten list comprehensions
+  * Nice. No equivalent in CaffeineScript yet.
+9. Curried Functions
+  * I imagine this is nice, but I still, after 20 years, don't get when Curried functions are actually useful.
+10. New idioms
+  * Async callbacks (<-) ... It's a nice idea, but callbacks are out of fashion. Promises work way better.
