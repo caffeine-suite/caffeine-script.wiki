@@ -60,5 +60,6 @@
 * [[Structuring]]
 
 # Migration
+* [[Language Comparison]]
 * [[Coming from CoffeeScript]]
 * [[Coming from JavaScript]]
