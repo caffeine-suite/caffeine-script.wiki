@@ -20,7 +20,7 @@ if baz
   boom()
 bam()
 
-# deindented, subpared block #2
+# deindented, subparsed block #2
 boom()
 ```
 
