@@ -37,7 +37,7 @@
 * [[Counting Tokens]]
 
 # Applications
-* [[React]]
+* [[React with CaffeineScript]]
 
 # Reference
 * [[Array Literals]]
