@@ -2,9 +2,9 @@
 * [[Home]]
 * [[Get Started]]
 * [[Benefits]]
+* [[Highlights]]
 * [[Productivity is Everything]]
 * [[CaffeineScript Design]]
-* [[Highlights]]
 * [[What is CaffeineScript Good For?]]
 
 # CaffeineMC
