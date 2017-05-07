@@ -1,6 +1,6 @@
 Related: [[Language Comparison]]
 
-1. CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing *consistently* and *universally* throughout the language. [[Complete Indent Block Parsing]] enables: 
+1. CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing *consistently* and *universally* throughout the language. [[Complete Indent-Block Parsing]] enables: 
 	* unrestricted block [[Function Invocation]]
 	* array-blocks
 	* comment-blocks
