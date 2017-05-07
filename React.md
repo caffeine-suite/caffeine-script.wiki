@@ -1,3 +1,5 @@
+Related: [[Declarative Programming]]
+
 CaffeineScript is ideal for React-style programming.
 
 ## Facebook React
