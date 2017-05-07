@@ -29,7 +29,7 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
 * prevent common CoffeeScript bugs
   * block scoping for comprehensions and loops
   * [[smart this-binding]]
-* reducing friction
+* reduced friction 
   * auto variable declaration
   * [[eliminating bracket-matching]]
   * [[smart import]]
