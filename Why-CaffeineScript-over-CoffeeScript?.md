@@ -1,4 +1,4 @@
-Related: [[Language Comparison]], [[Coming from CoffeeScript]]
+Related: [[Language Comparison]], [[Coming from CoffeeScript]], [[Productivity by Design]]
 
 CoffeeScript has the right ideas: everything should return a value, minimize syntax while improving readability, fix JavaScript's bad semantics. It just didn't go far enough. There is a lot of inconsistency in CoffeeScript where those ideals have only been partially achieved. 
 
