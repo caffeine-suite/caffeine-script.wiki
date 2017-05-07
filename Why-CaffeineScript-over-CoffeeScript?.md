@@ -8,9 +8,8 @@ CoffeeScript has the right ideas: everything should return a value, minimize syn
 	* block [[comments]]
 	* block [[string literals]]
 	* and [more](Blocks-Instead-of-Brackets)...
-2. [[Modules and CommonJS]]
-    * 90% reduction in module-related code completely changes how you use them.
+2. [[Streamlined Modules]] reduce module-related code *by over 90%*. It completely changes how modules are used, unleashing their true potential for code organization and refactorability.
 3. Implicit and Block [[Array Literals]] eliminate the need for []-matching, reduce syntax and improve readability.
 4. Readability
-5. Refactorability
+5. Improved refactorability through: increased use of blocks, decreased syntax, refactor-friendly constructs such as [[smart import]], [[auto require]] and [[smart this-binding]]
 6. Streamlined syntax (60% < JavaScript, 10% < CoffeeScript)
