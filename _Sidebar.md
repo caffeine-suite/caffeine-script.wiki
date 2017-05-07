@@ -3,7 +3,7 @@
 * [[Get Started]]
 * [[Benefits]]
 * [[Highlights]]
-* [[Productivity is Everything]]
+* [[Productivity by Design]]
 * [[CaffeineScript Design]]
 * [[What is CaffeineScript Good For?]]
 * [[Language Comparison]]
