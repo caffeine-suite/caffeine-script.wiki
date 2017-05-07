@@ -5,6 +5,7 @@
 * [[Productivity is Everything]]
 * [[CaffeineScript Design]]
 * [[Highlights]]
+* [[What is CaffeineScript Good For?]]
 
 # CaffeineMC
 * [Caffeine Metacompiler](https://github.com/shanebdavis/caffeine-mc/wiki)
