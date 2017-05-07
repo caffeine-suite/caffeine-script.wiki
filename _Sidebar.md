@@ -3,7 +3,7 @@
 * [[Get Started]]
 * [[Benefits]]
 * [[Productivity is Everything]]
-* [[Design]]
+* [[CaffeineScript's Design]]
 * [[Highlights]]
 
 # CaffeineMC
