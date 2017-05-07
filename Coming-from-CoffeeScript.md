@@ -143,7 +143,7 @@ MyComponent
     \\    # still needs an escape
 ```
 
-### Should-Be-Legal and Consistent
+### CoffeeScript's Rough Edges
 
 I've built up a very long list of things that should be legal in CoffeeScript. I find many of them surprising. I believe CaffeineScript can fix most if not all of these.
 
