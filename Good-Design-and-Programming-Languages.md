@@ -1,6 +1,6 @@
 Related: 
 * [[Graphic Design for Languages]]
-* CaffeineScript [[Design]]
+* [[CaffeineScript Design]]
 
 ### Design Matters
 
