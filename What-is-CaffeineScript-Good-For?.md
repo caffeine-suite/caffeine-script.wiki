@@ -2,7 +2,8 @@ Related: [[Language Comparison]], [[Benefits]] and [[Highlights]]
 
 While CaffeineScript is an excellent choice for any JavaScript project, there are certain areas where it particularly excels:
 
-* [[React]]-style (declarative) programming
+* [[React with CaffeineScript]]
+* [[Declarative Programming]]
 
 Example:
 
