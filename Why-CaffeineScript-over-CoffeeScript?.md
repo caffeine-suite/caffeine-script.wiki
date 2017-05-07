@@ -4,7 +4,7 @@
 	* comment-blocks
 	* string-blocks
 	* and more...
-2. [[CommonJS Modules]]
+2. [[Modules and CommonJS]]
   * 90% reduction in module-related code completely changes how you use them.
 3. [[Implicit Arrays]]
 4. Readability
