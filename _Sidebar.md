@@ -24,7 +24,7 @@
 * [[Blocks Instead of Brackets]]
 * [[Binary Line-Starts]]
 * [[Everything Returns a Value]]
-* [[Modules and CommonJS]]
+* [[Streamlined Modules]]
 * [[Scopes]]
 * [[Optional Commas]]
 * [[Semantic Changes]]
