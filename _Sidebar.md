@@ -38,7 +38,7 @@
 
 # Applications
 * [[React with CaffeineScript]]
-* [[NodeJS NPMs with CaffeineScript]]
+* [[NodeJS with CaffeineScript]]
 
 # Reference
 * [[Array Literals]]
