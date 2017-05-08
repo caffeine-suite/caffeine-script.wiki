@@ -16,9 +16,9 @@ class Login extends Component
     Element
       TextElement
         text: :username
-        size: ww: 1, hch: 1
+        size: ww: 1 hch: 1
 
       TextInput
         placeholder: "" enter username here
-        size: ww: 1, hch: 1
+        size: ww: 1 hch: 1
 ```
