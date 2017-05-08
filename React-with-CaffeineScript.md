@@ -61,11 +61,16 @@ ReactDOM.render(<Timer />, mountNode);
 
 #### Completing the Example with Style
 
-The Facebook example above isn't complete. It doesn't include any import statements and it doesn't define mountNode. In CaffeineScript, importing the React libraries AND completely replacing JSX takes just three lines of code:
+The Facebook example above isn't complete. It doesn't include any import statements and it doesn't define mountNode. In CaffeineScript, importing the React libraries AND completely replacing JSX can be done in this much code:
 
 ```coffeescript
-import &react, &reactdom, &ArtStandardLib.createObjectTreeFactories
-  [] :div
+import &react, &reactdom, &ReactDomFactories
+```
+
+```coffeescript
+# ReactDomFactories.caf - reusable lib
+&ArtStandardLib.createObjectTreeFactories
+  [] :div # add all the HTML tag names here
   &react.createElement
 ```
 
