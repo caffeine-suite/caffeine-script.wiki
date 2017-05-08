@@ -14,7 +14,7 @@ Compare in CaffeineScript vs the original source:
 import &crypto
 
 cryptoIntRand = (max) ->
-  [low, high] = crypto.randomBytes 2
+  [low, high] = randomBytes 2
   256 * high + low
   % max
 
