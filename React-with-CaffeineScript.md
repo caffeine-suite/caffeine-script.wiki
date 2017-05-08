@@ -83,7 +83,7 @@ It should come as no surprise that if you are using my [ArtSuite](https://github
 ```coffeescript
 import &ArtSuite
 
-class Timer extends ArtReact.Component
+class Timer extends Component
   @stateFields secondsElapsed: 0
 
   componentDidMount: ->
