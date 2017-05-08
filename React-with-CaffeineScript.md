@@ -13,7 +13,8 @@ class Timer extends Component
     @state = secondsElapsed: 0
 
   componentDidMount: ->
-    @interval = setInterval -> @setState (prevState) -> 
+    @interval = setInterval -> 
+      @setState (prevState) -> 
         secondsElapsed: prevState.secondsElapsed + 1      
       1000
 
