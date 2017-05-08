@@ -2,10 +2,10 @@ Related: [[Language Comparison]], [[Benefits]] and [[Highlights]]
 
 While CaffeineScript is an excellent choice for any JavaScript project, there are certain areas where it particularly excels:
 
-* [[React with CaffeineScript]]
-* [[Declarative Programming]]
+* [[React with CaffeineScript]] and [[Declarative Programming]]
+* [[NodeJS with CaffeineScript]] with [90% reduction in module-specific-code](Streamlined-Modules)
 
-Example:
+React-Style Example:
 
 ```coffeescript
 import &ArtSuite
