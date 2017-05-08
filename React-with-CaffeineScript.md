@@ -4,10 +4,10 @@ CaffeineScript is ideal for React-style programming.
 
 ## Facebook React
 
-Writing React code is cleaner in CaffeineScript. Here is a samle example from the [Facebook React Examples](https://facebook.github.io/react/).
+Writing React code is cleaner in CaffeineScript. Here is a sample example from the [Facebook React Examples](https://facebook.github.io/react/).
 
 ```coffeescript
-# CaffeineScript
+# CaffeineScript - 43 tokens including 2 matching-pairs
 class Timer extends Component
   constructor: ->
     @state = secondsElapsed: 0
@@ -28,7 +28,7 @@ render Timer, mountNode
 ```
 versus
 ```jsx
-// JSX
+// JSX - 114 tokens including 18 matching-pairs
 class Timer extends React.Component {
   constructor(props) {
     super(props);
