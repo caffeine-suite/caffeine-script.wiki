@@ -51,9 +51,11 @@ Unsurprisingly, I like runtime checking. Since the language itself is Turing-com
 
 I'm also, as you might guess, a big believer in [TDD](https://en.wikipedia.org/wiki/Test-driven_development). Even in static-land, you need to write tests. Even if static-typing does capture bugs like some claim, its a tiny faction of the kinds of things you need to test for. If you have a good process, your tests will catch your bugs and communicate your intentions way better than static-typing can. Static typing languages are also notoriously hard to write test-suites for. All together, for me, it's a strike-out for statically-typed languages. 
 
-##### My Testing Style, FYI, Isn't Strict TDD nor Has 100% Coverage
+#### My Testing Style, FYI, Isn't Strict TDD nor Has 100% Coverage
 
 Personally, I write tests and code in alternating order, not necessarily tests-first. What's important is that the testing framework keeps pace with my code and has high, but not necessarily 100% coverage. Getting those last few percent coverage can be very time-costly and it doesn't actually guarantee I've tested everything. Therefor, 100% coverage isn't cost-effective, and can actually be dangerous: high cost, little value, and a false sense of security, much like static typing actually.
+
+* Great blog post on the cost of testing: [The Tragedy of 100% Code Coverage](http://labs.ig.com/code-coverage-100-percent-tragedy)
 
 ### Philosophy of Failure
 
