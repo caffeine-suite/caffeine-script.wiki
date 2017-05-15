@@ -99,6 +99,14 @@ I'm not the only one to notice these ;). Here is a good list from Oreilly.com's 
   - "2" > 1 == true
   - null >= 0 == true
 - Unbound functions should always have this == undefined. In JavaScript, this == global, which is an unmitigated disaster. 
+  - OR - perhaps even better, if you access a function-valued property but don’t immediately invoke it, it is bound to the object you selected it from. BAM! Not sure the runtime for this would be very nice, though... However, it would be powerful:
+    - `foo.bar() == (baz = foo.bar, baz())` even if baz accesses @/this
+    - `subClassedFooInstance.bar != foo.bar`. They would be the same function, but different this-defaults.
+    - which means two big bits of overhead:
+      - Whenever you read a property (without invoking it), a runtime check of its type needs to happen.
+      - If it is a function, a new wrapper-function needs to be created
+      - I suspect the overhead of the invoking the wrapper-function could be optimized away.
+  - NOTE: This is DEFAULT-this binding. The .call and .apply methods would still be able to override the binding.
 
 #### ES6-Specific
 
