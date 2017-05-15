@@ -98,6 +98,7 @@ I'm not the only one to notice these ;). Here is a good list from Oreilly.com's 
   - "2" + 1 == 2 + "1" == "21"
   - "2" > 1 == true
   - null >= 0 == true
+- Unbound functions should always have this == undefined. In JavaScript, this == global, which is an unmitigated disaster. 
 
 #### ES6-Specific
 
