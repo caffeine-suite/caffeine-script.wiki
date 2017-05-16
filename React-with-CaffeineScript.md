@@ -83,7 +83,7 @@ It should come as no surprise that if you are using my [ArtSuite](https://github
 ```coffeescript
 import &ArtSuite
 
-class Timer extends Component
+initArtSuiteApp MainComponent: class Timer extends Component
   @stateFields secondsElapsed: 0
 
   componentDidMount: ->
@@ -98,8 +98,6 @@ class Timer extends Component
     CanvasElement
       RectangleElement color: #eee
       TextElement text: "" Seconds Elapsed: #{@secondsElapsed}
-
-initArtSuiteApp MainComponent: Time
 ```
 
 Notes:
