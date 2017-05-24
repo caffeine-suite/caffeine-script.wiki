@@ -1,7 +1,7 @@
 Related: [[Language Comparison]]
 
-I must admit I had trouble groking the advantages of LiveScript from their documentation, so I'm going off of this:
-[Ten Reasons to Switch from CoffeeScript to LiveScript](http://livescript.net/blog/ten-reasons-to-switch-from-coffeescript.html). My main takeaway is LiveScript is an attempt at making a pure-functional JavaScript. I'm more interested in a mix of OO, FP, Imperative and Declarative programming.
+I must admit I had trouble groking the advantages of LiveScript from their documentation, so I'm went off of this:
+[Ten Reasons to Switch from CoffeeScript to LiveScript](http://livescript.net/blog/ten-reasons-to-switch-from-coffeescript.html). My main takeaway is LiveScript is an attempt at making a pure-functional JavaScript. I'm more interested in supporting a mix of OO, FP, Imperative and Declarative programming styles, so this is a somewhat apples-vs-oranges comparison.
 
 1. Improved Readability
   * dash-case
