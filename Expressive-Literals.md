@@ -1,4 +1,4 @@
-CaffeineScript's powerful, expressive literals allow you to construct complex data-structures in a way that mirrors your data rather than the constraints of the language. The goal is to be able to create data-structures which are each to read. To do this, we need to apply graphical design:
+CaffeineScript's powerful, expressive literals allow you to construct complex data-structures in a way that mirrors your data rather than the constraints of the language. The goal is to be able to create data-structures which are easy to read. To do this, we need to apply graphical design:
 
 * *proximity*: authors can communicate the relatedness of things by putting them near each other
 * *alignment*: Alignment is another way to show what is related to what. It also makes it easy to ignore parts that aren't currently relevant.
