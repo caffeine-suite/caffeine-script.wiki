@@ -13,7 +13,7 @@ I must admit I had trouble groking the advantages of LiveScript from their docum
   * Numbers with underscores - Ruby has that too, but I, frankly, don't find it any more readable than without
   * Numbers with suffixes - This choice seems odd to me. The suffix of `64000km` is just ignored - which makes them effectively comments. In CaffeineScript `64000km` is treated as a string. This works awesome when working with CSS: `10pt`. 
 2. Pipe Operator
-  * This is perhaps the most interesting feature of LiveScript, but it's not compelling enough for a whole new language. In fact, it's something we could easily add to CaffeineScript as a module of there is demand.
+  * This is perhaps the most interesting feature of LiveScript, but it's not compelling enough for a whole new language. In fact, it's something we could easily add to CaffeineScript if there is demand.
 3. Standard Library
   * Prelude looks pretty good for programming in a pure-functional style.
 4. Partially Applied Operators and Member Access
