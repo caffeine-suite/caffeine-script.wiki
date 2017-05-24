@@ -5,7 +5,7 @@ I must admit I had trouble groking the advantages of LiveScript from their docum
 
 1. Improved Readability
   * dash-case
-    * Is dash-case easier to read than lowerCamelCase? 
+    * Is dash-case easier to read than lowerCamelCase? It isn't for me, but it may be for others.
     * LiveScript Con: I'm a big fan of consistency, and the fact that the source-code names are different from the generated JavaScript is a problem. The fact that this LiveScript: `a.query-selector = 123` implies `Object.keys(a) == ["querySelector"]` and this LiveScript is true `a.foo-bar != a['foo-bar']` sucks - IMHO. In my experience, this kind of inconsistency creates endless headaches.
     * LiveScript Pro: Dash-case (and snake_case) are easier to refactor, as I found in Ruby. The reason is because search-and-replace refactors have to be done carefully so as not to break the correct upper-case-lower-case sequence for lowerCamelCase. With dash and snake-case, it's all lower-case! 
     * LiveScript Con: BUT, LiveScript must run on top of JavaScript, and since the JavaScript runtime names are going to be lowerCamelCase and the source code will be dash-case, search and replace is going to be even harder to do -- assuming there is any reference to the runtime names.
