@@ -16,7 +16,7 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
 
 * [[blocks instead of brackets]]
   * indent-blocks reduce the need for escape chars
-    * you can comment a comment-blocks without escapes
+    * you can comment a comment-block without escapes
     * you can quote a quote-block without escapes
   * indent-blocks are faster and less error-prone to refactor
   * indent-blocks collapse nicely in editors
