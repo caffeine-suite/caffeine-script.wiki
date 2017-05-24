@@ -81,6 +81,7 @@ I'm not sure how they define mountNode, so we'd need another line or two for tha
 It should come as no surprise that if you are using my [ArtSuite](https://github.com/imikimi/art-suite/wiki) with [ArtReact](https://github.com/imikimi/art-react/wiki), this same component is even leaner. 
 
 ```coffeescript
+# CaffeineScript + ArtSuite: 37 tokens, 1 matching pair
 import &ArtSuite
 
 initArtSuiteApp MainComponent: class Timer extends Component
