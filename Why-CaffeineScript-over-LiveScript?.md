@@ -5,7 +5,8 @@ I must admit I had trouble groking the advantages of LiveScript from their docum
 
 1. Improved Readability
   * dash-case
-    * Is dash-case easier to read than lowerCamelCase? I'm a big fan of consistency and the fact that `a.query-selector = 123` means `Object.keys(a) == [querySelector]` and `a.foo-bar != a['foo-bar']` sucks - IMHO. The problem is my code inevitably will need to deal with both the compile-time and runtime names for things. This kind of inconsistency creates endless headaches.
+    * Is dash-case easier to read than lowerCamelCase? 
+    * I'm a big fan of consistency, and the fact that the source-code names are different from the generated JavaScript is a problem. The fact that this LiveScript: `a.query-selector = 123` implies `Object.keys(a) == ["querySelector"]` and this LiveScript is true `a.foo-bar != a['foo-bar']` sucks - IMHO. In my experience, this kind of inconsistency creates endless headaches.
     * Dash-case (and snake_case) are easier to refactor, as I found in Ruby. The reason is because search-and-replace refactors have to be done carefully so as not to break the right upper-case-lower-case sequence for lowerCamelCase. With dash and snake-case, it's all lower-case! BUT, LiveScript must run on top of JavaScript, and since the JavaScript runtime names are going to be lowerCamelCase and the source code will be dash-case, search and replace is going to be even harder to do -- assuming there is any reference to the runtime names.
     * lowerCamelCase and UpperCamelCase are the JavaScript standard. For the best interop, it's just best to stick with the standards.
   * Numbers with underscores - Ruby has that too, but I, frankly, don't find it any more readable than without
