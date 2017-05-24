@@ -7,7 +7,7 @@ CaffeineScript is ideal for React-style programming.
 Writing React code is cleaner in CaffeineScript. Here is a sample example from the [Facebook React Examples](https://facebook.github.io/react/).
 
 ```coffeescript
-# CaffeineScript - 43 tokens including 2 matching-pairs
+# CaffeineScript - 43 tokens, 2 matching-pairs, 1 language
 class Timer extends Component
   constructor: ->
     @state = secondsElapsed: 0
@@ -28,7 +28,7 @@ render Timer, mountNode
 ```
 versus
 ```jsx
-// JSX - 114 tokens including 18 matching-pairs
+// JSX - 114 tokens, 18 matching-pairs, 2 languages
 class Timer extends React.Component {
   constructor(props) {
     super(props);
