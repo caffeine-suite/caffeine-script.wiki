@@ -25,8 +25,8 @@ I must admit I had trouble groking the advantages of LiveScript from their docum
 7. Improved operators associativity
   * This is comparable in effect to [[binary line starts]]. I think both are nice.
 8. Flatten list comprehensions
-  * Nice. No equivalent in CaffeineScript yet.
+  * Nice. No equivalent in CaffeineScript yet. However, I'm not convinced flattening is "as it should be." Sometimes its nice, but in my experience that isn't the normal case. I'm not sure its worth a special language feature for - at least for my style of coding.
 9. Curried Functions
-  * I imagine this is nice, but I still, after 20 years, don't get when Curried functions are actually useful.
+  * I imagine this is nice, but I still, after 20 years, don't get when Curried functions are actually useful. The failure is entirely mine.
 10. New idioms
   * Async callbacks (<-) ... It's a nice idea, but callbacks are out of fashion. Promises work way better.
