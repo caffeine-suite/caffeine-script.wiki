@@ -86,6 +86,7 @@ I'm not the only one to notice these ;). Here is a good list from Oreilly.com's 
 - Class-declaration don't allow statements or value properties. CaffeineScript solves this by moving all the class definition except the constructor out of the JavaScript class-definition-block.
 - Class-declaration, like function-declaration, has two identical yet semantically different forms: statement-form vs expression-form. In the former, you can't declare a class with the same name twice. In the latter, it's OK. CaffeineScript only generates expression-form.
 - [a, b...] = c is OK, but [a..., b] = c is not. CoffeeScript solves this. CaffeineScript doesn't right now, since it's considerably more work to do the second case - since ES6 doesn't support it.
+- `{a = 'default'} = {a: null}` - A should be 'default'. CoffeeScript does this right. ES6 gets this wrong.
 
 ### Unaddressed JavaScript Problems
 
