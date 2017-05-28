@@ -79,6 +79,7 @@ I'm not the only one to notice these ;). Here is a good list from Oreilly.com's 
 - Sane replacement for typeof (COMING SOON)
 - All switch-cases are all automatically terminated with 'break'.
 - No function hoisting; all functions are defined in expression-form, not statement-form.
+- "class Foo {constructor() {super()})" - inconsistent, super is invalid of you aren't extending something. In this case, class Foo actually extends Function, which is odd all by itself. It CLEARLY should extend Object, right? Right?!? So, that's what CaffeineScript does. Which, makes using 'super' work just fine, even if you aren't extending anything.
 
 #### ES6-Specific Sharp Edges Solvable with CaffeineScript
 
