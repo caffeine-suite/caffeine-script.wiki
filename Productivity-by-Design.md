@@ -1,5 +1,11 @@
 Related: [[CaffeineScript Design]]
 
+# Progress
+
+All human progress comes down to one thing: do more with less. Progress is a ratcheting process where incremental, small improvements accumulate over time. The individual improvements may seem trivial, but it is the accumulation that exponentially increase our productivity. CaffeineScript is just such an accumulation of trivial improvements culminated in, what I believe to be, a dramatic productivity boost. 
+
+# Productivity and Programming
+
 I believe productivity matters more than anything else in programming. Programming is the most powerful tool ever invented. It is the only true meta-tool. It is a tool that allows you to create *any other tool*. With any [Turing-complete](https://en.wikipedia.org/wiki/Turing_completeness) programming-language, you can create any possible program including *any other programming language*, Turing-complete or not.
 
 The meta-nature of programming means any improvement in productivity creates a virtuous feedback loop. When you can write programs faster, you can write tools faster that in turn help you be even more productive. In other words, productivity improvements are exponential.
