@@ -54,7 +54,7 @@
 * [[Existence Testing]]
 * [[Function Definition]]
 * [[Function Invocation]]
-* [[Is and Instanceof]]
+* [[Is and Instanceof Type Testing]]
 * [[Keywords]]
 * [[Keyword Literals]]
 * [[Number Literals]]
