@@ -7,6 +7,7 @@
 * [[CaffeineScript Design]]
 * [[What is CaffeineScript Good For?]]
 * [[Language Comparison]]
+* [[CHANGELOG]]
 
 # CaffeineMC
 * [Caffeine Metacompiler](https://github.com/shanebdavis/caffeine-mc/wiki)
