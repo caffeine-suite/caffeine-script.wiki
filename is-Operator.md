@@ -32,6 +32,14 @@ a is null         # true
 
 b = {}
 b is b      # true - for any value of b
+
+Type = Array
+value = []
+value is Type # true
 ```
 
 Note: The equality-aspect of 'is' was maintained from CoffeeScript because `null is null` requires equality testing, instead of constructor-based testing. Once we've allowed that, it seems illogical to not also allow `1 is 1` to be true.
+
+### UNSUPPORTED: `is Class`
+
+I'd really like to support an is-class test, but JavaScript doesn't have an efficient way to test if something is a class. Further, `Class` isn't defined, unlike all the other types above.
