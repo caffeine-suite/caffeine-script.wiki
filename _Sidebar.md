@@ -66,7 +66,7 @@
 * [[String Literals]]
 
 ### [[Operators]]
-* [[Existence Testing]]
+* [[existence Operator]]
 * [[is Operator]]
 * [[instanceof Operator]]
 
