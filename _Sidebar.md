@@ -54,7 +54,6 @@
 * [[Existence Testing]]
 * [[Function Definition]]
 * [[Function Invocation]]
-* [[Is and Instanceof Type]]
 * [[Keywords]]
 * [[Keyword Literals]]
 * [[Number Literals]]
@@ -63,6 +62,10 @@
 * [[Regular Expressions]]
 * [[String Literals]]
 * [[Structuring]]
+
+### [[Operators]]
+* [[is Operator]]
+* [[instanceof Operator]]
 
 # Migration
 * [[Coming from CoffeeScript]]
