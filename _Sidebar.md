@@ -42,28 +42,31 @@
 * [[NodeJS with CaffeineScript]]
 
 # Reference
-* [[Array Literals]]
-* [[Auto Export]]
-* [[Smart Import]]
-* [[Smart Require]]
 * [[Class Definition]]
 * [[Comments]]
 * [[Comprehensions and Iteration]]
 * [[Control Structures]]
 * [[Destructuring]]
-* [[Existence Testing]]
 * [[Function Definition]]
 * [[Function Invocation]]
 * [[Keywords]]
+* [[Regular Expressions]]
+* [[Structuring]]
+
+### Modules
+* [[Auto Export]]
+* [[Smart Import]]
+* [[Smart Require]]
+
+### [[Literals]]
+* [[Array Literals]]
 * [[Keyword Literals]]
 * [[Number Literals]]
 * [[Object Literals]]
-* [[Operators]]
-* [[Regular Expressions]]
 * [[String Literals]]
-* [[Structuring]]
 
 ### [[Operators]]
+* [[Existence Testing]]
 * [[is Operator]]
 * [[instanceof Operator]]
 
