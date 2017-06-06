@@ -1,6 +1,6 @@
 Related: [[CaffeineScript Design]]
 
-# Progress of Civilization
+# Civilization Progresses via Incremental Improvements
 
 All human progress comes down to one thing: do more with less. It is a ratcheting process where incremental, small improvements accumulate over time. The individual improvements may seem trivial, but when accumulation they exponentially increase our productivity. CaffeineScript is an accumulation of trivial improvements culminated in, what I believe to be, a dramatic productivity boost. 
 
