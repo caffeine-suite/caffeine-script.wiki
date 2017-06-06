@@ -58,14 +58,14 @@
 * [[Smart Import]]
 * [[Smart Require]]
 
-### [[Literals]]
+### Literals
 * [[Array Literals]]
 * [[Keyword Literals]]
 * [[Number Literals]]
 * [[Object Literals]]
 * [[String Literals]]
 
-### [[Operators]]
+### Operators
 * [[existence Operator]]
 * [[is Operator]]
 * [[instanceof Operator]]
