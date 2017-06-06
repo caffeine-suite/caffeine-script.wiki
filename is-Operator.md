@@ -33,7 +33,3 @@ b is b      # true - for any value of b
 ```
 
 Note: The equality-aspect of 'is' was maintained from CoffeeScript because `null is null` requires equality testing, instead of constructor-based testing. Once we've allowed that, it seems illogical to not also allow `1 is 1` to be true.
-
-### instanceof - for testing if an object is descended from another object
-
-This is the standard JavaScript `instanceof` operator. It turns out it works much like CaffeineScript's `is` operator, it just also looks up the inheritance tree.
