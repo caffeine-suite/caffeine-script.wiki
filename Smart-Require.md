@@ -2,14 +2,14 @@ Related: [[Smart Import]], [[Auto Export]], [[Modules and CommonJs]]
 
 Requiring a lot of things? Having to edit your require statements a lot when you refactor? 
 
-Smart-require reduces syntax and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. Also, if you reference a require more than once, it only requires it the first time and then access the local variable every other time.
+Smart-require reduces syntax and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. 
 
 
 #### Requiring Local Modules
 Example: At compile-time, limited search is performed to find the 'path' module. Let's assume it's in the same directory.
 ```coffeescript
 &Path
-# Equals: Path = require './path'
+# require './path'
 ```
 
 #### Requiring Node Modules and NPMs
@@ -18,7 +18,7 @@ If a local-module is not found, CaffeineScript looks for a Node Module or NPM.
 Example: At compile-time, CaffeineScript finds the node-module 'path'.
 ```coffeescript
 &Path
-# Equals: Path = require 'path'
+# require 'path'
 ```
 
 #### Pathing
@@ -26,25 +26,49 @@ Example: At compile-time, CaffeineScript finds the node-module 'path'.
 When requiring node-modules or local modules you can also append a path to require specific files or subdirectories.
 
 ```coffeescript
+# NOTE: these generated require-strings are based on 
+# your directory structure. These are just possible examples
+# of what might be generated given the smart-require input.
+
 &ArtStandardLib/Types
-# Equals: Types = require 'art-standard-lib/Types'
+# require 'art-standard-lib/Types'
 
 &MyLocalParentDirectory/ASubDir/ASubFile
-# The result is determined by a compile-time search of your directory structure.
-# Example result: Types = require '../../myLocalParentDirectory/a-sub-dir/a_sub_file'
+# require '../../myLocalParentDirectory/a-sub-dir/a_sub_file'
 ```
 
 #### Case Sensitivity
 
-Though CaffeineScript uses a case-normalizing algorithm when looking for modules, the case of your require-string still matters. It is used, exactly as provided, as the local-variable name which is set with the module's exports.
+Though CaffeineScript uses a case-normalizing algorithm when looking for modules. All words are found in a given name-string and their case is normalized:
 
-```coffeescript
-&path
-&pAtH
-# Equals, respectively: 
-#   path = require 'path'
-#   pAtH = require 'path'
-```
+* These are all found by: `&FooBarBaz`
+  * `"foo_bar_baz"`
+  * `"foo-bar-baz"`
+  * `"foo.bar.baz"`
+  * `"foo bar baz"`
+  * `"FooBarBaz"`
+
+For details, see: `ArtStandardLib.getCodeWords`
+
+#### Extensions and Dotted Names
+
+* Basic Idea: extensions are ignored for matching + other magic
+* Advanced Details
+  * When comparing an &String with a file/directory name, first they are both normalized via `ArtStandardLib.getCodeWords` and the normalized &String is look for **anywhere** in the normalized file-name.
+  * If that test passes, we verify that the normalized &String match starts and ends exactly either
+    * at the beginning or end of the normalized file name
+    * OR where there were dots ('.') in the original file-name.
+  * Examples matches:
+    * `&FooJs` matches `foo.js`
+    * `&FooJs` matches `my.foo.js`
+    * `&FooJs` matches `foo.js.bar`
+    * `&FooJs` matches `my.foo.js.bar`
+  * Example non-matches:
+    * `&FooJs` does not match `myFoo.js`
+    * `&FooJs` does not match `my-foo.js`
+    * `&FooJs` does not match `foo.jsBar`
+    * `&FooJs` does not match `foo.js-bar`
+    * `&FooJs` does not match `foo.bar.js`
 
 #### Algorithm
 * normalized-case comparison
