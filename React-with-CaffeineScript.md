@@ -4,7 +4,7 @@ CaffeineScript is ideal for React-style programming.
 
 ## Facebook React
 
-Writing React code is cleaner in CaffeineScript. Here is a sample example from the [Facebook React Examples](https://facebook.github.io/react/).
+Writing React code is cleaner in CaffeineScript. Here is an example from the [Facebook React Examples](https://facebook.github.io/react/).
 
 ```coffeescript
 # CaffeineScript - 43 tokens, 2 matching-pairs, 1 language
