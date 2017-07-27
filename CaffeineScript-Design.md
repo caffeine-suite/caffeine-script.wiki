@@ -67,3 +67,7 @@ My overriding programming goal is therefore intentionally simple:
 > Write less code.
 
 See: [[Counting Tokens]]
+
+### "Stay Beginner" - Jobs
+
+We, the broad programming community, have become normalized to pain. We are used to dealing with syntax errors throughout the day as we code. It's just part of life so common we literally don't think about it anymore. And yet, every syntax error has the potentially to trip us out of flow, break our focus and potentially derail the rest of our productivity for the day. Every freaking one. It happens to me all the time. It's time to stop accepting such terrible design and instead fix our languages and reduce kinds of errors that can happen in the first place.
