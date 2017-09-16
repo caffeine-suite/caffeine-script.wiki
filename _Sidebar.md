@@ -29,7 +29,7 @@
 * [[Streamlined Modules]]
 * [[Scopes]]
 * [[Optional Commas]]
-* [[Semantic Changes]]
+* [[Semantics]]
 * [[Ambiguities]]
 
 # Opinion
