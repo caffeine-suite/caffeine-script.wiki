@@ -10,7 +10,7 @@ Below are the existing and planned semantic changes in CaffeineScript compared t
 * [[Caffeine Truth]] (coming soon)
 * [[Operator Overloading]] (coming soon - if it's performant)
 
-### Sharp Edges Eliminated In CaffeineScript
+### Dangerous Semantics Eliminated in CaffeineScript
 
 
 - '==' means JavaScript's '===' (and '!=' is '!==')
@@ -41,7 +41,7 @@ Below are the existing and planned semantic changes in CaffeineScript compared t
 - [a, b...] = c is OK, but [a..., b] = c is not. CoffeeScript solves this. CaffeineScript doesn't right now, since it's considerably more work to do the second case - since ES6 doesn't support it.
 - `{a = 'default'} = {a: null}` - A should be 'default'. CoffeeScript does this right. ES6 gets this wrong.
 
-### Unaddressed JavaScript Problems
+### Dangerous Semantics Not (Yet) Addressed by CaffeineScript
 
 #### Potentially Addressable
 
