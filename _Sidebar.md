@@ -6,6 +6,7 @@
 * [[Productivity by Design]]
 * [[CaffeineScript Design]]
 * [[What is CaffeineScript Good For?]]
+* [[Get the most out of JavaScript]]
 * [[Language Comparison]]
 * [[CHANGELOG]]
 
