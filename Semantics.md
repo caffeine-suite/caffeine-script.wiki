@@ -1,3 +1,4 @@
+![logo](https://raw.githubusercontent.com/wiki/shanebdavis/caffeine-script/space-quest-3-death.png)
 Does programming JavaScript feel like living a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4)? CaffeineScript follows CoffeeScript's lead and takes it one step further: almost all of JavaScript's nasty little surprises, mostly due to coercion, are prevented with CaffeineScript.
 
 I'm not the only one to notice these ;). Here is a good list from Oreilly.com's JavaScript Book:
