@@ -10,7 +10,9 @@ CaffeineScript basically acts like JavaScript with new syntax, but there are sev
 * [[Caffeine Truth]] (coming soon)
 * [[Operator Overloading]] (coming soon - if it's performant)
 
-#### Sharp Edges Eliminated In CaffeineScript
+### Sharp Edges Eliminated In CaffeineScript
+
+
 - '==' means JavaScript's '===' (and '!=' is '!==')
 - [[Caffeine Truth]] is Ruby-style: only false, null and undefined are falsy (COMING SOON)
 - [[String Interpolation]] converts arrays, null and undefined to useful strings:
