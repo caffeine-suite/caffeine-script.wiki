@@ -2,7 +2,7 @@ CaffeineScript's semantics are mostly the same as JavaScripts. However, one of C
 
 ### Changes from JavaScript's Semantics
 
-CaffeineScript basically acts like JavaScript with new syntax, but there are several cases where JavaScript's semantics are generally acknowledged to be broken. CaffeineScript is fixing most of these:
+Below are the existing and planned semantic changes in CaffeineScript compared to JavaScript:
 
 * [[Globals]]
 * [[Equality]]
