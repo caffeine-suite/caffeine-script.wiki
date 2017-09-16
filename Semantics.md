@@ -1,8 +1,12 @@
-CaffeineScript's semantics are mostly the same as JavaScripts. However, one of CaffeineScripts main goals is to address JavaScript's many dangerous semantics. Some have already been addressed with more to follow.
+Does programming JavaScript feel like living a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4)? CaffeineScript follows CoffeeScript's lead and takes it one step further: almost all of JavaScript's nasty little surprises, mostly due to coercion, are prevented with CaffeineScript.
+
+I'm not the only one to notice these ;). Here is a good list from Oreilly.com's JavaScript Book:
+  * [Awful-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/awful-parts.html)
+  * [Bad-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/bad-parts.html)
 
 ### Changes from JavaScript's Semantics
 
-Below are the existing and planned semantic changes in CaffeineScript compared to JavaScript:
+CaffeineScript's semantics are mostly the same as JavaScripts. However, one of CaffeineScripts main goals is to address JavaScript's many dangerous semantics. Some have already been addressed with more to follow. Below are the existing and planned semantic changes in CaffeineScript compared to JavaScript:
 
 * [[Globals]]
 * [[Equality]]
