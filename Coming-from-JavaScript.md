@@ -52,12 +52,6 @@ It's hard to overestimate the negative impact of language built on first-class-f
   * switch statements
   * while and for loops
   
-### JavaScript's Sharp Edges
+### JavaScript's Dangerous Semantics
 
-Does programming JavaScript feel like living a [SpaceQuest Adventure](https://www.youtube.com/watch?v=z2fmsXzXYA4)? CaffeineScript follows CoffeeScript's lead and takes it one step further: almost all of JavaScript's nasty little surprises, mostly due to coercion, are prevented with CaffeineScript.
-
-I'm not the only one to notice these ;). Here is a good list from Oreilly.com's JavaScript Book:
-  * [Awful-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/awful-parts.html)
-  * [Bad-Parts](http://archive.oreilly.com/pub/a/javascript/excerpts/javascript-good-parts/bad-parts.html)
-
-Read more about how CaffeineScript addresses JavaScript's danegrous [[Semantics]].
+Read more about how CaffeineScript addresses JavaScript's dangerous [[Semantics]].
