@@ -28,7 +28,7 @@ Below are the existing and planned semantic changes in CaffeineScript compared t
   - Variables are automatically declared with "let" in the most-specific scope in which they are assigned.
 - All reserved words can be used as property names just like any other word: (COMING SOON)
   - foo.case == foo['case']
-- [[Is Operator]] and [[Instanceof Type]], a same replacement for `typeof`
+- [[is Operator]] and [[instanceof Operator]], a sane replacement for `typeof`
 - All switch-cases are all automatically terminated with 'break'.
 - No function hoisting; all functions are defined in expression-form, not statement-form.
 - "class Foo {constructor() {super()})" - inconsistent, super is invalid of you aren't extending something. In this case, class Foo actually extends Function, which is odd all by itself. It CLEARLY should extend Object, right? Right?!? So, that's what CaffeineScript does. Which, makes using 'super' work just fine, even if you aren't extending anything.
