@@ -21,6 +21,18 @@ myFunction
 myFunction param1,
   prop1: 123
   param2
+
+# CoffeeScript gets this wrong:
+#   CoffeeScript places doSomethingWith(el) AFTER the for-loop and uses
+#     the {param:123} as the body
+# NOTE: The 'for' keyword is CoffeeScript only. In CaffeineScript, 
+#   use 'array' or 'each' if you want a comprehension or an iteration respectively.
+for el in generateElements
+    param: 123
+  doSomethingWith el
+# should generate the same code as:
+# doSomethingWith el for el in generateElements param: 123
+
 ```
 
 2) Block objects, but no block arrays:
