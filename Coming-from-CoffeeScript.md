@@ -21,7 +21,10 @@ myFunction
 myFunction param1,
   prop1: 123
   param2
+```
 
+Disasters can happen when mixing function invocation with other block-types:
+```coffeescript
 # CoffeeScript gets this wrong:
 #   CoffeeScript places doSomethingWith(el) AFTER the for-loop and uses
 #     the {param:123} as the body
