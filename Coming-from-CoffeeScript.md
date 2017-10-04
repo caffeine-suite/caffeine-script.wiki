@@ -4,6 +4,8 @@ I love CoffeeScript. I just want CoffeeScript to be more. I am a visual person, 
 
 1) Inconsistent and incomplete block-method invocation:
 
+Block-method invocation only works if the first param is an object literal. Change the
+param order and it breaks:
 ```coffeescript
 # OK:
 myFunction 
@@ -25,8 +27,7 @@ myFunction param1,
 
 Disasters can happen when mixing function invocation with other block-types:
 ```coffeescript
-# CoffeeScript
-# THIS:
+# In CoffeeScript this:
 for el in generateElements
     param: 123
   doSomethingWith el
