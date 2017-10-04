@@ -25,17 +25,19 @@ myFunction param1,
 
 Disasters can happen when mixing function invocation with other block-types:
 ```coffeescript
-# CoffeeScript gets this wrong:
-#   CoffeeScript places doSomethingWith(el) AFTER the for-loop and uses
-#     the {param:123} as the body
-# NOTE: The 'for' keyword is CoffeeScript only. In CaffeineScript, 
-#   use 'array' or 'each' if you want a comprehension or an iteration respectively.
+# CoffeeScript
+# THIS:
 for el in generateElements
     param: 123
   doSomethingWith el
-# should generate the same code as:
-# doSomethingWith el for el in generateElements param: 123
 
+# Should be the same as this:
+doSomethingWith el for el in generateElements param: 123
+
+# Instead, it's the same as this:
+for el in generateElements
+  param: 123
+doSomethingWith el
 ```
 
 2) Block objects, but no block arrays:
