@@ -109,6 +109,8 @@ Options:
 
 My answer, based on my own POLS, is the second one - the one with just one array. 
 
+NOTE: This may seem inconsistent with example #1 where adding a block changed the interpretation whereas here, adding a block does not. The difference, again, is that in example #1, the CaffeineScript is expecting a *list*, but here CaffeineScript is expecting a *value*.
+
 ### Example 4
 
 ```coffeescript
