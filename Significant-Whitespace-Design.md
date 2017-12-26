@@ -54,12 +54,14 @@ For example, how should we interpret this?
 ```coffeescript
 # snippet #1
 a = 1
+# JavaScript: a = 1;
 
 # ----- versus:
 
 # snippet #2
 a =  
   1
+# JavaScript: ???
 
 # ----- versus:
 
@@ -67,13 +69,52 @@ a =
 a =
   1
   2
+# JavaScript: a = [1, 2];
 ```
 
 The interpretation of #1 and #3 are already fixed at `a = 1;` and `a = [1, 2];` respectively, but how should #2 be interpreted?
 
 Snippet #2 interpretation options:
 
-1. `a = 1;`
-2. `a = [1];`
+* `a = 1;`
+* `a = [1];`
 
-If I used exactly the same logic as above, in Example #1, I should choose interpretation #2. However, there is something else going on which applies under POLS: what 'kind of thing' are we interpreting in all 3 cases? Because this is an assignment, what is on the right of the '=' is some sort of value. 
+If I used exactly the same logic as above, in Example #1, I should choose interpretation #2. However, there is something else going on which applies under POLS: what 'kind of thing' are we interpreting in all 3 cases? 
+
+* In the first example, a function invocation, we are expecting a *list*
+* In the second example, an assignment, we are expecting a *value*
+
+Via POLS, I think, when we are expecting a value, the default interpretation should be a single value unless, obviously, more than one value is provided.
+
+* Therefor, the correct interpretation of snippet #2 is `a = 1;`
+
+### Example 3
+
+What is the interpretation of snippet #5, below, given snippet #4's interpretation?
+
+```coffeescript
+# snippet #4
+a = 1 2
+# JavaScript: a = [1, 2];
+
+# snippet #5
+a = 
+  1 2
+# JavaScript: ???
+```
+
+Options:
+* `a = [[1, 2]];`
+* `a = [1, 2];`
+
+My answer, based on my own POLS, is the second one - the one with just one array. 
+
+### Example 4
+
+```coffeescript
+# snippet #6
+a = 
+  1 2
+# JavaScript: a = [1, 2];
+
+```
