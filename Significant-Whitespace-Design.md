@@ -124,4 +124,4 @@ a =
 # JavaScript: a = [[1, 2], 3];
 ```
 
-In this example, snippet #7 can no longer be reasonably interpreted as a single array, this it is interpreted as two.
+In this example, snippet #7 can no longer be reasonably interpreted as a single array, so it is interpreted as two.
