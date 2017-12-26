@@ -1,6 +1,6 @@
 ## Guiding Principle
 
-If comparing two possible interpretations, compare the two under the lens if common code edits and use the principle of least surprise.
+If comparing two possible interpretations, compare the two under the lens if common code edits and use the principle of least surprise (POLS).
 
 ### Example 1
 
@@ -47,7 +47,7 @@ foo
   * adding a second parameter, and not touching "1, 2" at all, doesn't change its interpretation at all: `foo([1, 2])` to `foo([1, 2], "alice")`
 
 
-### Example 1
+### Example 2
 
 For example, how should we interpret this?
 
@@ -73,5 +73,7 @@ The interpretation of #1 and #3 are already fixed at `a = 1;` and `a = [1, 2];` 
 
 Snippet #2 interpretation options:
 
-* `a = 1;`
-* `a = [1];`
+1. `a = 1;`
+2. `a = [1];`
+
+If I used exactly the same logic as above, in Example #1, I should choose interpretation #2. However, there is something else going on which applies under POLS: what 'kind of thing' are we interpreting in all 3 cases? Because this is an assignment, what is on the right of the '=' is some sort of value. 
