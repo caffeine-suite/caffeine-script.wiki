@@ -68,3 +68,5 @@ a =
   1
   2
 ```
+
+The interpretation of #1 and #3 are already fixed at `a = 1;` and `a = [1, 2];` respectively, but how should #2 be interpreted? 
