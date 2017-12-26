@@ -1,6 +1,8 @@
-### Guiding Principle
+## Guiding Principle
 
 If comparing two possible interpretations, compare the two under the lens if common code edits and use the principle of least surprise.
+
+### Example 1
 
 For example, how should we interpret this?
 
@@ -44,3 +46,22 @@ foo
   * converting to a block and moving "1, 2" physically in the code changes its interpretation from `foo(1, 2)` to `foo([1, 2])`
   * adding a second parameter, and not touching "1, 2" at all, doesn't change its interpretation at all: `foo([1, 2])` to `foo([1, 2], "alice")`
 
+
+### Example 1
+
+For example, how should we interpret this?
+
+```coffeescript
+a = 1
+
+# vs
+
+a =  
+  1
+
+# vs
+
+a =
+  1
+  2
+```
