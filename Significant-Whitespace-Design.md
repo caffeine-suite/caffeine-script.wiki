@@ -55,13 +55,13 @@ For example, how should we interpret this?
 # 1
 a = 1
 
-# ----- vs
+# ----- versus:
 
 # 2
 a =  
   1
 
-# ----- vs
+# ----- versus:
 
 # 3
 a =
