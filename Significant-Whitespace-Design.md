@@ -52,15 +52,18 @@ foo
 For example, how should we interpret this?
 
 ```coffeescript
+# 1
 a = 1
 
 # vs
 
+# 2
 a =  
   1
 
 # vs
 
+# 3
 a =
   1
   2
