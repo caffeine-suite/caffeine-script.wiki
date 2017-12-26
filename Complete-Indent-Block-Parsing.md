@@ -1,4 +1,4 @@
-Related: [[Blocks-Instead-of-Brackets]]
+Related: [[Blocks-Instead-of-Brackets]], [[Significant-Whitespace-Design]]
 
 CaffeineScript is founded on the idea that it is possible to do Indent-Block parsing consistently and universally throughout the language. Other indent-based languages (Python, CoffeeScript) do a pre-pass (in the lexer) where they essentially insert "{" and "}" brackets around any detected block. I found this approach complex and error-prone, particularly for grammars such as string-blocks with interpolation.
 
