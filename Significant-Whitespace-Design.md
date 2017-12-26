@@ -117,4 +117,9 @@ a =
   1 2
 # JavaScript: a = [1, 2];
 
+# snippet #7
+a = 
+  1 2
+  3
+# JavaScript: a = [[1, 2], 3];
 ```
