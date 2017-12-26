@@ -52,21 +52,26 @@ foo
 For example, how should we interpret this?
 
 ```coffeescript
-# 1
+# snippet #1
 a = 1
 
 # ----- versus:
 
-# 2
+# snippet #2
 a =  
   1
 
 # ----- versus:
 
-# 3
+# snippet #3
 a =
   1
   2
 ```
 
-The interpretation of #1 and #3 are already fixed at `a = 1;` and `a = [1, 2];` respectively, but how should #2 be interpreted? 
+The interpretation of #1 and #3 are already fixed at `a = 1;` and `a = [1, 2];` respectively, but how should #2 be interpreted?
+
+Snippet #2 interpretation options:
+
+* `a = 1;`
+* `a = [1];`
