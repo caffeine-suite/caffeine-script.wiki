@@ -94,12 +94,12 @@ What is the interpretation of snippet #5, below, given snippet #4's interpretati
 
 ```coffeescript
 # snippet #4
-a = 1 2
+a = 1, 2
 # JavaScript: a = [1, 2];
 
 # snippet #5
 a = 
-  1 2
+  1, 2
 # JavaScript: ???
 ```
 
@@ -114,12 +114,12 @@ My answer, based on my own POLS, is the second one - the one with just one array
 ```coffeescript
 # snippet #6
 a = 
-  1 2
+  1, 2
 # JavaScript: a = [1, 2];
 
 # snippet #7
 a = 
-  1 2
+  1, 2
   3
 # JavaScript: a = [[1, 2], 3];
 ```
