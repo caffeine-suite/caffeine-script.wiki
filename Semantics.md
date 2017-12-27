@@ -32,8 +32,6 @@ CaffeineScript's semantics are mostly the same as JavaScripts. However, one of C
   - No implied globals
   - Loops, comprehensions as well as functions define scopes.
   - Variables are automatically declared with "let" in the most-specific scope in which they are assigned.
-- All reserved words can be used as property names just like any other word: (COMING SOON)
-  - foo.case == foo['case']
 - [[is Operator]] and [[instanceof Operator]], a sane replacement for `typeof`
 - All switch-cases are all automatically terminated with 'break'.
 - No function hoisting; all functions are defined in expression-form, not statement-form.
