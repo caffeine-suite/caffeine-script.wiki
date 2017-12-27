@@ -2,6 +2,10 @@ Related: [[Semantics]]
 
 ![GLOBALS ARE BAD, M'KAY?](https://cdn.meme.am/cache/instances/folder984/500x/76823984/mr-mackey-globals-are-bad-mkay.jpg)
 
+### JavaScript's Accidental Globals
+
+In JavaScript, if you assign to an undeclared variable, it is automatically placed in the global scope. This is a huge source for subtle bugs. A mistyped variable name might not break your unit tests, but when integrations happen, that global variable might collide with other globals. Another common pattern is libraries which pass synchronous unit-tests start failing when used in an asynchronous environment.
+
 ### CaffeineScript Handles Globals Differently than JavaScript
 
 * Values read, but not assigned, are imported from the global namespace once, at module load-time.
