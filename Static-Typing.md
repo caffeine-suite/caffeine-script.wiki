@@ -1,10 +1,14 @@
 Related: [[Dynamic Typing]], [[One Size Fits All Fallacy]]
 
-Static typing is all the rage right now in JavaScript land with TypeScript and others, so I feel it's worth clarifying my position.
+# TypeScript
 
-# CaffeineScript
+Is there interested in TypeScript support? If so, with some help, I could add it. CaffeineScript could easily support a modified TypeScript syntax for type annotation and integration into the TypeScript universe.
 
-CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any static typing support. However, CaffeineScript is designed to go beyond a one-size-fits-all language. It's designed to be a platform. Therefor, it's possible that typing extensions, comparable to TypeScript, could be added in the future if there is interest.
+# CaffeineScript and Dynamic/Static Typing
+
+CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any static typing support. However, CaffeineScript is designed to go beyond a one-size-fits-all language. It's designed to be a platform. 
+
+Static typing fans, what do you want? Let me know.
 
 # SBD's Interests
 
@@ -22,7 +26,9 @@ I'm not interested in:
 
 # SBD's Opinion
 
-I don't believe in one-size-fits-all anything. CaffeineScript is for people who love dynamic typing. For different people with different brains, static typing may work great. It's about brain-tool-fit. To all the static-typing fans, cheers! This language probably isn't for you. Below are my personal opinions on static typing. 
+I don't believe in one-size-fits-all anything. CaffeineScript is for people who love dynamic typing. For different people with different brains, static typing may work great. It's about brain-tool-fit. To all the static-typing fans, cheers! If you like CaffeineScript except you want TypeScript or other typing support, let me know. Maybe we can do it. 
+
+Below are my personal opinions on static typing. This is just how my brain works. I recognize and respect other peoples' experiences with static typing.
 
 ### Static Typing Doesn't Prevent Anything but Trivial Bugs
 
