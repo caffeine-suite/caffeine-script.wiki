@@ -92,4 +92,4 @@ One of the huge advantages is dynamic languages are much easier to refactor, for
 
 ### Type Declarations for Documentation and Performance
 
-Given all that, you may be surprised that I do think there are useful roles for type declarations. Static type-checking just isn't one of them. One useful role is to provide structured documentation that smart editors and IDEs can use to give contextually relevant information. Another is type declarations can provide the type-hints optimizers need to dramatic improve performance. I have thoughts on how to evolve CaffeineScript to take advantage of both these down the road.
+Given all that, you may be surprised that I do think there are useful roles for type declarations. Static type-checking just isn't one of them. One useful role is to provide structured documentation that smart editors and IDEs can use to give contextually relevant information. Another is type declarations can provide the type-hints optimizers need to dramatically improve performance. I have thoughts on how to evolve CaffeineScript to take advantage of both these down the road.
