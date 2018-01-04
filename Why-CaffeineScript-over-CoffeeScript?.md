@@ -14,11 +14,15 @@ CoffeeScript has the right ideas: everything should return a value, minimize syn
 4. Improved Readability - You be the judge, but I think CaffeineScript is considerably more readable than even CoffeeScript - which is way better than JavaScript. Approximately 10% less tokens than CoffeeScript overall, consistent use of [[blocks instead of brackets]], more [[string literals]], [[optional commas]]
 5. Improved Refactorability - increased use of blocks, decreased syntax and refactor-friendly constructs such as [[smart import]], [[smart require]] and [[smart this-binding]].
 6. Improved Literals
-  - [[Array Literals]] - Example: `a = 1 2 3`
-  - [[Object Literals]] - Example: `this.is.an.acceptable.key: 123`
-  - [[String Literals]] - Example: `:this.is.a.word-string`
+	* [[Array Literals]] - Example: `a = 1 2 3`
+	* [[Object Literals]] - Example: `this.is.an.acceptable.key: 123`
+	* [[String Literals]] - Example: `:this.is.a.word-string`
 7. Improved [[Comprehensions and Iteration]]
-  - `object` returns an object instead of an array - Example: `object value from foo with value * 2` 
-  - `each` returns the from-object/array like Ruby's .each
-  - `find` returns the first match instead of all matches: `find user in users when user.id < 10`
-  - The `from` value can be an array OR an object, will be detected dynamically and iterated over correctly. No more subtle `in/of` differences.
+	* `object` returns an object instead of an array
+	* `each` returns the from-object/array like Ruby's .each
+	* `find` returns the first match instead of all matches
+	* The `from` value can be an array OR an object, will be detected dynamically and iterated over correctly.         
+        * Example: `array value from [1,2,3] with value * 2 # > [2,4,6]` 
+        * Example: `object value from a:1 b:2 c:3 with value * 2 # a:2 b:4 c:6` 
+        * Example: `find user from users when user.id < 10`
+No more subtle `in/of` differences.
