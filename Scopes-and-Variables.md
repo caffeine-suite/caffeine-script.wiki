@@ -1,5 +1,3 @@
-# CaffeineScript Variable Scopes
-
 # Auto Variable Declaration (Auto-Lets)
 
 Variables are automatically declared in the top-most scope where they are assigned.
