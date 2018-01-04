@@ -17,7 +17,7 @@ let a = function() {
   return (b = 3);
 };
 a();
-Math.max(1, b);
+Math.max(1, global.b);
 ```
 
 # The Scopes
