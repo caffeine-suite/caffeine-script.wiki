@@ -34,6 +34,42 @@ CaffeineScript starts where CoffeeScripts left off, fixing its shortcomings and 
 
 ![logo](https://raw.githubusercontent.com/wiki/shanebdavis/caffeine-script/CaffeineScriptDemo.png)
 
+```JavaScript
+"use strict";
+let Caf = require("caffeine-script-runtime");
+Caf.defMod(module, () => {
+  return Caf.importInvoke(
+    ["FluxComponent", "Element"],
+    [global, require("art-suite")],
+    (FluxComponent, Element) => {
+      let PlayerList;
+      return (PlayerList = Caf.defClass(
+        class PlayerList extends FluxComponent {},
+        function(PlayerList, classSuper, instanceSuper) {
+          this.subscriptions("players.currentPlayers");
+          this.prototype.render = function() {
+            return Element(
+              { childrenLayout: "column" },
+              Caf.each(
+                this.currentPlayers.sort((a, b) => {
+                  return b.score - a.score;
+                }),
+                [],
+                (player, cafK, cafInto) => {
+                  cafInto.push(
+                    require("./PlayerLine")(player, { key: player.name })
+                  );
+                }
+              )
+            );
+          };
+        }
+      ));
+    }
+  );
+});
+```
+
 Related: [ArtSuite](https://github.com/imikimi/art-suite)
 
 ### Live Demo
