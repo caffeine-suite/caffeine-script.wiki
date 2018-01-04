@@ -2,7 +2,7 @@
 
 # Auto Variable Declaration (Auto-Lets)
 
-Variables are automatically declared where they are first used
+Variables are automatically declared in the top-most scope where they are assigned.
 
 # The Scopes
 
