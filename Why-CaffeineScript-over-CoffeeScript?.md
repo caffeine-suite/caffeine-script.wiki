@@ -1,6 +1,6 @@
 Related: [[Language Comparison]], [[Productivity by Design]]
 
-Below is the short list of why use CaffeineScript over CoffeeScript. For a more in-depth discussion: [[Coming from CoffeeScript]].
+Below is the short list of why you should use CaffeineScript over CoffeeScript. For a more in-depth discussion: [[Coming from CoffeeScript]].
 
 CoffeeScript has the right ideas: everything should return a value, minimize syntax while improving readability, fix JavaScript's bad semantics. It just didn't go far enough. There is a lot of inconsistency in CoffeeScript where those ideals have only been partially achieved. 
 
