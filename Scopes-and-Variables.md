@@ -39,6 +39,8 @@ Math.max(1, global.b);
 
 # The Scopes
 
+Each of these constructs define a scope:
+
 * [[Function Definition]]
 * [[Class Definition]]
 * [[Comprehensions and Iteration]]
@@ -47,3 +49,7 @@ Math.max(1, global.b);
 # Compared with CoffeeScript
 
 CaffeineScript's auto-lets are much the same as CoffeeScript's, with one big difference: the body of the `with/do` clause of a comprehension also defines a scope.
+
+# Manual Lets and Const
+
+Is there an interest in manual `let` and `const`? If so, let me know. They wouldn't be hard to add.
