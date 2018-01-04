@@ -21,8 +21,8 @@ CoffeeScript has the right ideas: everything should return a value, minimize syn
 	* `object` returns an object instead of an array
 	* `each` returns the from-object/array like Ruby's .each
 	* `find` returns the first match instead of all matches
-	* The `from` value can be an array OR an object, will be detected dynamically and iterated over correctly.         
-        * Example: `array value from [1,2,3] with value * 2 # > [2,4,6]` 
+	* The `from` value can be an array OR an object, will be detected dynamically and iterated over correctly.
+	* Example: `array value from [1,2,3] with value * 2 # > [2,4,6]` 
         * Example: `object value from a:1 b:2 c:3 with value * 2 # a:2 b:4 c:6` 
         * Example: `find user from users when user.id < 10`
 No more subtle `in/of` differences.
