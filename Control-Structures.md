@@ -58,9 +58,9 @@ Switch statements return the values work just like if-statements: The executed t
 
 ### Basic Loops: `while` and `until`
 
-These give you direct access to JavaScript's basic looping construct: `while`. 
+These give you direct access to JavaScript's basic looping construct: `while`.
 
-COMING SOON: These blocks will define scopes, just like the Caffeine-Specific [[Comprehensions and Iteration]]. See also: [[Scopes]].
+COMING SOON: These blocks will define scopes, just like the Caffeine-Specific [[Comprehensions and Iteration]]. See also: [[Scopes and Variables]].
 
 ```coffeescript
 while foo do bar

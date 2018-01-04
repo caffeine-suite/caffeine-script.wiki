@@ -28,7 +28,7 @@
 * [[Binary Line-Starts]]
 * [[Everything Returns a Value]]
 * [[Streamlined Modules]]
-* [[Scopes]]
+* [[Scopes and Variables]]
 * [[Optional Commas]]
 * [[Semantics]]
 * [[Ambiguities]]

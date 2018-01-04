@@ -2,7 +2,7 @@ Related: [[CaffeineScript Design]]
 
 # Civilization Progresses by Doing More with Less
 
-All the progress we have made from subsistence living to our modern, rich lives comes down to one thing: do more with less. It is a ratcheting process where incremental, small improvements accumulate over time. The individual improvements may seem trivial, but when accumulation they exponentially increase our productivity. CaffeineScript is an accumulation of trivial improvements culminated in, what I believe to be, a dramatic productivity boost. 
+All the progress we have made from subsistence living to our modern, rich lives comes down to one thing: do more with less. It is a ratcheting process where incremental, small improvements accumulate over time. The individual improvements may seem trivial, but when accumulation they exponentially increase our productivity. CaffeineScript is an accumulation of trivial improvements culminated in, what I believe to be, a dramatic productivity boost.
 
 # Productivity and Programming
 
@@ -27,17 +27,17 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * indent-blocks are faster and less error-prone to refactor
   * indent-blocks collapse nicely in editors
 * reduce syntax
-  * reduce the need for named temp vars 
+  * reduce the need for named temp vars
   * streamlined literals
   * block method invocation
 * prevent common JavaScript bugs
-  * JavaScript == 
+  * JavaScript ==
   * JavaScript truth (COMING SOON)
-  * JavaScript toString 
+  * JavaScript toString
 * prevent common CoffeeScript bugs
-  * block [[scopes]] for comprehensions and loops
+  * block [[Scopes and Variables]] for comprehensions and loops
   * [[smart this-binding]]
-* reduced friction 
+* reduced friction
   * auto variable declaration
   * [[eliminating bracket-matching]]
   * [[smart import]]
