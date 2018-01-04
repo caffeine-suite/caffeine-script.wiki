@@ -7,19 +7,17 @@ Variables are automatically declared in the top-most scope where they are assign
 Example:
 ```coffeescript
 # CaffeineScript
-a = 2
-a + b
-
-->
-  b = 3
+a = -> b = 3
+a()
+Math.max 1, b
 
 # JavaScript:
-a = 2;
-a + b;
-return function() {
+let a = function() {
   let b;
   return (b = 3);
 };
+a();
+Math.max(1, b);
 ```
 
 # The Scopes
