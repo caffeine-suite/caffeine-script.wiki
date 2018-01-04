@@ -13,3 +13,5 @@ CoffeeScript has the right ideas: everything should return a value, minimize syn
 2. [[Streamlined Modules]] reduce module-related code *by over 90%*. It completely changes how modules are used, unleashing their true potential for code organization and refactorability.
 4. Improved Readability - You be the judge, but I think CaffeineScript is considerably more readable than even CoffeeScript - which is way better than JavaScript. Approximately 10% less tokens than CoffeeScript overall, consistent use of [[blocks instead of brackets]], more [[string literals]], [[optional commas]]
 5. Improved Refactorability - increased use of blocks, decreased syntax and refactor-friendly constructs such as [[smart import]], [[smart require]] and [[smart this-binding]].
+6. Improved [[Literals]]
+7. Improved [[Comprehensions]]
