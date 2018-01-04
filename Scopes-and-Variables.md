@@ -4,6 +4,24 @@
 
 Variables are automatically declared in the top-most scope where they are assigned.
 
+Example:
+```coffeescript
+# CaffeineScript
+a = 2
+a + b
+
+->
+  b = 3
+
+# JavaScript:
+a = 2;
+a + b;
+return function() {
+  let b;
+  return (b = 3);
+};
+```
+
 # The Scopes
 
 * [[Function Definition]]
