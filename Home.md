@@ -32,8 +32,10 @@ CaffeineScript starts where CoffeeScripts left off, fixing its shortcomings and 
 
 ### Example
 
+CaffeineScript:
 ![logo](https://raw.githubusercontent.com/wiki/shanebdavis/caffeine-script/CaffeineScriptDemo.png)
 
+JavaScript:
 ```JavaScript
 "use strict";
 let Caf = require("caffeine-script-runtime");
