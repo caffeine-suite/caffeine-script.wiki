@@ -38,7 +38,7 @@ Writing hundreds of CoffeeScript files, I've noticed many little things that gri
   * block [[Scopes and Variables]] for comprehensions and loops
   * [[smart this-binding]]
 * reduced friction
-  * auto variable declaration
+  * [[Auto Variable Declaration]]
   * [[eliminating bracket-matching]]
   * [[smart import]]
 * consistency
