@@ -7,13 +7,12 @@ Variables are automatically declared in the top-most scope where they are assign
 Example:
 ```coffeescript
 # CaffeineScript
-global.b = 2
+# global.b == 2
 a = -> b = 3
 a()
 Math.max 1, b # 2
 
 # JavaScript:
-global.b = 2;
 let a = function() {
   let b;
   return (b = 3);
