@@ -39,4 +39,4 @@ if (foo) {
 
 Because a new subparser is started for each block, that block can be parsed arbitrarily. CaffeineScript uses this for string-blocks, comment-blocks and regexp-blocks.
 
-The result is my [Caffeine8](https://github.com/shanebdavis/babel-bridge-js) parser library. This library stands on its own. You can use it to write your own parsers, optionally with complete-indent-block-parsing support.
+The result is my [Caffeine8](https://github.com/caffeine-suite/caffeine-eight) parser library. This library stands on its own. You can use it to write your own parsers, optionally with complete-indent-block-parsing support.
