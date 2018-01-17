@@ -233,6 +233,19 @@ if a then b else c
 for demo in demos
   demo
 .sort()
+
+# You can somewhat solve control-structure.then problem with ()s
+# BUT, be careful:
+# LEGAL:
+(if foo 
+  barPromise()
+).then -> 
+
+# ILLEGAL:
+(
+if foo 
+  barPromise()
+).then -> 
 ```
 
 Control Structures and WhiteSpace
