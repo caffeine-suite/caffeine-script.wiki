@@ -58,5 +58,24 @@ a = b
 
 I chose to change the semantics for the following reasons:
 
-* Though JS/CS's interpretation is logically consistent along one dimension (assignments return the right-value), it breaks several other logically reasonable expectations.
-* Semantic: 
+#### Problems with JavaScript's Destructuring Return-Value
+
+* Though JavaScript's interpretation is logically consistent along one dimension (assignments return the right-value), it breaks several other logically reasonable expectations.
+* With normal assignment decomposing `a = b = c`, into `b = c` and then `a = b` doesn't change the semantics. JavaScript's interpretation of decomposition for destructuring assignment *is not consistent* under decomposition. 
+* It isn't *useful*. There is no leverage in `a = {...} = b` if it only means `a = b`. My experience is destructuring is therefor only used as pure statements of the form: `let {...} = b;` 
+* It isn't syntactically stable:
+
+```javascript
+# given this statement:
+foo = {a, b, c}
+
+# adding this below radically changes its interpretation
+= bar
+```
+
+#### Benefits of CaffeineScript's Restructuring
+
+* logically consistent under decomposition
+* useful in expressions
+* supports using destructuring in a pure-functional way
+* syntactically stable
