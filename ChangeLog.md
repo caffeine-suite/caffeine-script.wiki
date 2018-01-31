@@ -1,3 +1,6 @@
+### v0.50
+* NEW: introducing [[Restructuring]]
+
 ### v0.45
 * NEW: `a is b`
   - `true` iff one of these are `true`:
