@@ -52,6 +52,7 @@
 * [[Function Invocation]]
 * [[Keywords]]
 * [[Regular Expressions]]
+* [[Restructuring]]
 * [[Structuring]]
 
 ### Modules
