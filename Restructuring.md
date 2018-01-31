@@ -60,16 +60,15 @@ I chose to change the semantics for the following reasons:
 
 #### Problems with JavaScript's Destructuring Return-Value
 
-* Though JavaScript's interpretation is logically consistent along one dimension (assignments return the right-value), it breaks several other logically reasonable expectations.
-* Decomposing `a = b = c`, into `b = c` and then `a = b` doesn't change the semantics. JavaScript's interpretation the return value of destructuring-assignment, however, *is not consistent under decomposition*. 
-* It isn't *useful*. There is no leverage in `a = {...} = b` if it only means `a = b`. My experience is destructuring is therefor only used as pure statements of the form: `let {...} = b;` 
-* It isn't syntactically stable:
+* Though JavaScript's interpretation is logically consistent along one dimension (assignments return the right-value), it breaks another, logically reasonable expectations: Decomposing `a = b = c`, into `b = c` and then `a = b` doesn't change the semantics. JavaScript's interpretation the return value of destructuring-assignment, however, *is not consistent under decomposition*. 
+* JavaScript's interpretation isn't *useful*. There is no leverage in `a = {...} = b` if it only means `a = b`. My experience is destructuring is therefor only used as pure statements of the form: `let {...} = b;` 
+* JavaScript's interpretation isn't as syntactically stable:
 
 ```javascript
 # given this statement:
 foo = {a, b, c}
 
-# adding this below radically changes its interpretation
+# adding this below radically changes the interpretation of the line above
 = bar
 ```
 
@@ -78,4 +77,4 @@ foo = {a, b, c}
 * logically consistent under decomposition
 * useful in expressions
 * supports using destructuring in a pure-functional way
-* syntactically stable
+* more syntactically stable (i.e. small edits == small semantic changes)
