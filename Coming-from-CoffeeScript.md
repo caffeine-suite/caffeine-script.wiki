@@ -262,6 +262,7 @@ else baz
 Object literals with comprehensions or tail control structures are a problem in CoffeeScript. 
 ```coffeescript
 # change the order of @a and @b and this works:
+# FIX in CoffeeScript v2!
 class ColorProps
   @a: d for e in f
   @b: g
@@ -315,6 +316,7 @@ switch a
 
 Example F
 ```CoffeeScript
+# FIX in CoffeeScript v2!
 a: b if c
 d: 1
 e: f if g
