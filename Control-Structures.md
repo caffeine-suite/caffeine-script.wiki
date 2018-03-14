@@ -54,7 +54,7 @@ Where testA and testB are arbitrary expressions.
 
 #### Return Values
 
-Switch statements return the values work just like if-statements: The executed then-statement's return value is returned. Also like if-statements, if there is not else-block and the else-block is what would be executed, `undefined` is returned.
+Switch-statements return the values work just like if-statements: The executed then-statement's return value is returned. Also like if-statements, if there is not else-block and the else-block is what would be executed, `undefined` is returned.
 
 ### Basic Loops: `while` and `until`
 
