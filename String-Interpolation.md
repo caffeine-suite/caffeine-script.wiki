@@ -43,6 +43,6 @@ Inspired by Ruby, again, CaffeineScript makes a much better choice of joining th
 
 Given `"#{a}"`, the string produced depends on `a`:
 
-* Array: `a.join ''` (NOT '.', JavaScript's default)
+* Array: `a.join ''` (NOT ',', JavaScript's default)
 * Null/Undefined: '' (NOT 'null' or 'undefined', JavaScript's default)
 * Otherwise, it is passed to JavaScript's standard interpolation routine which calls `a.toString()`
