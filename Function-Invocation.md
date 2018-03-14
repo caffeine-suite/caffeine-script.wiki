@@ -29,7 +29,7 @@ Math.round 123.456  0.1
 ```
 
 ### Implicit Block Function Invocation
-Any value (a) followed by a block is invokes (a) as a function. Each statement in the block is an argument to that function.
+Any value (a) followed by a block invokes (a) as a function. Each statement in the block is an argument to that function.
 
 ```coffeescript
 Math.round 
