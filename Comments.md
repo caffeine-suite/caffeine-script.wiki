@@ -1,6 +1,6 @@
 ### To-EOL Comments
 
-The standard 'script' hash-tag-to-EOL comments are supported with one caveot. They must be followed by at least one whitespace.
+The standard 'script' hash-tag-to-EOL comments are supported with one caveat. They must be followed by at least one whitespace.
 ```coffeescript
 # a comment
 #
