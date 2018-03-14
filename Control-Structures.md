@@ -15,7 +15,7 @@ unless foo then bar else baz
 
 #### Return Values
 
-If and Unless return the value returned by their blocks. If there is not else-block and the test is false-for-if or true-for-unless, then `undefined` is returned.
+If and Unless return the value returned by their blocks. If there is no else-block and the test is false-for-if or true-for-unless, then `undefined` is returned.
 
 ### Multi-Test: `switch`
 
