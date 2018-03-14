@@ -32,7 +32,7 @@ The ability to start a line with a dot (.) or other binary operator reduces synt
 CaffeineScript's binary-operator-line-starts are:
   * Predictable
   * Editable - changing the order of lines has a straightforward result
-  * Reduces the needs for ()s
+  * Reduces the need for ()s
   * Works after *all* statements and expressions
 
 ### Two Simple Rules
