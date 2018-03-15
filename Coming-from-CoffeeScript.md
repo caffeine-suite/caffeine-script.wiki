@@ -6,21 +6,18 @@ I love CoffeeScript. I just want CoffeeScript to be more. I am a visual person, 
 
 Block-method invocation only works if the first param is an object literal. Change the
 param order and it breaks:
+
 ```coffeescript
-# OK:
+# OK in CoffeeScript (and CaffeineScript)
 myFunction 
   prop1: 123
   param1
   param2
 
-# NOT OK:
+# swap the first two parameters, and...
+# NOT OK in CoffeeScript (but OK in CaffeineScript!)
 myFunction 
   param1
-  prop1: 123
-  param2
-
-# Instead you have to use what I consider a very ugly syntax:
-myFunction param1,
   prop1: 123
   param2
 ```
