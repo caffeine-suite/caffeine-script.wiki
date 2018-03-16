@@ -1,6 +1,6 @@
 ### Modules
 
-* [import](Smart Import)
+* [import](Smart-Import)
 
 ### Constants
 
