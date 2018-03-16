@@ -42,7 +42,7 @@ Each of these constructs define a scope:
 * [[Function Definition]]
 * [[Class Definition]]
 * [[Comprehensions and Iteration]]
-* [[Control Structures]] (`while` and `until` loops bodies define scopes, `if` and `untils` do not)
+* [[Control Structures]] (`while` and `until` loops bodies define scopes, `if` and `unless` do not)
 
 # Compared with CoffeeScript
 
