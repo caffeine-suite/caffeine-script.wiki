@@ -39,6 +39,6 @@ class JsonParser extends &CaffeineEight.Parser
 ```
 
 ### CaffeineScript Enhancements for Declarative Programming 
-* [[Class Definition]] which allow method invocation as well as declaration
+* [[Class Definition]] which allows method invocation as well as declaration
 * [[Blocks Instead of Brackets]]
 * [[Expressive Literals]]
