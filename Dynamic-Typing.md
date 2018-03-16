@@ -14,7 +14,7 @@ Related: [[Static Typing]]
 
 ### No more Weak Typing
 
-CaffeineScript strives to eliminate JavaScript's weak typing with [[Semantic Changes]]:
+CaffeineScript strives to eliminate JavaScript's weak typing with minor changes to JavaScript's [[Semantics]]:
 
 * [[Caffeine Truth]] (coming soon)
 * [[Operator Overloading]] (coming soon - if it's performant)
