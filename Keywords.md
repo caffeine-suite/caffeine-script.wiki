@@ -29,7 +29,7 @@
 * instanceof
 * [is | isnt](is-operator)
 
-### Control Structurs
+### [[Control Structures]]
 
 * switch
 * when
@@ -40,7 +40,7 @@
 * while
 * unless
 
-### Comprehensions
+### [[Comprehensions]]
 
 * array
 * each
