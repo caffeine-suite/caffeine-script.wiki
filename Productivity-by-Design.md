@@ -14,7 +14,7 @@ Programming productivity is the most powerful feedback-loop I know.
 
 #### What about Requirements?
 
-Productivity even supersedes requirements. If a language cannot meet your performance, compatibility or other requirements, then using it is a waste of time. i.e. Using it is negatively productive.
+Productivity even supersedes requirements. If a language cannot meet your performance, compatibility or other requirements, then using it is a waste of time. Using it is therefor counterproductive.
 
 ### CaffeineScript is Designed for Productivity
 
