@@ -40,7 +40,7 @@
 * while
 * unless
 
-### [[Comprehensions]]
+### [Comprehensions](Comprehensions-and-Iteration)
 
 * array
 * each
