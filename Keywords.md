@@ -71,6 +71,7 @@
 * of
 * yes | on
 * no | off
+* typeof
 
 ### Reserved but not Used (future CaffeineScript)
 
