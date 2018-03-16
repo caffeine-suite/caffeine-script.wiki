@@ -1,0 +1,81 @@
+### Modules
+
+import
+
+### Constants
+
+* true
+* false
+* null
+* undefined
+
+### Untranslated JavaScript Globals
+
+* global
+* require
+* module
+* eval
+
+### Object Oriented
+
+* super
+* class
+* new
+* this
+* delete
+
+### Introspection
+
+* instanceof
+* is
+* isnt
+
+### Control Structurs
+
+* switch
+* when
+* then
+* else
+* if
+* until
+* while
+* unless
+
+### Comprehensions
+
+* array
+* each
+* find
+* object
+* from | in
+* with | do
+* into | returning
+
+
+### Error Handling
+
+* try
+* catch
+* throw
+
+### Logic
+
+* and
+* or
+* not
+
+### Reserved but not Used (from CoffeeScript)
+
+* for
+* return
+* break
+* of
+* yes | on
+* no | off
+
+### Reserved but not Used (future CaffeineScript)
+
+* extract
+* reduce | inject
+* promise | await
+* to | by | short | skip
