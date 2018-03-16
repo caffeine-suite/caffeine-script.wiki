@@ -18,8 +18,8 @@
 
 ### Object Oriented
 
+* [class](class-definition)
 * super
-* class
 * new
 * this
 * delete
