@@ -8,4 +8,4 @@ Pure-functional programming has zero side-effects. Functional Oriented programmi
 * [[Everything Returns a Value]]
 * [[Smart This-Binding]] helps bridge the FOP-OOP gap
 * [[Comprehensions and Iteration]] allows you to express complex 'loops' in a declarative, functional way
-* [[Expressive Literals]], including [[Structuring]], [[Destructuring]] and [[Restructuring]] allow you to construct and disassemble complex data-structures with little or now imperative code
+* [[Expressive Literals]], including [[Structuring]], [[Destructuring]] and [[Restructuring]] allow you to construct and disassemble complex data-structures with little or no imperative code
