@@ -41,7 +41,7 @@ Each of these constructs define a scope:
 
 * [[Function Definition]]
 * [[Class Definition]]
-* [[Comprehensions and Iteration]]
+* [[Comprehensions and Iteration]] (`when` and `with/do` blocks define scopes, `from/in` and `into/returning` are evaluated before and outside the comprehension and thus do not)
 * [[Control Structures]] (`while` and `until` loops bodies define scopes, `if` and `unless` do not)
 
 # Compared with CoffeeScript
