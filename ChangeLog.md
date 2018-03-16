@@ -1,4 +1,4 @@
-### ^0.52.1
+### v0.52.1
 
 ```
 FIXED:
@@ -36,7 +36,7 @@ FIXED: "when" one-liner should handle ';' correctly:
     () => {log(k); return test(k);}
 ```
 
-### ^0.52
+### v0.52
 
 NEW: Can use the old CoffeeScript function invocation style wheren you list some args on the first line, then a comman, then a block with the remaining args.
 
