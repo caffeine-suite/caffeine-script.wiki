@@ -27,8 +27,7 @@
 ### Introspection
 
 * instanceof
-* is
-* isnt
+* [is | isnt](is-operator)
 
 ### Control Structurs
 
