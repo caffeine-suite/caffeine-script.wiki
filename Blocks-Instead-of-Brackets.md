@@ -2,7 +2,7 @@ This is one of CaffeineScript's primary strategies for [[eliminating bracket-mat
 
 Related: [[Complete Indent-Block Parsing]]
 
-## What is an Indent-Block ("Block" for short)
+## Definitions: What is an Indent-Block?
 
 An indent-block is a sequence of lines in code with the same number of spaces at the start of the line. 
 
