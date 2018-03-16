@@ -39,7 +39,7 @@ CaffeineScript's binary-operator-line-starts are:
 
 #### 1. Start a line with a Binary or Dot Operator
 
-Starting a line with a binary operator applies the operator to the result of the previous line. Think of it as-if the previous line had ()s around the whole line.
+Starting a line with a binary operator applies the operator to the result of the previous line. Think of it as if the previous line had ()s around the whole line.
 
 ```coffeescript
 a + b
