@@ -38,7 +38,7 @@ FIXED: "when" one-liner should handle ';' correctly:
 
 ### v0.52
 
-NEW: Can use the old CoffeeScript function invocation style wheren you list some args on the first line, then a comman, then a block with the remaining args.
+NEW: Can use the old CoffeeScript function invocation style where you list some args on the first line, then a comma, then a block with the remaining args.
 
 ```coffeescript
 a b,
