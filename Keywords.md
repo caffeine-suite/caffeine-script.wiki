@@ -79,3 +79,4 @@
 * reduce | inject
 * promise | await
 * to | by | short | skip
+* mixin
