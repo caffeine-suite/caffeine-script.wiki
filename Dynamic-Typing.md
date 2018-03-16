@@ -10,7 +10,7 @@ Related: [[Static Typing]]
   * less to refactor
 * rapid prototyping
 * testing is easy
-* compilers can do a lot to detect types an generate efficient code
+* compilers can do a lot to detect types and generate efficient code
 
 ### No more Weak Typing
 
