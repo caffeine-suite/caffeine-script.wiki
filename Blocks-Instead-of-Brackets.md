@@ -4,7 +4,7 @@ Related: [[Complete Indent-Block Parsing]]
 
 ## Definitions: What is an Indent-Block? ('Block' for short)
 
-An indent-block is a sequence of lines in code with the same number of spaces at the start of the line. 
+An indent-block is a sequence of lines in code with the same number of spaces at the start of the line. (With one exception: sub-blocks, see below.)
 
 Lines with no spaces at the start are sometimes referred to as "at the root" (... 'of the tree').
 
@@ -30,7 +30,9 @@ I *highly* recommend, however, that you always use spaces and never tabs, but it
 
 ### Subblocks and "Nesting"
 
-Blocks can have blocks inside them sometimes referred to as "sub", "nested" or "child" blocks. A sub-block has at least one more space or tab at the beginning of the line than it's "parent" or "enclosing" block. Example:
+Blocks can have blocks inside them sometimes referred to as "sub", "nested" or "child" blocks. A sub-block has at least one more space or tab at the beginning of the line than it's "parent" or "enclosing" block. Sub-blocks are considered to be "in" or "a part of" their parent block.
+
+Example:
 
 ```
 This is at the root level.
