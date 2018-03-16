@@ -2,6 +2,52 @@ This is one of CaffeineScript's primary strategies for [[eliminating bracket-mat
 
 Related: [[Complete Indent-Block Parsing]]
 
+## What is an Indent-Block ("Block" for short)
+
+An indent-block is a sequence of lines in code with the same number of spaces at the start of the line. 
+
+Lines with no spaces at the start are sometimes referred to as "at the root" (... 'of the tree').
+
+Example:
+
+```
+This line is in not in an indent-block because it has no spaces.
+  This line starts an indent-block.
+  This one is in the middle of the block.
+  This line is at the end of the indent-block.
+
+This line is back at the "root."
+  This line starts the second indent-block.
+```
+
+### Spaces, Tabs and Indents
+
+The 'indent' of a line is the number of spaces at it's start. A line with more 'indentation' has more spaces.
+
+I'll always use the word 'spaces' to talk about blocks and their indents, but tabs are accepted to. However, CaffeineScript has a special limitation: all your indents must either be all-spaces OR all-tabs. You can't mix them. Why? Because both are invisible or 'white-spaces' - and it can lead to terrible confusion for a language which uses the *count* of tabs or spaces to determine indent-levels. Don't worry, the compiler will make it clear if you mix them. 
+
+I *highly* recommend, however, that you always use spaces and never tabs, but it's a personal preference. I like my code to look the same no matter what editor or console I view it in. Since tabs can be interpreted differently in different views, tab-based indents don't present consistently in all cases. It just makes it harder for me to read the code.
+
+### Subblocks and "Nesting"
+
+Blocks can have blocks inside them sometimes referred to as "sub", "nested" or "child" blocks. A sub-block has at least one more space or tab at the beginning of the line than it's "parent" or "enclosing" block. Example:
+
+```
+This is at the root level.
+  This is in the first block.
+  This is too.
+    This is in a sub-block.
+    Still in the sub-block
+  Back to the first block.
+
+Back to the root.
+  Starting the second block.
+    Starting a sub-block in the second-block.
+  Back to the second block.
+
+Back to the root.
+```
+
 ## Features Using Blocks
 * [[String Literals]]
 * [[Object Literals]]
