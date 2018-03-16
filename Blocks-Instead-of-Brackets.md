@@ -50,7 +50,7 @@ Back to the root.
 Back to the root.
 ```
 
-## Features Using Blocks
+## CaffeineScript Features Using Blocks
 * [[String Literals]]
 * [[Object Literals]]
 * [[Array Literals]]
