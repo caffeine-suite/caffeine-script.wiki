@@ -23,20 +23,12 @@ require('caffeine-mc/register');
 And then you can require any `.caf` file just like you would any `.js` file. Note that `.js` files with the same base-name have priority when in the same directory.
 
 ##### Webpack - webpack.config.js
-```javascript
-module.exports = {
-  module: {
-    rules: [{
-      test: /\.caf$/,
-      use: ['caffeine-mc/webpack-loader']
-    }]
-  }
-}
-```
+
+Learn more about setting up CaffeineScript for browser-development with webpack [here](https://github.com/caffeine-suite/caffeine-script-webpack-demo). 
 
 ### Syntax Highlighting
 
-* **github**: The closest option is CoffeeScript. It's OK, but it misses a lot. Github does not allow 3rd party syntax highlighting. We need your help! Please contribute to the [this conversation](https://github.com/github/linguist/issues/2598) or [this one](https://github.com/github/linguist/issues/1792).
+* **github**: The closest option is CoffeeScript. It's OK, but it misses a lot. Github does not allow 3rd party syntax highlighting. We need your help! Please contribute to [this conversation](https://github.com/github/linguist/issues/2598) or [this one](https://github.com/github/linguist/issues/1792).
 * **sublimetext 3**: 99% complete highlighting is included in the caffeing-script npm, but not yet bundled for SublimeText. You can get the files [here](https://github.com/shanebdavis/caffeine-script/tree/master/editors). On mac, copy them into `~/Library/Application\ Support/Sublime\ Text\ 3/Packages/User/`.
 * **textmate**: Nothing yet. How hard is it to translate the SublimeText file?
 
