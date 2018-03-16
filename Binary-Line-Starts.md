@@ -129,7 +129,7 @@ foo = bar
 # (foo = bar).fud();
 ```
 
-To capture the result of a more complex computation, leverage the fact that '=' can take a block for its right-hand-side (r-value):
+To capture the result of a more complex computation, leverage the fact that '=' can take a block for its right-hand-side value (i.e. its "r-value"):
 ```coffeescript
 foo = 
   bar + baz
