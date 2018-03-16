@@ -56,6 +56,8 @@ Back to the root.
 * [[Array Literals]]
 * [[Comments]]
 * [[Function Invocation]]
+* [[Comprehensions and Iteration]]
+* [[Control Structures]]
 
 ### New Block-Types in CaffeineScript
 #### Block [[Function Invocation]]
