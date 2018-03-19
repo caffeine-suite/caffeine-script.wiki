@@ -24,7 +24,7 @@ This line is back at the "root."
 
 The 'indent' of a line is the number of spaces at its start. A line with more 'indentation' has more spaces.
 
-I'll always use the word 'spaces' to talk about blocks and their indents, but tabs are accepted to. However, CaffeineScript has a special limitation: all your indents must either be all-spaces OR all-tabs. You can't mix them. Why? Because both are invisible or 'white-spaces' - and it can lead to terrible confusion for a language which uses the *count* of tabs or spaces to determine indent-levels. Don't worry, the compiler will make it clear if you mix them. 
+I'll always use the word 'spaces' to talk about blocks and their indents, but tabs are accepted too. However, CaffeineScript has a special limitation: all your indents must either be all-spaces OR all-tabs. You can't mix them. Why? Because both are invisible or 'white-spaces' - and it can lead to terrible confusion for a language which uses the *count* of tabs or spaces to determine indent-levels. Don't worry, the compiler will make it clear if you mix them. 
 
 I *highly* recommend, however, that you always use spaces and never tabs, but it's a personal preference. I like my code to look the same no matter what editor or console I view it in. Since tabs can be interpreted differently in different views, tab-based indents don't present consistently in all cases. It just makes it harder for me to read the code.
 
