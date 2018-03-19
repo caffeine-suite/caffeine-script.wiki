@@ -11,7 +11,7 @@ Lines with no spaces at the start are sometimes referred to as "at the root" (..
 Example:
 
 ```
-This line is in not in an indent-block because it has no spaces.
+This line is not in an indent-block because it has no spaces.
   This line starts an indent-block.
   This one is in the middle of the block.
   This line is at the end of the indent-block.
