@@ -26,11 +26,11 @@ The 'indent' of a line is the number of spaces at its start. A line with more 'i
 
 I'll always use the word 'spaces' to talk about blocks and their indents, but tabs are accepted too. However, CaffeineScript has a special limitation: all your indents must either be all-spaces OR all-tabs. You can't mix them. Why? Because both are invisible or 'white-spaces' - and it can lead to terrible confusion for a language which uses the *count* of tabs or spaces to determine indent-levels. Don't worry, the compiler will make it clear if you mix them. 
 
-I *highly* recommend, however, that you always use spaces and never tabs, but it's a personal preference. I like my code to look the same no matter what editor or console I view it in. Since tabs can be interpreted differently in different views, tab-based indents don't present consistently in all cases. It just makes it harder for me to read the code.
+I *highly* recommend, however, that you always use spaces and never tabs. It's a personal preference. I like my code to look the same no matter what editor or console I view it in. Since tabs can be interpreted differently in different views, tab-based indents don't present consistently in all cases. It just makes it harder for me to read the code.
 
 ### Subblocks and "Nesting"
 
-Blocks can have blocks inside them sometimes referred to as "sub", "nested" or "child" blocks. A sub-block has at least one more space or tab at the beginning of the line than it's "parent" or "enclosing" block. Sub-blocks are considered to be "in" or "a part of" their parent block.
+Blocks can have blocks inside them. They are sometimes referred to as "sub", "nested" or "child" blocks. A sub-block has at least one more space or tab at the beginning of the line than its "parent" or "enclosing" block. Sub-blocks are considered to be "in" or "a part of" their parent block.
 
 Example:
 
