@@ -4,7 +4,9 @@ Related: [[Semantics]]
 
 ### JavaScript's Accidental Globals
 
-In JavaScript, if you assign to an undeclared variable, it is automatically placed in the global scope. This is a huge source for subtle bugs. A mistyped variable name might not break your unit tests, but when integrations happen, that global variable might collide with other globals. Another common pattern is libraries which pass synchronous unit-tests start failing when used in an asynchronous environment.
+In JavaScript, if you assign a value to an undeclared variable, the resultant new variable is automatically placed/anchored in the global scope. This is a huge source for subtle bugs. A mistyped variable name often passes unit tests only to fail when pulled together with other modules into the final program.
+
+These conflicts can be particularly tricky to track down. They can happen between two third-party libraries, breaking your own program even though there is no bug in your code. Further, these failures are often triggered along unrepeatable, asynchronous execution paths.
 
 ### CaffeineScript Handles Globals Differently than JavaScript
 

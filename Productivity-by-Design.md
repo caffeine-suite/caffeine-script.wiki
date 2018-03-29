@@ -2,7 +2,7 @@ Related: [[CaffeineScript Design]]
 
 # Civilization Progresses by Doing More with Less
 
-All the progress we have made from subsistence living to our modern, rich lives comes down to one thing: do more with less. It is a ratcheting process where incremental, small improvements accumulate over time. The individual improvements may seem trivial, but with accumulation they exponentially increase our productivity. CaffeineScript is an accumulation of trivial improvements culminated in, what I believe to be, a dramatic productivity boost.
+All the progress we have made from subsistence living to our modern, rich lives comes down to one thing: do more with less. It is a ratcheting process where incremental, small improvements accumulate over time. The individual improvements may seem trivial, but with accumulation they exponentially increase our productivity. CaffeineScript is an accumulation of trivial improvements culminating in what I believe to be a dramatic productivity boost.
 
 # Productivity and Programming
 
@@ -14,7 +14,7 @@ Programming productivity is the most powerful feedback-loop I know.
 
 #### What about Requirements?
 
-Productivity even supersedes requirements. If a language cannot meet your performance, compatibility or other requirements, then using it is a waste of time. Using it is therefor counterproductive.
+Productivity even supersedes requirements. If a language cannot meet your performance, compatibility or other requirements, then using it is a waste of time. Using it is therefore counterproductive.
 
 ### CaffeineScript is Designed for Productivity
 

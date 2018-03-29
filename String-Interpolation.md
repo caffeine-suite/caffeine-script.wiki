@@ -2,7 +2,7 @@ Related: [[Semantics]]
 
 ### JavaScript to-String Conversion Problems with null and undefined
 
-JavaScript converts `null` and `undefined` to `'null'` and `'undefined'` respectively, which is not very useful. In Ruby, `"Hello #{nil}"` becomes "Hello ". Not the best example, but it can be very useful sometimes to have nil become the empty string for concatenation purposes. I've never seen JavaScript's version be useful except for exposing an internal bug all the way to the end user.
+JavaScript converts `null` and `undefined` to `'null'` and `'undefined'` respectively, which is not very useful. In Ruby, `"Hello #{nil}"` becomes "Hello ". Not the best example, but it can be very useful sometimes to have nil become the empty string for concatenation purposes. I've never seen JavaScript's version be useful, except for exposing an internal bug all the way to the end user.
 
 ```javascript
 "Hello " + null
@@ -18,7 +18,7 @@ Another less-than-optimal choice in JavaScript is how it converts arrays to stri
 # > "1,2,3"
 ```
 
-Inspired by Ruby, again, CaffeineScript makes a much better choice of joining the array with ''. This is particularly useful if you have an array of strings: 
+Inspired by Ruby, again, CaffeineScript makes a much better choice of joining the array with '', i.e. without any added array-element-separator-characters in the final output string. This is particularly useful if you have an array of strings: 
 
 ```CoffeeScript
 # CaffeineScript

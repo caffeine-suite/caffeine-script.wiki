@@ -1,4 +1,4 @@
-Object literals can be implicit, explicit-to-end-of-line, explicit-blocks, or traditional JavaScript-style:
+Object literals can be implicit, explicit-to-end-of-line(EOL), explicit-blocks, or traditional JavaScript-style:
 
 ```coffeescript
 # implicit comma after simple literals
@@ -8,7 +8,7 @@ a = foo: 1  bar: 2
 a = foo: 1, bar: 2
 
 # basic implicit block form
-a = 
+a =
   foo: 1
   bar: 2
 
@@ -26,7 +26,7 @@ a = {foo: 1, bar: 2}
 
 ### Arrays of Objects
 
-Sometimes you want an array of objects, not just one object. 
+Sometimes you want an array of objects, not just one object.
 
 ```coffeescript
 a =
@@ -67,15 +67,15 @@ a = [
 ]
 ```
 
-Duplicate property names in Object-literals start a new object in the list: (COMING SOON)
+Duplicate property names in object-literals start a new object in the list: (COMING SOON)
 ```coffeescript
-a = 
+a =
   foo: 1
   bar: 100
   foo: 2
   foo: 3
 
-a = 
+a =
   {} foo: 1, bar: 100
   {} foo: 2
   {} foo: 3

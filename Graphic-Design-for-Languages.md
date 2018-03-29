@@ -1,4 +1,4 @@
-I'm a very visual person. My first attempt at writing a programming language was 100% visual - with flow-chart-like diagrams. The reality, though, is nothing is more concise than language for expressing code. However, I still believe strongly in the visual design of a language. We read 100x more code than we write. Therefor, designing a language to be read is extremely important. One aspect of achieving that are using the principles of graphic design:
+I'm a very visual person. My first attempt at writing a programming language was 100% visual - with flow-chart-like diagrams. The reality, though, is nothing is more concise than language for expressing code. However, I still believe strongly in the visual design of a language. We read 100 times more code than we write. Therefore, designing a language to be read is extremely important. One aspect of achieving that, is using the principles of graphic design:
 
 * alignment
 * contrast
@@ -51,7 +51,7 @@ Alignment-oriented features enhance both reading and editing. Together with edit
 
 #### Contrast and Noise
 
-In a programming language, I think of contrast as being the signal-to-noise ratio. How much information content does a line of code convey for a given set of symbols? JavaScript has a considerably lower signal-to-noise ratio. There is a great deal of information redundancy. 
+In a programming language, I think of contrast as being the signal-to-noise ratio. How much information content does a line of code convey for a given set of symbols? JavaScript has a considerably lower signal-to-noise ratio, i.e. a great deal of information redundancy. 
 
 #### Proximity
 
@@ -62,13 +62,13 @@ TODO - thoughts:
 
 #### Repetition
 
-Inconsistent Repetition Example: From the Alignment example above: In JavaScript, arrays, object literals and function arguments require *inner-commas*. When place one per line, this means the last line must not have an end-comma. This makes reading slightly harder because it's more information for the brain to process, but more significantly, it makes edits like changing the order of a list significantly more difficult and error-prone.
+Inconsistent Repetition Example: From the Alignment example above: In JavaScript, arrays, object literals and function arguments require *inner-commas*. When placed one per line, this means the last line must not have an end-comma. This makes reading slightly harder because it's more information for the brain to process. But more significantly, it makes edits like changing the order of a list significantly more difficult and error-prone.
 
 #### Whitespace
 
 TODO - thoughts:
 
-* Caf white-space has meaning, but it is designed to be structured, simple and consistent
+* CaffeineScript white-space has meaning, but it is designed to be structured, simple and consistent
   * [[Blocks instead of Brackets]]
   * [[Binary Line Starts]]
-* Less symbol-noise, means white-space has more gravity - by contrast. Therefor, a few extra spaces can go much further to contrast two parts of code by creating some separation - via whitespace.
+* Less symbol-noise, means white-space has more gravity - by contrast. Therefore, a few extra spaces can go much further to contrast two parts of code by creating some separation - via whitespace.

@@ -1,4 +1,4 @@
-All [JavaScript ES6 Number Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_dates) are accepted:
+All [JavaScript ES6 (EcmaScript6) Number Literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_dates) are accepted:
 
 ### Decimal
 
@@ -9,7 +9,7 @@ All [JavaScript ES6 Number Literals](https://developer.mozilla.org/en-US/docs/We
 
 ### Binary
 
-Binary number syntax uses a leading zero followed by a lowercase or uppercase Latin letter "B" (0b or 0B).
+Binary number syntax uses a leading zero, followed by a lowercase or uppercase Latin letter "B" (0b or 0B).
 
 ```coffeescript
 0b10000000000000000000000000000000 # 2147483648
@@ -19,7 +19,7 @@ Binary number syntax uses a leading zero followed by a lowercase or uppercase La
 
 ### Octal numbers
 
-Octal number is supported with by prefixing a number with "0o":
+Octal numbers are supported, by prefixing an octal number with "0o":
 
 ```coffeescript
 0o755 # 493
@@ -28,7 +28,7 @@ Octal number is supported with by prefixing a number with "0o":
 
 ### Hexadecimal
 
-Hexadecimal number syntax uses a leading zero followed by a lowercase or uppercase Latin letter "X" (0x or 0X).
+Hexadecimal number syntax uses a leading zero, followed by a lowercase or uppercase Latin letter "X" (0x or 0X).
 
 ```coffeescript
 0xFFFFFFFFFFFFFFFFF # 295147905179352830000

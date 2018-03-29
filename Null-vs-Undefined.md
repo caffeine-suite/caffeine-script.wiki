@@ -16,7 +16,7 @@ Which implies the following:
 
 ### Undefined Exceptions
 
-Another unfortunate concept in JavaScript is reading a declared yet not-yet-assigned variable returns an undefined value, but reading a not-yet-defined, global variable is an exception. On the other hand, reading a property which does not exist vs one which does but has the value undefined both return undefined without error.
+Another unfortunate concept in JavaScript is that reading a declared-but-not-yet-assigned variable returns an undefined value, but reading a not-yet-defined *global* variable is an exception. On the other hand, reading a property which does not exist, vs one which does exist but has the value *undefined*, both return *undefined* without error.
 
 * CaffeineScript never throws an error for accessing an undefined value.
 

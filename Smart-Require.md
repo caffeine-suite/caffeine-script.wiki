@@ -2,7 +2,7 @@ Related: [[Smart Import]], [[Auto Export]], [[Modules and CommonJs]]
 
 Requiring a lot of things? Having to edit your require statements a lot when you refactor? 
 
-Smart-require reduces syntax and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. 
+Smart-require reduces syntax, and does a compile-time-search for the file you are requesting to generate the actual require-string. This makes moving files around in your project much easier. 
 
 
 #### Requiring Local Modules
@@ -39,7 +39,7 @@ When requiring node-modules or local modules you can also append a path to requi
 
 #### Case Sensitivity
 
-Though CaffeineScript uses a case-normalizing algorithm when looking for modules. All words are found in a given name-string and their case is normalized:
+CaffeineScript uses a case-normalizing algorithm when looking for modules. All words are found in a given name-string and their case is normalized:
 
 * These are all found by: `&FooBarBaz`
   * `"foo_bar_baz"`
@@ -52,9 +52,9 @@ For details, see: `ArtStandardLib.getCodeWords`
 
 #### Extensions and Dotted Names
 
-* Basic Idea: extensions are ignored for matching + other magic
+* Basic Idea: extensions are ignored for matching, plus other magic
 * Advanced Details
-  * When comparing an &String with a file/directory name, first they are both normalized via `ArtStandardLib.getCodeWords` and the normalized &String is look for **anywhere** in the normalized file-name.
+  * When comparing an &String with a file/directory name, first they are both normalized via `ArtStandardLib.getCodeWords` and the normalized &String is looked for **anywhere** in the normalized file-name.
   * If that test passes, we verify that the normalized &String match starts and ends exactly either
     * at the beginning or end of the normalized file name
     * OR where there were dots ('.') in the original file-name.
@@ -76,10 +76,10 @@ For details, see: `ArtStandardLib.getCodeWords`
   * Normalize: `(name) -> require('art-standard-lib').upperCamelCase name`
 * auto-requiring local modules
   * Search in the source-file's directory first for matching files or directories.
-  * Then search each parent directory in turn stopping at sourceRoot. 
+  * Then search each parent directory in turn, finally stopping at sourceRoot. 
     * The sourceRoot is detected as the directory with either `package.json` or `caffeine-mc.config.caf`
     * COMING SOON: ".git/" will also be used to detect sourceRoot
-  * Search only searches up the directory structure from the source-file. It does NOT search everywhere in the current package. To reference a peer directory, reference a common root and then append the appropriate pathing: `&CommonRootDirectory/PeerSubDir`.
+  * "Search" only searches up the directory structure from the source-file. It does NOT search everywhere in the current package. To reference a peer directory, reference a common root and then append the appropriate pathing: `&CommonRootDirectory/PeerSubDir`.
     * I have an idea to enable full local-module searching, but I want a concrete use-case where it's a good idea. Please write me!
 * auto-requiring node_modules
   * If a module is not found locally, look for a node-module/npm:

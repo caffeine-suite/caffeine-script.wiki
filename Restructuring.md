@@ -60,9 +60,9 @@ I chose to change the semantics for the following reasons:
 
 #### Problems with JavaScript's Destructuring Return-Value
 
-* Though JavaScript's interpretation is logically consistent along one dimension (assignments return the right-value), it breaks another, logically reasonable expectations: Decomposing `a = b = c`, into `b = c` and then `a = b` doesn't change the semantics. JavaScript's interpretation the return value of destructuring-assignment, however, *is not consistent under decomposition*. 
-* JavaScript's interpretation isn't *useful*. There is no leverage in `a = {...} = b` if it only means `a = b`. My experience is destructuring is therefor only used as a pure statement of the form: `let {...} = b;`
-* JavaScript's interpretation support [[functional programming]] since it is only useful as a pure statement.
+* Though JavaScript's interpretation is logically consistent along one dimension (assignments return the right-value), it breaks other, logically reasonable expectations: Decomposing `a = b = c`, into `b = c` and then `a = b` doesn't change the semantics. JavaScript's interpretation of the return value of destructuring-assignment, however, *is not consistent under decomposition*. 
+* JavaScript's interpretation isn't *useful*. There is no leverage in `a = {...} = b` if it only means `a = b`. My experience is destructuring is therefore only used as a pure statement of the form: `let {...} = b;`
+* JavaScript's interpretation does not support [[functional programming]], since it is only useful as a pure statement.
 * JavaScript's interpretation isn't as syntactically stable:
 
 ```javascript

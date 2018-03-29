@@ -11,12 +11,12 @@ Related: [[Semantics]]
 
 I know some people don't like operator overloading. The common objection is that you no longer know what "+", for example, is going to do. While true, I haven't found that to be a problem in Ruby or C++ for two reasons:
 
-* Good libraries use operator overloading in a responsible, logical way, and it's awesome
+* Good libraries use operator overloading in a responsible, logical way, and it's awesome.
 * If you consider operators just a short-hand syntax for function invocation, they are no different from any other function. True, you can never know what will happen in any given library, but the vast majority of library authors want to make their libraries useful, so they'll stay as close to the conventions and expectations as possible.
 
 ### Operator Overloading Pros
 
-* Massive improvement in code reuse: Libraries can be reused across both built-in and custom types with ease as long as the custom times use the same basic semantics as the built-in types. This can be a huge boon to math libraries. The reason is because both the built-in types and custom types use the same API.
+* Massive improvement in code reuse: Libraries can be reused across both built-in and custom types with ease, as long as the custom types use the same basic semantics as the built-in types. This can be a huge boon to math libraries. The reason is because both the built-in types and custom types use the same API.
 * Cleaner code. Without operator overloading, custom math libraries are subject to second-class usability. 
 
 Example: Take the Point class from my [ArtAtomic](https://github.com/imikimi/art-atomic) library:
@@ -35,7 +35,7 @@ a.add(b).mul 3
 (a + b) * 3
 ```
 
-And mathish-code-reuse across built-in and custom types is cumbersome to the point of being impractical w/o overloading, but with, it's easy:
+And mathish-code-reuse across built-in and custom types is cumbersome to the point of being impractical without overloading. But with operator overloading, it's easy:
 
 ```coffeescript
 addTimes3 = (a, b) -> a + b * 2
@@ -53,7 +53,7 @@ addTimes3
 
 For these operators: `+ - * / < <= > >=`, using `+` as an example:
 
-* Only `number + number` and `string + string` are allowed for built-in types, checked with no runtime overhead.
+* Only `number + number` and `string + string` are allowed for built-in types, this can be checked with no runtime overhead.
 * For `a + b`, if `a` is not a `number` or `string`, `a.add b` will be invoked.
 
 ### Operator Overload API

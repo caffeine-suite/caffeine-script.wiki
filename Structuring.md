@@ -11,7 +11,7 @@ a = {} # < explicit object literal block
 ```
 
 ```javascript
-// Javascript ES6
+// Javascript ES6 (EcmaScript6)
 a = {
   user,
   caption: post.caption,
@@ -22,7 +22,7 @@ a = {
 
 ### Implicit Key Rules
 
-If it is a pathed reference, the final identifier is used as the key. 
+If it is a pathed reference, the final identifier is used as the key.
 
 * Effectively, "@" and everything before the last '.' in a dot-chain are removed when generating the key.
 * This is the inverse of pathing with [[Destructuring]].
@@ -36,7 +36,7 @@ Examples:
 ### Note: Doesn't Work with Implicit Objects
 
 ```coffeescript
-a = # < implicit 
+a = # < implicit
   info: 123
   user
   post.caption
@@ -50,19 +50,19 @@ a = [{info: 123}, user, post.caption, @count, {foo: 123}];
 
 # Structuring with Destructuring
 
-This provides a built-in way to 'select' props from one object, creating a new one, without listing the prop names more than once:
+This provides a built-in way to 'select' props from one object, creating a new one, without listing the property names more than once:
 
 ```coffeescript
-a = {} userRecord extract name, address 
+a = {} userRecord extract name, address
 b = {} myPoint extract x, y
 
 # OR
-a = {} {name, address} = userRecord 
+a = {} {name, address} = userRecord
 b = {} {x, y} = myPoint
 ```
 
 ```javascript
-let a, b, 
+let a, b,
   {name, address} = userRecord,
   {x, y} = myPoint;
 

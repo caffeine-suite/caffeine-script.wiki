@@ -50,7 +50,7 @@ class Foo
     @whenReadyPromise()
     .then -> 
       @bar 
-      # In CoffeeScript, @ isn't doesn't refer to the same
+      # In CoffeeScript, @ doesn't refer to the same
       # object as @whenReadyPromise just two lines above.
       # Instead, it refers to global.bar.
       # In CaffeineScript they are the same.

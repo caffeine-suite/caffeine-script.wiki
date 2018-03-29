@@ -5,9 +5,9 @@ npm install caffeine-script
 ```
 # Use
 
-### Command Line & Interactive Shell (REPL)
+### Command Line & Interactive Shell (REPL - Read-Evaluate-Print-Loop)
 
-Once you install, you can compile and execute .caf files. The command-line arguments for `caf` are patterned after CoffeeScript's `coffee`, so they should feel familiar. 
+Once you install, you can compile and execute .caf files. The command-line arguments for `caf` are patterned after CoffeeScript's `coffee`, so they should feel familiar.
 
 ```bash
 # list all options
@@ -31,7 +31,7 @@ And then you can require any `.caf` file just like you would any `.js` file. Not
 
 ### Web Browsers with Webpack
 
-Learn more about setting up CaffeineScript for browser-development with webpack [here](https://github.com/caffeine-suite/caffeine-script-webpack-demo). 
+Learn more about setting up CaffeineScript for browser-development with webpack [here](https://github.com/caffeine-suite/caffeine-script-webpack-demo).
 
 # Syntax Highlighting
 

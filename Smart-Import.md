@@ -64,17 +64,17 @@ merge b, c
 ```
 
 ```javascript
-// JavaScript ES6
+// JavaScript ES6 (EcmaScript6)
 let {merge = global.merge} = Foundation;
 merge(a, b);
 ```
 ```javascript
-// JavaScript ES5
+// JavaScript version ES5 (EcmaScript5)
 let merge = Foundation.merge || global.merge;
 merge(a, b);
 ```
 
 ### Vs Javascript 'with'
 
-`import` looks a bit like the maligned Javascript 'with,' but there are significant differences:
+`import` looks a bit like the maligned Javascript 'with', but there are significant differences:
 [[Comparing Import and With]]

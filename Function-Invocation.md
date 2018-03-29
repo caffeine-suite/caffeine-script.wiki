@@ -21,7 +21,7 @@ Any value, A, can also be followed by a Value-List, to pass more than one parame
 Math.round 123.456, 0.1
 ```
 
-Last, commas are optional after [[atomic literals]] (strings, numbers, ...):
+Lastly, commas are optional after [[atomic literals]] (strings, numbers, ...):
 
 ```coffeescript
 # implicit value list
@@ -39,7 +39,7 @@ Math.round
 
 ### Block Ambiguities Resolved
 
-Full block-function-invocation has traditionally been hard to implement because of the ambiguities between invocation-blocks and control blocks. 
+Full block-function-invocation have traditionally been hard to implement because of the ambiguities between invocation-blocks and control blocks. 
 
 ```coffeescript
 # is this:
@@ -80,7 +80,7 @@ a if b
 And the ultimate example:
 
 ```coffeescript
-# Not recommended :)
+# Below not recommended :)
 if a
       b
         c
