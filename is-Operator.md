@@ -11,11 +11,11 @@ In CaffeineScript, the `is` operator is a little different from CoffeeScript. Yo
 This effectively obsoletes JavaScripts broken `typeof` operator.
 
 ```coffeescript
-"hi" is String    # true
+"hi" is String    # true. The constructor of "" is indeed String
 (->) is Function  # true
-[] is Object      # false - yay!
+[] is Object      # false - yay! The constructor of an array is not Object
 [] is Array       # true - yay!
-null is Object    # false - yay!
+null is Object    # false - yay! No way the constructor of a null is Object
 null is undefined # false
 undefined is null # false
 
@@ -24,7 +24,7 @@ foo = new Foo
 foo is Foo        # true - yay!
 
 a = null
-a is null         # true
+a is null         # true (since values match, not because of constructor equality)
 
 1 is 1      # true
 1 is Number # true
