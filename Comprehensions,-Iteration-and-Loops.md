@@ -1,7 +1,7 @@
 #### Basic forms
 ```coffeescript
-# all these these return a new array of every value in mySource
-array mySource 
+# all these return a new array, containing every value that was in mySource
+array mySource
 array myValue in mySource
 array myValue in mySource with myValue
 array myIndex, myValue in mySource with myValue
@@ -20,7 +20,7 @@ Comprehensions start with a reserved word which indicates the *type* of the comp
   * `object` returns a new object
 * Comprehension-like loops
   * `each` returns the fromClause value or the value specified in the variableDefinition
-  * `find` 
+  * `find`
     * with whenClause: returns the value of the first withClause and stops
     * without whenClause: returns the first, present value returned from withClause and stops
     * returns `null` if the iteration completes without finding a value.
@@ -46,9 +46,9 @@ variableDefinition: functionParams
 
 #### Variable Definition
 
-Variable definition uses the same syntax as function parameters - without the parenthesis. Order matters as does the number of parameters:
+Variable definition uses the same syntax as function parameters - without the parentheses. Order matters, as does the number of parameters:
 
-* 0 variables - You don't have to specify any variables. Since the with-clause returns the value from each iteration by default, this can be useful. Most the time, though, you'll want to be able to access one or more of the loop variables.
+* 0 variables - You don't have to specify any variables. Since the with-clause returns the value from each iteration by default, this can be useful. Usually you'll want to be able to access one or more of the loop variables.
 * 1 variable: value
 * 2 variables: key, value
 * 3 variables: key, value, out
@@ -58,8 +58,7 @@ Where:
 * value: the current value
 * out: the value the comprehension will return
 
-Each iteration of the loop sets key, value and out.  
-
+Each iteration of the loop sets 'key', 'value' and 'out'.
 
 #### When
 ```coffeescript

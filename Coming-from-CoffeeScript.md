@@ -4,8 +4,8 @@ I love CoffeeScript. I just want CoffeeScript to be more. I am a visual person, 
 
 1) Inconsistent and incomplete block-method invocation:
 
-Block-method invocation only works if the first param is an object literal. Change the
-param order and it breaks:
+Block-method function invocation only works if the first parameter (function argument) is an object literal. Change the
+parameter order and it breaks:
 
 ```coffeescript
 # OK in CoffeeScript (and CaffeineScript)
@@ -61,7 +61,7 @@ b = [
 
 ### Why a Complete Rewrite?
 
-A little searching and I found both the above problems were marked "[wontfix](#coffeescripts-wontfixs)." Reading the discussions it was clear any attempt to fix these problems is problematic in the existing codebase. The more I got into designing CaffeineScript the more I realized I would have to break CoffeeScript significantly to create the kind of language I wanted.
+A little searching and I found both the above problems were marked "[wontfix](#coffeescripts-wontfixs)." Reading the discussions, it was clear any attempt to fix these problems is problematic in the existing codebase. The more I got into designing CaffeineScript, the more I realized I would have to break CoffeeScript significantly to create the kind of language I wanted.
 
 ### Building a Better CoffeeScript
 
@@ -75,7 +75,7 @@ CaffeineScript improvements over CoffeeScript:
   * block and unquoted [[strings]]
 * Using a Runtime
   * reduces code-generation, increases flexibility
-* Eliminating more JavaScript rough-edges (WIP)
+* Eliminating more JavaScript rough-edges (WIP Work In Progress)
   * truth: everything but null, undefined and false is true (Ruby-style-truth)
   * string-interpolation (Ruby-style)
     * null/undefined >> ""
@@ -83,17 +83,17 @@ CaffeineScript improvements over CoffeeScript:
   * comparison operators: 
     * null >= 0 should be false
 * operator overloading??? (theoretical)
-  * initial tests suggest we can do this performantly...
-* Streamlined CommonJS (NPM) module support
+  * initial tests suggest we can do this without slower runtimes...
+* Streamlined CommonJS (NPM Node Package Manager) module support
 * automatic this-binding
 * comprehension-block-scoping
 * improved object and array [[structuring]] and [[destructuring]]
 
-### ES6 Support
+### ES6 EcmaScript6 Support
 
-The world is going to ES6, and for good reason. Many of ES6's new features came directly from CoffeeScript. When I started, CoffeeScript was being left behind. Since then, CoffeeScript has had some minor updates and the CoffeeScript v2 project was started. However, the goals appear to be to change the language as little as possible while updating it to work with ES6. I think CoffeeScript needs a major overhaul, but if your only need is CoffeeScript + ES6, take a look at [CoffeeScriptV2](https://rawgit.com/jashkenas/coffeescript/2/docs/v2/index.html#top).
+The world is going to ES6, and for good reason. Many of ES6's new features came directly from CoffeeScript. When I started, CoffeeScript was being left behind. Since then, CoffeeScript has had some minor updates and the CoffeeScript v2 project was started. However, the goals appear to be to change the language as little as possible, while updating it to work with ES6. I think CoffeeScript needs a major overhaul, but if your only need is CoffeeScript + ES6, take a look at [CoffeeScriptV2](https://rawgit.com/jashkenas/coffeescript/2/docs/v2/index.html#top).
 
-CaffeineScript generates exclusively ES6 code. CaffeineScript output will not run without ES6 support. BUT, for backward compatibility with ES5, you can run the output through Babel. It turns out Babel does a better job generating ES5 compliant code than CoffeeScript does.
+CaffeineScript generates exclusively ES6 code. CaffeineScript output will not run without ES6 support. BUT, for backward compatibility with ES5 EcmaScript5, you can run the output through Babel. It turns out Babel does a better job generating ES5 compliant code than CoffeeScript does.
 
 ES6 Features in CaffeineScript vs CoffeeScriptV2
 
@@ -102,17 +102,17 @@ ES6 Features in CaffeineScript vs CoffeeScriptV2
 * super
  * Bare `super` still invokes the parent method with all arguments, like CoffeeScript v1.
  * You can use 'super' anywhere inside a class definition, not just instance-methods. This can be useful for custom declarators.
-* language-level syntax for streamlined ES6 Promises (coming soon)
+* language-level syntax for streamlined ES6 'Promises' (coming soon)
 
 ### Better Blocks
 
 I'm on a mission to eliminate the need to match tokens: [], {}, (), //, etc. I consider them a *major* problem in most languages:
 
 * Visual Clutter: They distract from the critical process of reading and understanding code.
-* Non-Trivial: They are non-trivial to fix when wrong, and they are wrong a lot. (So much of my life has been wasted fixing mis-matched brackets and parenthesis!)
-* Unfriendly to Refactoring: How fast you code is 99% proportional to how fast you can refactor code. Re-ordering code, or moving code in and out of sub-blocks are some of the most common refactoring tasks. Having to update matching-token-pairs can cause these trivial refactors to take 10-100x longer than they otherwise should.
-* In an indentation-based language these refactors *are* trivial. You can just change the order of lines or change their indentation level and rarely introduce bugs.
-* Not DRY! - We already indent our code. Indenting *and* bracketing is redundant.
+* Non-Trivial: They are non-trivial to fix when wrong, and they are wrong a lot. (So much of my life has been wasted fixing mis-matched brackets and parentheses!)
+* Unfriendly to Refactoring: How fast you code is 99% proportional to how fast you can refactor code. Re-ordering code, or moving code in and out of sub-blocks are some of the most common refactoring tasks. Having to update matching-token-pairs can cause these trivial refactors to take 10 to 100 times longer than they otherwise should.
+* In an indentation-based language, these refactors *are* trivial. You can just change the order of lines, or change their indentation level, and rarely introduce bugs.
+* Not DRY(Don't Repeat Yourself)! - We already indent our code. Indenting *and* bracketing is redundant.
 
 CoffeeScript goes a long way towards eliminating token-pair-matching, but it has glaring omissions like array literals, certain method invocations, comments and strings.
 
@@ -177,7 +177,7 @@ myFunction
 a: b ||
   c: d
 
-# regex beginning with a space should be legal in more places
+# regex regular expression, beginning with a space, should be legal in more places
 legal: / *\n[ \t]*\n/
 illegal: split / *\n[ \t]*\n/
 
@@ -205,19 +205,19 @@ Control Structures and Expressions
 # empty class declarations should be legal expressions
 myFunction class Suite
 
-# if should take any legal expression as its test
+# 'if' should take any legal expression as its test
 if myFunction a: b
   c
 
-# should be able to use a comprehension anywhere an expression is allowed
+# should be able to use a comprehension, anywhere an expression is allowed
 myFunction for v in myArray
   v
 
-# for/in should accept any expression after in
+# for/in should accept any expression after 'in'
 for demo in demos.sort (a, b) -> a - b
   demo
 
-# for/of should accept any expression after of
+# for/of should accept any expression after 'of'
 for v, k of a: 1
   v
 
@@ -231,7 +231,7 @@ for demo in demos
   demo
 .sort()
 
-# You can somewhat solve control-structure.then problem with ()s
+# You can somewhat solve control-structure.then problem with parentheses ()s
 # BUT, be careful:
 # LEGAL:
 (if foo 
@@ -250,7 +250,7 @@ Control Structures and WhiteSpace
 # oneliner try... works, so should try... catch...
 try foo catch @bar
 
-# switch requires indents while if-else doesn't
+# 'switch' requires indents while 'if-else' does not
 switch foo
 when bar
 else baz
@@ -354,7 +354,7 @@ foo: if test then return null
 
 ### Classes
 
-CaffeineScript uses ES6 classes. CoffeeScript 1.x class CANNOT EXTEND ES6 CLASSES. But, ES6 classes CAN extend CoffeeScript classes. So, as you convert your CoffeeScript, start with the leaf-node classes - classes which are not extended, and then work your way up the inheritance tree.
+CaffeineScript uses ES6 classes. CoffeeScript 1.x classes CANNOT EXTEND ES6 CLASSES. But, ES6 classes CAN extend CoffeeScript classes. So, as you convert your CoffeeScript, start with the leaf-node classes, classes which are not extended, and then work your way up the inheritance tree.
 
 ### Semantic Changes
 
@@ -365,7 +365,7 @@ Tail comprehensions are gone.
 ```coffeescript
 value + 1 array value in myArray
 
-# is interpreted as
+# note above line is interpreted as
 value + [1, array value in myArray with value]
 
 # Use instead:
@@ -376,9 +376,9 @@ array value in myArray with value + 1
 
 Won't compile.
 
-* `for ... in/of` is gone. Replace for with each or array depending on what you want the return-value to be. The iteration type, in vs of, is detected at runtime.
+* `for ... in/of` is gone. Replace 'for' with 'each', or array, depending on what you want the return value to be. The iteration type, 'in' vs 'of', is detected at runtime.
 
-> I have tentative plans for optionally specifying the iteration type for increased performance, but I want to see a concrete example where performance is a problem.
+> I have tentative plans for optionally specifying the iteration type for increased runtime performance, but I want to see a concrete example where performance is a problem.
 
 Blocks are more strict. Once you start a block, any de-indentation ends the block:
 ```coffeescript
@@ -389,8 +389,8 @@ foo ->
 ,
   b
 
-# Block-method-invocation solves a 
-# lot of these problems nicely:
+# Block-method-invocation solves
+# a lot of these problems nicely:
 foo
   -> a
   b
@@ -398,7 +398,7 @@ foo
 
 ### CoffeeScript's WontFixs
 
-The main reason I started from scratch rather than contribute or fork CoffeeScript is some of the biggest problems Caf fixes are categorized as 'wontfix' in CoffeeScript:
+The main reason I started from scratch, rather than contribute or fork CoffeeScript, is that some of the biggest problems CaffeineScript fixes are categorized as 'wontfix' in CoffeeScript:
 
 * Block invocation
   * https://github.com/jashkenas/coffeescript/issues/575#issuecomment-349631

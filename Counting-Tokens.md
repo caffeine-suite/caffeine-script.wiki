@@ -1,8 +1,8 @@
 
-### Counting Tokens instead of Lines for Code-Size
+### Counting Tokens, instead of Lines, to judge Code-Size/Code-Effort
 
 * simple, easy rule to apply
-* the token-count is roughly proportional to the effort it takes to read and refactor the code
+* the token-count is roughly proportional to the effort it takes to read the code, let alone refactor it.
 
 # Special Cases
 
@@ -44,7 +44,7 @@ NOTE: `(a)` is 3 tokens because, even replaced with keywords, it would still be 
 
 ### Strings
 
-I count `"hi"` as two tokens, one for each quote, because it is definitely harder to maintain than `:hi`, which I count as one. Caffeine-script to-eol-strings and block-strings also count as one each:
+I count `"hi"` as two tokens, one for each quote, because it is definitely harder to maintain than `:hi`, which I count as one. Caffeine-script to-eol(end-of-line)-strings and block-strings also count as one each:
 
 ```coffeescript
 // 2 tokens:
@@ -61,7 +61,7 @@ Interpolated strings follow logically: `'hi #{name}'` is 5 tokens. To-eol-interp
 
 I'm still refining what I consider a token. Strictly, it's what the tokenizer of a parser recognizes, but depending on how you write your tokenizer, you can alter the count.
 
-The edge cases below could be parsed by a tokenizer either way.
+The edge cases below could be parsed by a tokenizer in a couple of ways.
 
 * 1 token: empty brackets ```{}, [], ""```
   * Conceptually these are single entities and, when reading code, are understood as a single, simple thing
@@ -79,8 +79,8 @@ Below are some examples where there should be no controversy. There is only one 
 
 To keep things simple, I generally count tokens using the guidelines above. However, I consider some tokens bigger mental burdens than others. They are harder to read and harder to refactor. Examples:
 
-* Matching tokens, Example: `[1, 2]`. The brackets in this example carry more mental burdan than the 3 tokens between them. You have to scan code to find the start and end of these brackets, which can become very difficult when they span more than a few tokens.
-* Name repetition: `{a, b} = Foo if Foo`. The repetition of `Foo` in this example is more costly than just an extra token. If Foo changes, both need to be changed exactly the same way. It also requires the reader to understand they are identical. CafScript's alternative pattern assignment significantly reduces the mental burden: `Foo extract? a, b`
+* Matching tokens, Example: `[1, 2]`. The brackets in this example carry more mental burden than the 3 tokens between them. You have to scan code to find the start and end of these brackets, which can become very difficult when they span more than a few tokens.
+* Name repetition: `{a, b} = Foo if Foo`. The repetition of `Foo` in this example is more costly than just an extra token. If Foo changes, both need to be changed in exactly the same way. It also requires the reader to understand they are identical. CaffeineScript's alternative pattern assignment significantly reduces the mental burden: `Foo extract? a, b`
 
 ### TODO: Merge
 
@@ -89,28 +89,28 @@ To keep things simple, I generally count tokens using the guidelines above. Howe
 
 TODO: merge with [[Counting Tokens]]
 
-I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts. It enables us to make objective choices and have objective conversations about code quality. The qualification 'without sacrificing clarity' *is* subjective, though. How much reduction is too much is question of language-brain-fit, and it'll be different for everyone. That's OK. Choose the language that fits your brain.
+I measure code size in tokens. It is an objective measure that is roughly proportional to the semantic complexity of the code - unlike line counts. It enables us to make objective choices, and have objective conversations about code quality. The qualification 'without sacrificing clarity' *is* subjective, though. How much reduction is too much is a question of language-brain-fit, and it'll be different for everyone. That's OK. Choose the language that fits your brain.
 
 Here's how I assess the cost of code:
 
-##### KISS
+##### KISS (Keep It Simple, Stupid)
 
-Most of the time, I just count all tokens the same, but what is a "token"? 
+Most of the time, I just count all tokens the same, but what is a "token"?
 
-> A token is an atomic, semantic unit of code. 
+> A token is an atomic, semantic unit of code.
 
 Here are my guidelines:
 
   * any operator, identifier, keyword is a token
   * white space is not a token, even though it has semantic meaning
   * Exceptions. These are all counted as 1 token:
-    * empty brackets-pairs are one token each: (), {}, []
+    * empty bracket-pairs are one token each: (), {}, []
     * property names, essentially an indentifier followed by a colon, are one token: "foo: 123" is 2 tokens
 
 ##### Less Simple, Design-Focused Token Accounting
 
 There are some tokens which are harder to refactor than others. As such, when designing a language, I try harder to eliminate high-cost tokens:
 
-* Non-empty matching brackets: [ 1, 2, 3 ] is technically 7 tokens, but I think the brackets cost *at least* double in terms of mental effort to read and edit. So that sequence is at least an 9 mental-token-cost. I think they cost more than double if they are on separate lines - something CaffeineScript fully eliminates.
-* Repeated identifiers can trip you up when refactoring and can violate DRY. Ex: {a, b} = c; d = {a, b} - create a new object out of the a and b fields of c. This one is a bit tricky since most indentifiers are used at least twice otherwise you wouldn't need them. I count both uses twice IF the second use really is redundant like the example above. A good test if the code is redundant is can you describe the code in plain English without using the indentifier name twice?
-* Temp variables are an especially costly from of repeated-identifiers. They have additional costs of coming up with their name, and, since temp names are often opaque ("temp"), they take extra effort to comprehend while reading.
+* Non-empty matching brackets: [ 1, 2, 3 ] are technically 7 tokens, but I think the brackets cost *at least* double in terms of mental effort to read and edit. So that sequence is at least a 9 mental-token-cost. I think they cost more than double if they are on separate lines - something CaffeineScript fully eliminates.
+* Repeated identifiers can trip you up when refactoring and can violate DRY (don't repeat yourself). Ex: {a, b} = c; d = {a, b} - create a new object out of the a and b fields of c. This one is a bit tricky since most identifiers are used at least twice (otherwise you wouldn't need them). I count both uses twice, IF the second use really is redundant, as in the example above. A good test as to whether some code contains redundancy is: can you describe that code in plain English without using the indentifier name twice?
+* Temp variables are an especially costly form of repeated-identifiers. They cost the programmer mental effort to come up with their names. And, since low-mental-cost temp names are often opaque ("temp"), temp-variable names often take further extra effort to comprehend while reading.

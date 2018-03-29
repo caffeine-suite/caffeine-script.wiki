@@ -48,7 +48,7 @@ a + b
 ```
 
 #### 2: Indenting AND Starting a line with a Binary or Dot Operator
-When you start an indented line with a binary operator, it acts as-if there was no newline. Example:
+When you start an indented line with a binary operator, it acts as if there was no newline. Example:
 
 ```coffeescript
 a + b
@@ -58,7 +58,7 @@ a + b
 
 #### Note
 
-In both cases, if the line-start-operator is Binary, everything to the right of the line-start-operator is considered to be wrapped in parenthesis.
+In both cases, if the line-start-operator is Binary, everything to the right of the line-start-operator is considered to be wrapped in parentheses.
 
 ### Dot-Line-Starts
 ```Coffeescript
@@ -157,7 +157,7 @@ encodedBitmap ||
 
 When a line ends with a binary operator, one of two things can follow:
 
-* **an unindented expression** is interpreted as-if there was no new-line
+* **an unindented expression** is interpreted as if there was no new-line
 * **a value-block** returns a single value or, if more than one value is provided, an implicit array
 
 NOTE: You cannot end a line with a dot (.).
@@ -179,4 +179,4 @@ a || b ||
 
 ### Beneficial for Refactoring
 
-It's easier to refactor the *order* of a chain of lines *starting* with binary operators (CafScript) rather than lines *ending* with binary operators (CoffeeScript). Usually the first line is fixed at the start of a chain of lines. It provides the anchor and context for the other lines. The lines after the first are more likely to need their order changed in some future refactor. Line-start-binary-operators let you re-order all but the first line easily. Line-end-binary-operators let you re-order all lines but the last-line - which I have found less helpful.
+It's easier to refactor the *order* of a chain of lines *starting* with binary operators (CaffeineScript) rather than lines *ending* with binary operators (CoffeeScript). Usually the first line is fixed at the start of a chain of lines. It provides the anchor and context for the other lines. The lines after the first are more likely to need their order changed in some future refactor. Line-start-binary-operators let you re-order all but the first line easily. Line-end-binary-operators let you re-order all lines but the last-line - which I have found less helpful.

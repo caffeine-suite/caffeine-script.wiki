@@ -33,5 +33,5 @@ foo
     bar
   baz
 # foo(bar)(baz);
-# I don't recommend using CaffeineScript like this last example.
+# ...But I don't recommend using CaffeineScript this way.
 ```

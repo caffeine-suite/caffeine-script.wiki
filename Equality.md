@@ -6,7 +6,7 @@ The normal JavaScript equality operator is highly unpredictable and can have a s
 
 ### CaffeineScript Fixes Equality
 
-Thankfully, JavaScript also has an `===` operator. CaffeineScript simply makes it impossible to use ==:
+Thankfully, JavaScript also has a high performance, easy-to-understand `===` operator. So CaffeineScript simply translates any '==' to '===':
 
 ```coffeescript
 # CaffeineScript:

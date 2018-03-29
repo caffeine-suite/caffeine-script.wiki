@@ -1,6 +1,6 @@
 The most significant improvements over CoffeeScript.
 
-I count tokens in many examples below to show how CaffeineScript improves over CoffeeScript and JavaScript ES6. Learn more about [[Counting Tokens]].
+I count tokens in many examples below, to show how CaffeineScript improves over CoffeeScript and JavaScript ES6. Learn more about [[Counting Tokens]].
 
 ## Core Improvements
 
@@ -65,7 +65,7 @@ for a in b
 
 ### Smart '@' binding
 
-Basically, make '->' work more consistently with other languages. Most the time we shouldn't have to think about '@' binding. Only in rare occasions should we have to override the default.
+Basically, make '->' work more consistently with other languages. Most the time we shouldn't have to think about '@' binding for instance variables. Only in rare occasions should we have to override the default.
 
 * In class definitions and not inside other explicit functions, -> works like CoffeeScript
 * Inside an explicit function definitions, -> binds '@' to its enclosing scope. (like => in CoffeeScript)
@@ -95,7 +95,7 @@ class Foo extends Art.Foundation.BaseObject
 
 ### map, each and for loops
 
-CoffeeScript's 'for' loop is actually a 'map.' Sometimes you don't want that. This is both a performance and a semantic problem.
+CoffeeScript's 'for' loop is actually a 'map' operation. Sometimes you don't want that. Unwanted creation and population of an array is both a performance problem and a semantic problem.
 
 ```coffeescript
 # CoffeeScript

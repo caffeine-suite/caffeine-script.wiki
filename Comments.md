@@ -1,10 +1,10 @@
 ### To-EOL Comments
 
-The standard 'script' hash-tag-to-EOL comments are supported with one caveat. They must be followed by at least one whitespace.
+The standard comment in many 'scripting' langauges, hashtag-to-EOL (end-of-line), are supported with one caveat: they must be followed by whitespace(s).
 ```coffeescript
 # a comment
 #
-# The line above, also a comment
+# The line above is also a comment
 
 color = #FF0  # <- #FF0 is a string
 ```
@@ -14,20 +14,21 @@ color = #FF0  # <- #FF0 is a string
 ```
 ##
   Everything indented after a double ## is a comment.
-  
+
   Even #, ##, ###, /* and */.
 
-  ##    
-    Which means you can block-comment-out another block-comment.
+  ##
+    Hooray! This means you can block-comment-out another block-comment.
 
-    Can't do it in:
-      C/C++, Java, JavaScript, Ruby, CoffeeScript, 
+    You can't have block-comments-within-block-comments in:
+      C/C++, Java, JavaScript, Ruby, CoffeeScript,
       Objective-C, Swift, Python, Perl...
 
-    Can kind-of do it Clojure, but it doesn't have true block-comments. Clojure's 
-    (comment ...) macro is nestable, but it can't contain arbitrary text. Still, 
-    macros are cool. Kudos to Clojure for a cleaver combination of macros and 
-    comments.
+    You can kind-of do it in the Clojure language, but Clojure doesn't
+    have true block-comments. Clojure's (comment ...) macro is
+    nestable, but it can't contain arbitrary text. Still, Clojure
+    macros are cool. Kudos to Clojure, for a clever combination
+    of macros and comments.
 
 ##Also, this is a comment
 ##      This is a comment

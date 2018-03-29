@@ -1,16 +1,16 @@
 ## Beyond Destructuring-Assignment
 
-CoffeeScript and Javascript ES6 have destructuring assignment. At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
+CoffeeScript and Javascript, as of EcmaScript6 (ES6), have "destructuring assignment." At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
 
-* Anything more than trivial [] and {} CS/ES6-pattern-assignment generally isn't worth it.
+* Anything more than trivial [] and {} CoffeeScript/JavaScript-pattern-assignment generally isn't worth it.
   * It isn't any more token-efficient than non-pattern assignment.
-  * It is hard to read since data flow is going right-to-left initially and then left-to-right.
-* CoffeeScript/ES6 destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
+  * It is hard to read, since data flow is going right-to-left initially, and then left-to-right.
+* CoffeeScript/JavaScript destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
 * It requires a lot of {} and [] bracket-matching.
 
 ## Destructuring-Assignment (with Brackets) - JavaScript-Style and CoffeeScript-Style
 
-CaffeineScript fully supports [ES6 destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference. Ellipsis (...) come *after* not before. This is CoffeeScript-style as well as common English usage.
+CaffeineScript fully supports [JavaScript destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference. Ellipsis (...) comes *after*, not before. This is CoffeeScript-style as well as common English usage.
 
 Examples
 
@@ -25,7 +25,7 @@ Examples
 # a == 10, b == 20
 ```
 
-NOTE: CoffeeScript destructuring features which are not supported by JavaScript, e.g. ellipsis on a non-last array element: `[a..., b] = c`, are *not supported* in CaffeineScript either... yet.
+NOTE: CoffeeScript destructuring features which are not supported by JavaScript, e.g. an ellipsis on a non-last array element: `[a..., b] = c`, is *not supported* in CaffeineScript either... yet.
 
 ## Destructuring with `extract` - Caffeine-Script Style
 (COMING SOON)
@@ -40,29 +40,29 @@ Enter 'extract' - an alternative destructuring syntax. Features:
 
 Example:
 ```coffeescript
-# CafScript - 6 tokens
+# CaffeineScript - 6 tokens
 compile() extract compiled extract js
 # OR
 compile() extract compiled.js
 
 # CoffeeScript - 10 tokens
 {compiled:{js}} = compile()
-# OR, without pattern assignment, its actually shorter - 8 tokens
+# Or, without pattern assignment, CoffeeScript is actually shorter - 8 tokens
 js = compile().compiled.js
 ```
 
 ### Object Extraction
 ```coffeescript
-# CafScript - 7 tokens
+# CaffeineScript - 7 tokens
 Engine extract Elements extract Base, Bitmap
-# OR - 6 tokens
+# Or, 6 tokens
 Engine extract Elements extract
   Base
   Bitmap
 
 # CoffeeScript - 10 tokens
 {Elements:{Base, Bitmap}} = Engine
-# OR - 12 tokens
+# Or, 12 tokens
 {Elements} = Engine
 {Base, Bitmap} = Elements
 ```
@@ -111,7 +111,7 @@ Engine.Elements extract Base
 {Base} = Engine.Elements
 ```
 
-But when you get just a little more complex, the extract Syntax remains elegant while CS/ES6 starts to get ugly.
+But when you get just a little more complex, the extract Syntax remains elegant while CoffeeScript/JavaScript starts to get ugly.
 
 ```coffeescript
 # CaffeineScript - 7 tokens
@@ -123,7 +123,7 @@ Engine extract Core, Elements.Base
 
 #### Pathing and Refactoring
 
-Consider two lines of Caf vs CS. Each pair is logically the same before/after of a simple refactor. The Caf refactor is trivial while the CS one is complex and error prone. The goal of the refactor is to extract Core from Engine in addition to the Elements.
+Consider two lines of CaffeineScript vs CoffeeScript. Each pair is logically the same before/after of a simple refactor. The CaffeineScript refactor effort is trivial, while the CoffeeScript effort is complex and error prone. The goal of the refactor is to extract Core from Engine in addition to the Elements.
 
 ```coffeescript
 # CaffeineScript
@@ -157,7 +157,7 @@ Engine extract? Elements extract?
 ```
 ### Function Argument Extraction with Defaults AND Unextracted Argument Capture
 
-A constant frustration of mine with CoffeeScript is I want to extract some values from an argument, but I also need access to that argument later. There is no good way to do this in CoffeeScript or ES6. By separating 'extract' from normal assignment, there is no longer a syntax ambiguity to have defaults, extraction and named arguments:
+A constant frustration of mine with CoffeeScript is I want to extract some values from an argument, but I also need access to that argument later. There is no good way to do this in CoffeeScript or JavaScript. By separating 'extract' from normal assignment, there is no longer a syntax ambiguity when we want to end up with defaults, extraction and named arguments:
 
 ```coffeescript
 # CaffeineScript - 14 tokens
@@ -175,7 +175,7 @@ A constant frustration of mine with CoffeeScript is I want to extract some value
 Used in an expression, extract returns all the extracted values &&ed together in order. Effectively:
 
 * if all values could be extracted, it returns the last one
-* else it returns the first falsish value
+* else it returns the first false-ish value
 
 ```coffeescript
 # CafScript
@@ -193,9 +193,9 @@ else throw new Error "Failed to find MyLib.foo.boo!"
 Works like other binary operators
 ```coffeescript
 # CaffeineScript - 4 tokens
-... # long complex expression
+... # long, complex expression
 extract a, b
 
 # CoffeeScript - 6 tokens
-{a, b} = ... # long complex expression
+{a, b} = ... # long, complex expression
 ```

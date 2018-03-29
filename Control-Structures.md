@@ -36,7 +36,7 @@ NOTE: unlike coffeescript, indentation is optional.
 
 #### Multi-Test Form
 
-As an alternative to if-then-else chains, you can use the switch-statement this way:
+As an alternative to if-then-else chains, you can use the switch statement this way:
 
 ```coffeescript
 switch
@@ -54,7 +54,7 @@ Where testA and testB are arbitrary expressions.
 
 #### Return Values
 
-Switch-statements return-values work just like if-statements: If one of the switch's cases is selected, it's then-block's return-value is returned. If no cases are found and there is an else-block, its return-value is returned. Finally, if no cases are found and there is no else-block, `undefined` is returned.
+Switch statements return-values work just like if-statements: If one of the switch's cases is selected, the return-value of that case's then-block is returned. If no cases are found, and there is an else-block, the else-block's return-value is returned. Finally, if no cases are found and there is no else-block, `undefined` is returned.
 
 ### Basic Loops: `while` and `until`
 

@@ -6,9 +6,9 @@ Related: [[Functional Oriented Programming]], [[React]]-style programming
 
 Facebook's [React](https://facebook.github.io/react/) and Imikimi's [ArtReact](https://github.com/imikimi/art-react) are examples of declarative style programming.
 
-### Domain Specific Languages 
+### DSL (Domain Specific Languages)
 
-Declarative programming in an imperative language like JavaScript typically take the form of embedded DSLs. [CaffeineEight](https://github.com/caffeine-suite/caffeine-eight) is a DSL for writing parsers. Below is an example of a complete Json parser using CaffeineEight, written in CaffeineScript.
+Declarative programming in an imperative language like JavaScript typically takes the form of embedded DSLs. [CaffeineEight](https://github.com/caffeine-suite/caffeine-eight) is a DSL for writing parsers. Below is an example of a complete Json parser using CaffeineEight, written in CaffeineScript.
 
 ```coffeescript
 class JsonParser extends &CaffeineEight.Parser
@@ -38,7 +38,7 @@ class JsonParser extends &CaffeineEight.Parser
     _:      /\ +/
 ```
 
-### CaffeineScript Enhancements for Declarative Programming 
+### CaffeineScript Enhancements for Declarative Programming
 * [[Class Definition]] which allows method invocation as well as declaration
 * [[Blocks Instead of Brackets]]
 * [[Expressive Literals]]

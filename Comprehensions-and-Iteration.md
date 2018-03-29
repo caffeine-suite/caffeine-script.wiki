@@ -1,4 +1,4 @@
-Related: [[Control Structures]] (while & until loops are described there)
+Related: [[Control Structures]] ('while' and 'until' loops are described there)
 
 ### Keywords
 
@@ -12,7 +12,7 @@ Each iterates through the source container:
 ### Basic Examples
 
 ```coffeescript
-# new array with everything doubled
+# new array, with written values doubled before storing them
 array  v from 1 2 3      with v * 2           # > [2, 4, 6]
 array  v from a:1 b:2    with v * 2           # > [2, 4]
 array  v from null       with v * 2           # > []
@@ -22,11 +22,11 @@ object v from 1 2 3      with v * 2           # > 0: 2, 1: 4, 2: 6
 object v from a:1 b:2    with v * 2           # > a: 2, b: 4
 object v from null       with v * 2           # > {}
 
-# find and return the first value in source > 2
+# find and return the first value in the source list that is greater than  2
 find   v in 1 2 3 2      when v > 2           # > 3
 find   v in a:1 b:4 c:1  when v > 2           # > 4
 
-# logs each number to the console
+# log or echo each number to the programmer's console
 each   v in 1 2 3        do console.log v     # > [1, 2, 3]
 ```
 
@@ -55,7 +55,7 @@ CaffeineScript's comprehensions are designed to be streamlined versions of Engli
 * `find value in source when ... do ...`
   * `find` the first `value` `in source` `when ...` is true and `do ...`
 
-### Conical Form
+### Canonical Form
 
 ```coffeescript
 # one-liner
@@ -71,9 +71,9 @@ CaffeineScript's comprehensions are designed to be streamlined versions of Engli
 
 Sources can be `Arrays`, `Objects`, or false-ish. 
 
-* array-source: values are the array entries, keys are the array indicies
+* array-source: values are the array entries, and the keys become the array indices
 * object-source: keys and values are the object properties' keys and values. Iteration uses the `for (k in b) {}` method, so it includes own-properties and inherited-properties. To only iterate over own-properties, add a when-clause: `when source.hasOwnProperty key` 
-* false-ish values: `when` and `with` are not execute, but the following will be returned for array, object, find, and each, respectively: [], {}, undefined or, for each, the exact source-value passed in.
+* false-ish values: `when` and `with` are not executed, but the following will be returned for array, object, and find: [], {}, undefined. For 'each', the exact source-value passed in will be returned.
 
 Examples:
 * If `mySource` is an array like `[57 12 92]`
@@ -93,7 +93,7 @@ array user from users
 # default: with user 
 ```
 
-There is one special case, that follows the rule, but may not be expected. You can assign to the value-variable in the `when` expression and that, assigned value is what the default-with-block returns:
+There is one special case that follows the rule, but it may surprise you. You can assign to the value-variable in the `when` expression, and that assigned value is what the default-with-block returns:
 
 ```coffeescript
 # returns username for the first value with a username
@@ -108,7 +108,7 @@ array v from users when v.username
 
 ### Into
 
-For `array`, `object`, or `each`, but not find, the `into` keyword can override the default return value and establish the object values are added to, in the case of `array` or `object`.
+For `array`, `object`, or `each`, but not 'find', the `into` keyword can override the default return value, and establish the object the values are added to--in the case of `array` or `object`.
 
 ```coffeescript
 # shall copy into another array
@@ -140,7 +140,7 @@ myArray = 1 2 3
 array myArray
 # > 1, 2, 3
 
-# with double-values
+# with values doubled
 array value from myArray with value * 2
 # > 2, 4, 6
 ```
@@ -152,21 +152,21 @@ array value from myArray with value * 2
 object myArray
 # > 1: 1, 2: 2, 3: 3
 
-# with double-values
+# with doubled values
 object value from myArray with value * 2
 # > 1: 2, 2: 4, 3: 6
 ```
 
 #### find
 ```coffeescript
-# find the first value > 2
+# find the first value greater than 2
 find value from myArray when value > 2
 
 # same by using 'with'
 find value from myArray with if value > 2 then value
 # > 3
 
-# same, but return double the found-value
+# same, but the found-value returned doubled
 find value from myArray when value > 2 with value * 2
 # > 6
 ```
@@ -202,7 +202,7 @@ object v from mySource
 
 ### No Tail-Form
 
-Unlike CoffeeScript, *tail-comprehensions are not supported*. They create too many ambiguities, IMO don't add significantly to readability, and CaffeineScript has an alternative one-liner-comprehension form using the `with` keyword. 
+Unlike CoffeeScript, *tail-comprehensions are not supported*. They create too many ambiguities, in my opinion don't add significantly to readability, and anyway CaffeineScript has an alternative one-liner-comprehension form using the `with` keyword. 
 
 One big problem with tail-comprehensions is this ambiguity:
 
@@ -231,7 +231,7 @@ a = array v from source with v
 array v from source with a = v
 ```
 
-This is once case where having one extra token really helps. However, CaffeineScript gives you ways to streamline common cases:
+This is one case where having one extra token really helps. However, CaffeineScript gives you ways to streamline common cases:
 
 ```coffeescript
 # all 3 are the same
@@ -253,15 +253,17 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 # declarative language:
 # 'from' is preferred because it suggests the values and keys are 
 #   coming 'from' somewhere and going 'to' somewhere
-# 'with' is preferred because it suggests, ideally, it should be side-effect-free
+# 'with' is preferred because it suggests, ideally, that it should be side-effect-free
 array ... from ... with
 object ... from ... with
 
 # 'do' suggests there is a side-effect 
-# (otherwise, each is probably the wrong choice)
+# (otherwise, 'each' is probably the wrong choice)
 each ... in/from ... do 
 
 # find-in is better english (can a grammar expert tell me why???)
+# Maybe because in everyday life you "look in" a box, in order to
+# identify its contained objects.
 find ... in ... with
 find ... in ... when ... do
 ```

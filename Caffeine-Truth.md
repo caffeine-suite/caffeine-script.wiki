@@ -7,7 +7,7 @@ In CaffeineScript, truth is simple and useful:
 * FALSE: `false`, `undefined` and `null`
 * TRUE: everything else
 
-If you are familiar with Ruby, CaffeineTruth is basically RubyTruth.
+If you are familiar with the Ruby programming language, CaffeineTruth is basically RubyTruth.
 
 ### Where It Applies
 
