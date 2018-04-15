@@ -55,6 +55,17 @@ I count `"hi"` as two tokens, one for each quote, because it is definitely harde
   text
 ```
 
+#### Escape Characters
+
+Each escape-character counts as a token because the parser has to interpret it specially, and we, as humans, have to think extra:
+
+```coffeescript
+# 5 tokens, 3 in the string
+curchLadySays = "Well isn't that \"special.\"" 
+```
+
+#### Interpolated Strings
+
 Interpolated strings follow logically: `'hi #{name}'` is 5 tokens. To-eol-interpolatation inside a to-eol-string: `"" hi #{} name` is 3.
 
 ### TODO: Merge
