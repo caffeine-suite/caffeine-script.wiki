@@ -60,7 +60,7 @@ I count `"hi"` as two tokens, one for each quote, because it is definitely harde
 Each escape-character counts as a token because the parser has to interpret it specially, and we, as humans, have to think extra:
 
 ```coffeescript
-# 5 tokens, 3 in the string
+# 6 tokens, 4 in the string
 curchLadySays = "Well isn't that \"special.\"" 
 ```
 
