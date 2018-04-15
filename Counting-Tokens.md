@@ -1,8 +1,13 @@
 
 ### Counting Tokens, instead of Lines, to judge Code-Size/Code-Effort
 
+Goal in designing token-counting-rules:
 * simple, easy rule to apply
 * the token-count is roughly proportional to the effort it takes to read the code, let alone refactor it.
+
+Additional Guidelines
+* A token is an indivisible sequence of characters. A token cannot be split into two or more subsequences without making it meaningless or affecting compile-time semantics.
+* A token is counted if it has **compile-time semantic meaning**. In other words, does the character-sequence effect the semantics of compiling in any way. For example, given a string `"foo"`, adding more words: `"foo bar"` doesn't semantically change compiling. The output is logically identical - just the string is longer. However, removing either quote (") hugely affects compiling, so both are counted as tokens.
 
 # Special Cases
 
