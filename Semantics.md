@@ -66,7 +66,7 @@ CaffeineScript's semantics are mostly the same as JavaScript's. However, one of 
       - I suspect the overhead of the invoking the wrapper-function could be optimized away.
   - NOTE: This is DEFAULT-this binding. The .call and .apply methods would still be able to override the binding.
 
-- `[10, 1].sort() == [10, 1]` - array sort converts elements to strings before sorting them!
+- `[10, 1].sort() == [10, 1]` - array sort converts elements to strings before sorting them! To sort numbers correctly, you need to do: `[10, 1].sort (a, b) -> a - b`
 
 #### ES6-Specific
 
