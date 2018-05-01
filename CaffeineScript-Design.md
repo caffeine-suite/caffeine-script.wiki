@@ -20,6 +20,14 @@ If you are visual, value reduced syntax and are looking for every productivity a
 * design for reading (we read code 10 to 100 times more often than we write it)
 * minimize tokens without sacrificing clarity
 
+#### Principles
+
+Within the broad design strategies above, here is how I prioritize various design options.
+
+1. Utility - Is it crazy-useful? It might even trump consistency.
+1. Consistency - Is really important to me, but I've come to appreciate how sometimes natural, human languages achieve increased efficiency (utility) by sacrificing consistency.
+1. Minimalist - Though this language isn't particularly minimalist, I have strong minimalist sensibilities. At the end of the day, I think its more important that the code written in a language is minimal, not that the language itself is. Of course, this assumes the language is still clear and understandable. That is why consistency is a higher priority.
+
 #### Philosophy
 
 CaffeineScript is designed for freedom and flexibility. I'm philosophically opposed to language features whose sole purpose is to create restrictions (e.g. [static typing](#static-typing) or const). I'd rather empower the developer to create their own runtime validators and tests.
