@@ -112,7 +112,7 @@ If the comprehension-type is `object`, you can additionally specify a `with-key`
 
 Example:
 ```coffeescript
-object v from [1,2,3] with-key "a#{v}"
+object v from 1 2 3 with-key :a + v
 # out: a1: 1, a2: 2, a3: 3
 ```
 
