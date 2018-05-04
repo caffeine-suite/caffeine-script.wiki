@@ -130,6 +130,29 @@ object obj2 into obj1
 # > a: 1, b: 3, c: 3
 ```
 
+### Range Iteration
+
+If the comprehension type is `array`, instead of iterating over a source array or object, you can instead iterate over a range. To do this, you must specify either a `to` clause or a `til` clause (both is not allowed). There is only one comprehension variable for range iteration, the value of each loop (unlike other iterations where there is a value and key or index).
+
+Range iteration clauses:
+
+* `to`: iterate up to AND INCLUDING its value
+* `til`: iterate up to BUT NOT INCLUDING its value
+* `from/in`: start-value for the iteration. Default: 0 (yes, unlike any other comprehension, the from-clause is optional for range-iteration)
+* `by`: amount to increment, or if negative, decrement, by each iteration. Default: if (toClause || tilClause) > fromClause then 1 else -1.
+* `with` and `when`: work just like other comprehensions
+
+Examples:
+```coffeescript
+array to 5                     # [] 0 1 2 3 4 5
+array to -3                    # [] 0 -1 -2 -3
+array to 5 by 2                # [] 0 2 4
+array til 5                    # [] 0 1 2 3 4
+array to 5 with 1              # [] 1 1 1 1 1 1
+array a to 5 when a %% 2 == 0  # [] 0 2 4
+array from 2 to 5              # [] 2 3 4 5
+```
+
 ### Examples
 
 #### array
