@@ -13,12 +13,12 @@ Each iterates through the source container:
 
 ```coffeescript
 # new array, with written values doubled before storing them
-array  v from 1 2 3      with v * 2           # > [2, 4, 6]
+array  v from 1, 2, 3    with v * 2           # > [2, 4, 6]
 array  v from a:1 b:2    with v * 2           # > [2, 4]
 array  v from null       with v * 2           # > []
 
 # new object with every property-value doubled
-object v from 1 2 3      with v * 2           # > 0: 2, 1: 4, 2: 6
+object v from 1, 2, 3    with v * 2           # > 0: 2, 1: 4, 2: 6
 object v from a:1 b:2    with v * 2           # > a: 2, b: 4
 object v from null       with v * 2           # > {}
 
@@ -112,7 +112,7 @@ If the comprehension-type is `object`, you can additionally specify a `with-key`
 
 Example:
 ```coffeescript
-object v from 1 2 3 with-key :a + v
+object v from 1, 2, 3 with-key :a + v
 # out: a1: 1, a2: 2, a3: 3
 ```
 
