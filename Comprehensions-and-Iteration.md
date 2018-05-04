@@ -273,7 +273,7 @@ a = array v from source
 a = array source
 ```
 
-### Aliases: `with/do` and `in/from`
+### Aliases: `with/do`, `in/from` and `into/returning`
 
 Solely for the purpose of readability, two of the keywords have semantically-identical aliases:
 
@@ -281,7 +281,9 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 * `from` is semantically identical to `in`
 * `into` is semantically identical to `returning`
 
-### Preferred Keywords
+Preferred aliases
+
+Depending on the type of comprehension you are using, different keywords fit natural English better. I suggest using:
 
 ```coffeescript
 # declarative language:
