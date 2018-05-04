@@ -106,6 +106,16 @@ array v from users when v = v.username
 array v from users when v.username
 ```
 
+### object with-key block
+
+If the comprehension-type is `object`, you can additionally specify a `with-key` block. This works much like the `with` block except its return-value is used as the key when assigned the value to the returned object.
+
+Example:
+```coffeescript
+object v from [1,2,3] with-key "a#{v}"
+# out: a1: 1, a2: 2, a3: 3
+```
+
 ### Into
 
 For `array`, `object`, or `each`, but not 'find', the `into` keyword can override the default return value, and establish the object the values are added to--in the case of `array` or `object`.
