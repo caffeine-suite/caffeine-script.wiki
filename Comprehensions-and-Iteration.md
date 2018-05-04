@@ -269,6 +269,7 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 
 * `with` is semantically identical to `do`
 * `from` is semantically identical to `in`
+* `into` is semantically identical to `returning`
 
 ### Preferred Keywords
 
@@ -277,12 +278,12 @@ Solely for the purpose of readability, two of the keywords have semantically-ide
 # 'from' is preferred because it suggests the values and keys are 
 #   coming 'from' somewhere and going 'to' somewhere
 # 'with' is preferred because it suggests, ideally, that it should be side-effect-free
-array ... from ... with
-object ... from ... with
+array ... from ... into ... with
+object ... from ... into ... with
 
 # 'do' suggests there is a side-effect 
 # (otherwise, 'each' is probably the wrong choice)
-each ... in/from ... do 
+each ... in/from ... returning ... do 
 
 # find-in is better english (can a grammar expert tell me why???)
 # Maybe because in everyday life you "look in" a box, in order to
