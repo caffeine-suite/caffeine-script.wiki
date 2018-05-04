@@ -84,7 +84,7 @@ Examples:
   * `myKey` is the name of each property: `:a, :b, :c`
 * A false-ish `mySource` is treated like an empty array: `[]`
 
-### Default with-block
+### Default `with` block
 
 The default with-block always returns the current iteration's value:
 
@@ -106,7 +106,7 @@ array v from users when v = v.username
 array v from users when v.username
 ```
 
-### object with-key block
+### Object comprehension `with-key` block
 
 If the comprehension-type is `object`, you can additionally specify a `with-key` block. This works much like the `with` block except its return-value is used as the key when assigned the value to the returned object.
 
