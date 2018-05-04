@@ -8,7 +8,7 @@
 * [[What is CaffeineScript Good For?]]
 * [[Get the most out of JavaScript]]
 * [[Language Comparison]]
-* [[CHANGELOG]]
+* [CHANGELOG](https://github.com/caffeine-suite/caffeine-script/blob/master/CHANGE_LOG.md)
 
 # CaffeineMC
 * [Caffeine Metacompiler](https://github.com/shanebdavis/caffeine-mc/wiki)
