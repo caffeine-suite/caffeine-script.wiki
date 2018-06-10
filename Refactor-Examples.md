@@ -19,21 +19,22 @@ You might want to unit-test `process`, but in my case, I was doing integration t
 
 ### Object denormalization: `{}=` vs `extract`
 
-Imagine you started with:
+This is a realworld example of an refactor I had to do which tripped me up because I was using `{}=`. I started with:
 
 ```coffeescript
 {increment:{event, hour}} = details
 ```
 
-Then you refactored so you already had `increment` available, and you just wanted to extract `event, hour`. Your code would now look like:
+Then I refactored so you I already had `increment` available, and I just wanted to extract `event, hour`. After some struggle, my code now looked like:
 
 ```coffeescript
 {event, hour} = increment
 ```
 
-* You have to remove one set or brackets - jumping your cursor around the document.
-* You have to move increment to from the middle of the statement to the end.
-* You have to delete 'details'.
+I had to:
+* remove the first bracket, find its matching bracket, and remove the second one
+* move `increment` from the middle of the statement to the end
+* delete 'details'
 
 In other words:
 * One bracket-matching-remove (ug)
