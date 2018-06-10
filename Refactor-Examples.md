@@ -19,24 +19,42 @@ You might want to unit-test `process`, but in my case, I was doing integration t
 
 ### Object denormalization: `{}=` vs `extract`
 
+Imagine you started with:
+
 ```coffeescript
-# Refactor example. Imagine you refactored so you've already extracted
-# 'increment'.
-# You had:
-
 {increment:{event, hour}} = details
+```
 
-# But you needed to change it to:
+Then you refactored so you already had `increment` available, and you just wanted to extract `event, hour`. Your code would now look like:
+
+```coffeescript
 {event, hour} = increment
+```
 
-# That's 3 deletions and replacement; easy to screw up.
+* You have to remove one set or brackets - jumping your cursor around the document.
+* You have to move increment to from the middle of the statement to the end.
+* You have to delete 'details'.
 
-# Now, we extract:
+In other words:
+* One bracket-matching-remove (ug)
+* One token ('increment') precisely removed from the middle (without the ':') and replacing the token at the end ('details')
+
+That's a surprisingly involved operation for what should be trivial.
+
+##### Now, what if we used extract?
+
+Start with:
+```coffeescript
 details extract increment extract event, hour
+```
 
-# becomes:
+Becomes:
+```coffeescript
 increment extract event, hour
+```
 
-# two easy deltions!
+Just delete the first two tokens. Easy, and also in line with the mental complexity of the task. In my mind I describe the task as: "I don't need to extract from details anymore." So, in my mind, I think: "so I just need to remove the extract-from-details code." Which becomes, "delete 'details' and 'extract'." 
+
+This nicely exemplifies my overall goal with CaffeineScript: Streamline the language to the point where the complexity of the code, and most importantly, refactoring that code, is on parity with the human-language ways we describe our code and refactoring it.
 
 ```
