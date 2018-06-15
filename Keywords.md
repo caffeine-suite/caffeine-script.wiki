@@ -75,7 +75,7 @@
 
 ### Reserved but not Used (future CaffeineScript)
 
-* extract
+* [extract](Destructuring)
 * reduce | inject
 * promise | await
 * to | by | short | skip
