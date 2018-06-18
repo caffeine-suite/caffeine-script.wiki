@@ -4,4 +4,4 @@ I've wasted too many months (years?!?) of my life searching for mismatched begin
 
 * [[Blocks Instead of Brackets]]
 * [[Binary Line-Starts]]
-* [[Destructuring]] with `extract`
+* [[Destructuring]] with [[Extract-Destructuring]]
