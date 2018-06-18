@@ -1,3 +1,6 @@
+See [[Destructuring]] for an overview.
+See also: [[Extract-Destructuring]], [[Structuring]] and [[Restructuring]]
+
 ## Destructuring-Assignment (with Brackets) - JavaScript-Style and CoffeeScript-Style
 
 CaffeineScript fully supports [JavaScript destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment) syntax and semantics with one important difference. Ellipsis (...) comes *after*, not before. This is CoffeeScript-style as well as common English usage.
