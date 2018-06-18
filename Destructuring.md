@@ -25,10 +25,11 @@ b = a.c     # 5 tokens
 Nested assignment is confusing since data-flow changes directions:
 ```coffeescript
   {a} = c      # data flows from the right-to-left
-#  ^-----
+#  ^----/
 
   {a:{b}} = c  # but in the nested extraction, data flows left-to-right
-#  ---^
+#  /--^
+#  \--------/
 ```
 
 #### JavaScript/CoffeeScript's Destructuring-Assignment's Return-Value is Usually Ignored
