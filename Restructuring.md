@@ -1,4 +1,4 @@
-See also: [[Destructuring]], [[Structuring]] and [[Extract]]
+See also: [[Destructuring]], [[Structuring]], [[Extract-Destructuring]] and [[Assignment-Destructuring]]
 
 ### Example
 
