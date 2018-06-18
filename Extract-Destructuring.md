@@ -5,11 +5,11 @@ See also: [[Assignment-Destructuring]], [[Structuring]] and [[Restructuring]]
 
 Introducing `extract`. Key features:
 
-* Data-flow direction is always the same direction: left-to-right
-* Conditional extraction
-* Returns the last value extracted - as long as all values could be extracted.
+* Data-flow direction is always the same, left-to-right direction: `a extract b extract c`
+* Conditional extraction: `a extract? b`
+* Returns the last value extracted: `a extract b, c` returns `c`
 * Reduced tokens
-* Pathed extraction
+* Pathed extraction: `a extract b.c, d.e` == `c = a.b.c; e = a.d.e;`
 
 Example:
 ```coffeescript
