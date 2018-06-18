@@ -1,6 +1,6 @@
 See also: [[Structuring]] and [[Restructuring]]
 
-CaffeineScript supports two forms of Destructuring:
+## The Two Destructuring Forms Supported by CaffeineScript
 
 1. [[Extract-Destructuring]]: `a extract b`. Extract is more capable and uses less syntax. Extract returns the last value extracted.
 2. [[Assignment-Destructuring]]: `{b} = a`. Assignment-Destructuring's return-value supports [[Restructuring]].
