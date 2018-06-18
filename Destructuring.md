@@ -1,5 +1,7 @@
 ## Beyond Destructuring-Assignment
 
+Caffeine-Script style destructuring: [[Extract]]
+
 CoffeeScript and Javascript, as of EcmaScript6 (ES6), have "destructuring assignment." At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
 
 * Anything more than trivial [] and {} CoffeeScript/JavaScript-pattern-assignment generally isn't worth it.
