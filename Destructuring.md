@@ -32,14 +32,14 @@ a extract b extract c  # 5 tokens
 Why? Data-flow actually changes directions. In assignment, data flows right-to-left:
 ```coffeescript
   {a} = c
-#  ^----/
+#  ^----/           # right-to-left data-flow
 ```
 
 But in with nested assignment-destructuring, data flows left-to-right:
 ```coffeescript
   {a:{b}} = c  
-#  /--^
-#  \--------/
+#  /--^             # left-to-right data-flow
+#  \--------/       # right-to-left data-flow
 ```
 
 With extract, data always flows left-to-right:
