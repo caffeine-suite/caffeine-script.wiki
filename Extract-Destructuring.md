@@ -105,7 +105,7 @@ Engine extract? Elements extract?
 {Elements:{Base = default1, Bitmap = default2}} = Engine if Engine?.Elements
 ```
 
-## Extract's Return-Value
+### Extract's Return-Value
 
 Used in an expression, extract returns the last value extracted.
 
@@ -134,10 +134,7 @@ extract a, b
 {a, b} = ... # long, complex expression
 ```
 
-## Coming Soon
-
-Planned extensions to extract:
-
+## Coming Soon: Planned Extensions to Extract
 
 ### Array Extraction (coming soon)
 ```coffeescript
