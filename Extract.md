@@ -1,9 +1,11 @@
+See also: [[Destructuring]], [[Structuring]] and [[Restructuring]]
+
 CaffeineScript supports two destructuring syntaxes: 
 
 1. Extract: `a extract b`. Extract generally is more capable and uses less syntax. Extract returns the last value extracted.
 2. Assignment: {b} = a`. Assignment-style's return-value follows supports [[Restructuring]].
 
-Assignment-style will feel familiar to JavaScript and CoffeeScript veterans. With the exception of the return-value, assignment-style is identical to JavaScript ES6-style [[destructuring]], and is a subset of [CoffeeScript-Style-Destructuring](https://coffeescript.org/#destructuring). Extract, when complete, will be support everything CoffeeScript supported and more.
+Assignment-style will feel familiar to JavaScript and CoffeeScript veterans. With the exception of the return-value, assignment-style is identical to JavaScript ES6-style , and is a subset of [CoffeeScript-Style-Destructuring](https://coffeescript.org/#destructuring). Extract, when complete, will be support everything CoffeeScript supported and more.
 
 ## Extract
 
