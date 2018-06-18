@@ -40,20 +40,6 @@ Engine extract Elements extract
 {Base, Bitmap} = Elements
 ```
 
-### Array Extraction
-```coffeescript
-# CaffeineScript - 8 tokens
-myArray extract [] a, b, c
-
-# CaffeineScript alt - 6 tokens
-myArray extract []
-  a
-  b
-  c
-
-# CoffeeScript - 9 tokens
-[a, b, c] = myArray
-```
 
 ### Conditional Extraction
 ```coffeescript
@@ -119,7 +105,56 @@ Engine extract? Elements extract?
 {Elements:{Base = default1, Bitmap = default2}} = Engine if Engine?.Elements
 ```
 
-### Function Argument Extraction with Defaults
+## Extract's Return-Value
+
+Used in an expression, extract returns the last value extracted.
+
+```coffeescript
+# CafScript
+if MyLib extract foo, bar, baz
+  foo bar baz()
+else throw new Error "Expected MyLib to have baz!"
+```
+
+```coffeescript
+# CoffeeScript
+{foo, bar, baz} = MyLib
+if baz
+  foo bar baz()
+else throw new Error "Expected MyLib to have baz!"
+```
+
+Works like other binary operators
+```coffeescript
+# CaffeineScript - 4 tokens
+... # long, complex expression
+extract a, b
+
+# CoffeeScript - 6 tokens
+{a, b} = ... # long, complex expression
+```
+
+## Coming Soon
+
+Planned extensions to extract:
+
+
+### Array Extraction (coming soon)
+```coffeescript
+# CaffeineScript - 8 tokens
+myArray extract [] a, b, c
+
+# CaffeineScript alt - 6 tokens
+myArray extract []
+  a
+  b
+  c
+
+# CoffeeScript - 9 tokens
+[a, b, c] = myArray
+```
+
+### Function Argument Extraction with Defaults (coming soon)
 ```coffeescript
 # CaffeineScript - 7 tokens
 (extract? a, b) ->
@@ -128,7 +163,8 @@ Engine extract? Elements extract?
 (options = {}) ->
   {a, b} = options
 ```
-### Function Argument Extraction with Defaults AND Unextracted Argument Capture
+
+### Function Argument Extraction with Defaults AND Unextracted Argument Capture (coming soon)
 
 A constant frustration of mine with CoffeeScript is I want to extract some values from an argument, but I also need access to that argument later. There is no good way to do this in CoffeeScript or JavaScript. By separating 'extract' from normal assignment, there is no longer a syntax ambiguity when we want to end up with defaults, extraction and named arguments:
 
@@ -141,34 +177,4 @@ A constant frustration of mine with CoffeeScript is I want to extract some value
 # CoffeeScript - 17 tokens
 (options = {}) ->
   {a = 1, b = 2} = options
-```
-
-## Extract's Return-Value
-
-Used in an expression, extract returns all the extracted values &&ed together in order. Effectively:
-
-* if all values could be extracted, it returns the last one
-* else it returns the first false-ish value
-
-```coffeescript
-# CafScript
-if MyLib extract foo bar baz
-  foo bar baz()
-else throw new Error "Expected MyLib to have foo, bar and baz!"
-```
-```coffeescript
-# CafScript
-if MyLib?.foo extract? boo
-  boo()
-else throw new Error "Failed to find MyLib.foo.boo!"
-```
-
-Works like other binary operators
-```coffeescript
-# CaffeineScript - 4 tokens
-... # long, complex expression
-extract a, b
-
-# CoffeeScript - 6 tokens
-{a, b} = ... # long, complex expression
 ```
