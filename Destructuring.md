@@ -50,3 +50,4 @@ a extract b extract c
 
 #### JavaScript/CoffeeScript's Destructuring-Assignment's Return-Value is Usually Ignored
 CoffeeScript/JavaScript destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
+In CaffeineScript, Destructuring-Assignment's return-value is repurposed for something much more useful: [[Restructuring]]
