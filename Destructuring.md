@@ -13,7 +13,7 @@ CoffeeScript and Javascript, as of EcmaScript6 (ES6), have "destructuring assign
 
 #### Assignment-Destructuring uses Bracket-Matching
 
-[[Bracket-matching]] is a bigger tole on productivity than most people think. CaffeineScript attempts to eliminate the need for bracket-matching.
+One of CaffeineScript's core goals is [[Eliminating Bracket Matching]].
 
 #### Nested Assignment-Destructuring Extraction Isn't Worth Using
 ```coffeescript
