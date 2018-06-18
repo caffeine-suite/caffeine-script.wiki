@@ -11,8 +11,20 @@ Assignment-style will feel familiar to JavaScript and CoffeeScript veterans. Wit
 
 CoffeeScript and Javascript, as of EcmaScript6 (ES6), have "destructuring assignment." At first it seems cool and elegant, but after using it for a few years, I've found it awkward and largely ineffective in all but the simplest cases:
 
-* Anything more than trivial [] and {} CoffeeScript/JavaScript-pattern-assignment generally isn't worth it.
-  * It isn't any more token-efficient than non-pattern assignment.
-  * It is hard to read, since data flow is going right-to-left initially, and then left-to-right.
-* CoffeeScript/JavaScript destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
-* It requires a lot of {} and [] bracket-matching.
+#### Assignment-Destructuring uses Bracket-Matching
+
+[[Bracket-matching]] is a bigger tole on productivity than most people think. CaffeineScript attempts to eliminate the need for bracket-matching.
+
+#### Nested Assignment-Destructuring Extraction Isn't Worth Using
+```coffeescript
+# Nesting ends up taking more tokens than the simpler, old-school, non-pattern assignment.
+{a:{b}} = c # 8 tokens
+b = a.c     # 5 tokens
+
+# Nested assignment is confusing since data-flow changes directions:
+{a} = c      # data flows from the right-to-left
+{a:{b}} = c  # but in the nested extraction, data flows left-to-right
+```
+
+#### JavaScript/CoffeeScript's Destructuring-Assignment's Return-Value is Usually Ignored
+CoffeeScript/JavaScript destructuring returns the object being destructured. I have never found that useful. Instead, I usually want the extracted value returned, usually for testing in an if-statement if it is present.
