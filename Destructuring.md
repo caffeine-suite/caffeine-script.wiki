@@ -15,21 +15,36 @@ CoffeeScript and Javascript, as of EcmaScript6 (ES6), have "destructuring assign
 
 One of CaffeineScript's core goals is [[Eliminating Bracket Matching]].
 
-#### Nested Assignment-Destructuring Extraction Isn't Worth Using
+#### Nested Assignment-Destructuring Extraction Is Ugly and Verbose
 Nesting ends up taking more tokens than the simpler, old-school, non-pattern assignment.
 ```coffeescript
-{a:{b}} = c # 8 tokens
-b = a.c     # 5 tokens
+# Assignment-destructuring:
+{a:{b}} = c    # 8 tokens
+
+# old-school
+b = a.c        # 5 tokens
+
+# CaffeineScript's `extract`
+a extract b extract c  # 5 tokens
 ```
 
-Nested assignment is confusing since data-flow changes directions:
+#### Nested Assignment is Confusing 
+Why? Data-flow actually changes directions. In assignment, data flows right-to-left:
 ```coffeescript
-  {a} = c      # data flows from the right-to-left
+  {a} = c
 #  ^----/
 
-  {a:{b}} = c  # but in the nested extraction, data flows left-to-right
+But in nested extraction, data flows left-to-right:
+```coffeescript
+  {a:{b}} = c  
 #  /--^
 #  \--------/
+```
+
+With extract, data always flows left-to-right:
+```coffeescript
+a extract b
+a extract b extract c
 ```
 
 #### JavaScript/CoffeeScript's Destructuring-Assignment's Return-Value is Usually Ignored
