@@ -1,5 +1,5 @@
-See also: [[Extract]], [[Structuring]] and [[Restructuring]]
+CaffeineScript supports two forms of Destructuring:
+* [[Extract-Destructuring]]
+* [[Assignment-Destructuring]]
 
-[[Assignment-Destructuring]]
-
-
+See also: [[Structuring]] and [[Restructuring]]
