@@ -11,7 +11,7 @@ Introducing `extract`. Key features:
 * Reduced tokens
 * Pathed extraction: `a extract b.c, d.e` == `c = a.b.c; e = a.d.e;`
 
-Example:
+Real-world example:
 ```coffeescript
 # CaffeineScript - 6 tokens
 compile() extract compiled extract js
