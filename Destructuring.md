@@ -33,8 +33,9 @@ Why? Data-flow actually changes directions. In assignment, data flows right-to-l
 ```coffeescript
   {a} = c
 #  ^----/
+```
 
-But in nested extraction, data flows left-to-right:
+But in with nested assignment-destructuring, data flows left-to-right:
 ```coffeescript
   {a:{b}} = c  
 #  /--^
