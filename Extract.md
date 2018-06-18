@@ -1,1 +1,1 @@
-See: [[Object Destructuring]]
+See: [[Destructuring]]
