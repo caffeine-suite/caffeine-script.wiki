@@ -243,6 +243,11 @@ for demo in demos
 if foo 
   barPromise()
 ).then -> 
+
+# ILLEGAL
+switch a
+  when 1 then 2
+  else if b then c
 ```
 
 Control Structures and WhiteSpace
