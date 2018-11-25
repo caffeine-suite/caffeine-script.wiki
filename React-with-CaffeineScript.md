@@ -69,9 +69,9 @@ import &react, &reactdom, &ReactDomFactories
 
 ```coffeescript
 # ReactDomFactories.caf - reusable lib
-&ArtStandardLib.createObjectTreeFactories
-  [] :div # add all the HTML tag names here
-  &react.createElement
+&ArtObjectTreeFactory.createObjectTreeFactories
+  :div :span
+  (type, props, children) -> createElement type, props, children...
 ```
 
 I'm not sure how they define mountNode, so we'd need another line or two for that.
