@@ -10,6 +10,8 @@ Design thinking is ultimately about productivity. It's about designing a tool to
 
 I believe programming languages and tools should be beautifully designed. I believe the most productive tools are also the most beautiful ones. One concrete benefit is flow.  Flow is the most productive state possible for programming, but any little thing can trip you out of flow. That is why beautiful design is essential to entering and maintaining the flow state and, ultimately, programmer productivity.
 
+I call this **Designer Programming**.
+
 ### Aspects of Good Design
 
 All well-designed things have the following properties:
