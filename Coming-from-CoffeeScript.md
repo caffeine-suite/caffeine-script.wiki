@@ -415,3 +415,18 @@ The main reason I started from scratch, rather than contribute or fork CoffeeScr
 
 * Going beyond 'just javascript'
   * [operator overloading](https://github.com/jashkenas/coffeescript/issues/727)
+
+
+```
+NOTES: 
+(foo, bar = 132) ->
+.length == 1 # CaffieneScript & ES6 & probably CoffeeScriptV2
+# This is ES6's definition for length. Personally, I hate it, it should be 2, but CaffeineScript is currently Es6-compatible on this. I may be changing CaffeineScript to CoffeeScriptV1's semantics:
+# CoffeeScriptV1, .length == 2
+# Why does this matter? The biggest problem is adding or removing defaults should NOT effect the API (i.e. change externally introspect-able things like .length)
+
+Object.keys class Foo
+  @bar: ->
+== bar: -> # only CaffeineScript and CoffeeScript V1
+# ES6 and CoffeeScriptV2 get this wrong, but we get it right. Class members ARE enumerable.
+```
