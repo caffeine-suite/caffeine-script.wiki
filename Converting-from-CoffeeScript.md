@@ -1,5 +1,4 @@
-
-# Notes On Converting from CoffeeScript
+Related: [[Coming from CoffeeScript]]
 
 ### Classes
 
@@ -52,6 +51,7 @@ As I convert my code bases from CoffeeScript to CaffeineScript, I'm making notes
 * When converting to word strings, make sure to remove end-quote.
 * array/object/find/each keywords are syntactically very flexible in CaffeineScript, so often existing code will still compile by work very differently, if at all, if these were in the original CoffeeScript.
 * All """, ''', ### and /// CoffeeScript brackets need to be fixed manually.
+* 'when' clause and scoping. Right now the 'when' clause is in its own scope. Assigning a new variable in a 'when' clause will NOT be shared with the with-clause. This is a bug.
 
 
 ### CoffeeScript's WontFixs
