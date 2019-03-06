@@ -54,6 +54,7 @@
 * [[Regular Expressions]]
 * [[Restructuring]]
 * [[Structuring]]
+* [[While and Break]]
 
 ### Modules
 * [[Auto Export]]
