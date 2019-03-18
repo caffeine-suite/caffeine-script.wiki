@@ -3,7 +3,7 @@ CaffeineScript is designed to make refactoring easier. Here are some random exam
 
 ### Destructuring with `extract` Streamlines Refactoring (vs using `{}=`)
 
-This is a real world example of a refactor I had to do which tripped me up because I was using `{}=`-style destructuringinstead of `extract`. I started with:
+This is a real world example of a refactor I had to do which tripped me up because I was using `{}=`-style destructuring instead of `extract`. I started with:
 
 ```coffeescript
 {increment:{event, hour}} = details
