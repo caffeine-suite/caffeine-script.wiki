@@ -1,3 +1,42 @@
+CaffeineScript is designed to make refactoring easier. Here are some random examples where it does just that.
+
+### Optional Commas help refactoring
+
+Say you start with this JavaScript, and you want to clean it up. How many edits does this take in your editor?
+
+```javascript
+# BEFORE
+[
+  {userId:  "0", message: "hi", id: "0"},
+  {message: "hi", userId: "0", id: "1"},
+  {message: "hi", userId: "1", id: "2"}
+]
+
+# AFTER
+[
+  {id: "0", userId: "0",  message: "hi"},
+  {id: "1", userId: "0",  message: "hi"},
+  {id: "2", userId: "1",  message: "hi"}
+]
+```
+
+Now, some transformation in CaffeineScript. With optional, having the {} at the start and no commas, there is very little patch-up or room for mistakes. All it takes is 2 column edits: swap message and userIds for the last two lines, then move "ids" to the front of all lines.
+
+NOTE: Since sometimes you DO need commas, CaffeineScript isn't always *this* slick with refactoring column data, but just to be able to do it sometimes is a blessing.
+```coffeescript
+# BEFORE
+[]
+  {} id: :0   userId: :0  message: :hi
+  {} id: :1   userId: :0  message: :hi
+  {} id: :2   userId: :1  message: :hi
+
+# AFTER
+[]
+  {} userId:  :0   message: :hi id: :0   
+  {} message: :hi  userId:  :0  id: :1
+  {} message: :hi  userId:  :1  id: :2
+```
+
 ### `each` <=> `find`
 
 I discovered this cool pattern for testing code. If the actual code needs to process a big list, but you want to just test to make sure processing one item works, you can switch back and forth easily by using `find`. 
