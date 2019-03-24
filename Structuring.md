@@ -1,4 +1,4 @@
-See also: [[restructuring]], [[destructuring]]
+See also: [[Destructuring]] and [[Restructuring]]
 
 The opposite of [[destructuring]], object-structuring allows you to create objects with further-reduced syntax. Inside an *explicit* object-literal, you can omit keys for your values and have them automatically generated for you:
 
