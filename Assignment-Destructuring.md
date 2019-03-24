@@ -18,4 +18,4 @@ Examples
 # a == 10, b == 20
 ```
 
-NOTE: CoffeeScript destructuring features which are not supported by JavaScript, e.g. an ellipsis on a non-last array element: `[a..., b] = c`, is *not supported* in CaffeineScript either... yet.
+NOTE: CoffeeScript destructuring features which are not supported by JavaScript, e.g. an ellipsis on a non-last array element: `[a..., b] = c`, are *not supported* in CaffeineScript either... yet.
