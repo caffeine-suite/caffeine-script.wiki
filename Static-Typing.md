@@ -4,7 +4,7 @@ Related: [[Dynamic Typing]], [[One Size Fits All Fallacy]]
 
 CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any static typing support. However, CaffeineScript is designed to go beyond a one-size-fits-all language. It's designed to be a platform.
 
-Static typing fans, what do you want? Let me know.
+Static typing fan? CaffeineScript fan? Let's talk...
 
 # SBD's Interests
 
