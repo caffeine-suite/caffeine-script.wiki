@@ -6,6 +6,12 @@ CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any 
 
 Static typing fan? CaffeineScript fan? Let's talk...
 
+# Dynamic vs Static Typing
+
+This article closely aligns with my observations about static-typing:
+
+https://medium.com/javascript-scene/the-typescript-tax-132ff4cb175b
+
 # SBD's Interests
 
 I am interested in type-declarations for:
