@@ -1,9 +1,5 @@
 Related: [[Dynamic Typing]], [[One Size Fits All Fallacy]]
 
-# TypeScript
-
-Is there interested in TypeScript support? If so, with some help, I could add it. CaffeineScript could easily support a modified TypeScript syntax for type annotation and integration into the TypeScript universe.
-
 # CaffeineScript and Dynamic/Static Typing
 
 CaffeineScript embraces JavaScript's dynamic typing roots. It does not have any static typing support. However, CaffeineScript is designed to go beyond a one-size-fits-all language. It's designed to be a platform.
