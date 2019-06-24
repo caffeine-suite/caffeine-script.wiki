@@ -8,11 +8,25 @@ Static typing fan? CaffeineScript fan? Let's talk...
 
 # Dynamic vs Static Typing
 
-This article closely aligns with my observations about static-typing:
+Static typing's theoretical benefits:
 
-https://medium.com/javascript-scene/the-typescript-tax-132ff4cb175b
+* API documentation
+* error detection
+* performance
 
-# SBD's Interests
+Dynamic typing's theoretical benefits:
+
+* More expressive
+* Less code
+* More reusable code
+
+# The TypeScript Tax
+
+This article closely aligns with my observations about static-typing: [The TypeScriptTax](https://medium.com/javascript-scene/the-typescript-tax-132ff4cb175b)
+
+There is so much good in that article, but one of the most important, and most object takeaways is static typing can catch *at most 20% of all errors* for the average project. Eric comes to that conclusion by analyzing a study which broke down bug-types across many open source projects and then classifying them by ones that static typing can find and ones it cannot. 
+
+# My Interests (aka Shane)
 
 I am interested in type-declarations for:
 
