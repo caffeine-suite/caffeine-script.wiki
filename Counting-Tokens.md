@@ -1,3 +1,10 @@
+## # Why Count Tokens?
+
+Tokens are the smallest meaningful element in code. Tokens are a more objective measure of code size since lines can have any number of tokens. Measuring tokens also ignores white-space and comments. Last, measuring tokens doesn't penalize using clear names. ‘Occupations’ is just as good a name under the token metrics as ‘occus’ or other hard to understand abbreviations.
+
+> Don't abbreviate words. Saving keystrokes only saves writing the code. It doesn't save edits or reading. Abbreviations make reading harder. Since reading code dominates our time, abbreviations are a losing proposition. Only use shortened words if the shortened version is used at least as commonly in speech.
+
+Measuring tokens is a simple, effective metric that lets us make decisions quickly and get on with solving problems and delivering value.
 
 ### Counting Tokens, instead of Lines, to judge Code-Size/Code-Effort
 
